@@ -1,0 +1,11 @@
+// Numéro de version du produit. CMake écrit ce fichier d'après project(… VERSION …) de CMakeLists.txt, seul endroit où
+// changer le numéro. Lu aussi par le compilateur de ressources.
+#ifndef VERSION_PRODUIT_H
+#define VERSION_PRODUIT_H
+
+#define VERSION_PRODUIT "@PROJECT_VERSION@"
+#define VERSION_MAJEURE @PROJECT_VERSION_MAJOR@
+#define VERSION_MINEURE @PROJECT_VERSION_MINOR@
+#define VERSION_CORRECTIF @PROJECT_VERSION_PATCH@
+
+#endif

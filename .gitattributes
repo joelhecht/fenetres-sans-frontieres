@@ -1,0 +1,10 @@
+# Paquet du pilote : le catalogue signé contient l'empreinte de chaque fichier,
+# git ne doit donc en convertir aucune fin de ligne
+pilotes/sudovda/** -text
+
+# Réunis par l'icône en un seul texte (programme/licences.rc) : mêmes fins de ligne, quel que soit le réglage de git
+LICENSE text eol=lf
+THIRD-PARTY-NOTICES.txt text eol=lf
+
+# Traductions d'Inno Setup faites par des contributeurs, reprises telles quelles, chacune dans son codage
+outils/paquet/langues/*.isl -text

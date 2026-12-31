@@ -1,0 +1,627 @@
+# Texts shown by the program, in Slovak: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Slovenčina
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Zrušiť
+button.close = Zavrieť
+button.retry = Skúsiť znova
+# After a failed connection: stop trying
+button.give_up = Vzdať to
+# Pause sharing, then resume it
+button.pause = Pozastaviť
+button.resume = Pokračovať
+button.connect = Pripojiť
+# Allow a blocked computer again
+button.unblock = Odblokovať
+# Remove the permission given to a computer
+button.forget = Zabudnúť
+button.forget_ask = Zabudnúť…
+button.remove = Odstrániť zo zoznamu
+# Opens the "Add a computer" window
+button.add_ask = Pridať…
+button.add_to_list = Pridať do zoznamu
+# Position of the other computer relative to this one
+button.left = Vľavo
+button.right = Vpravo
+button.apply = Použiť
+button.display_settings = Otvoriť nastavenia obrazovky
+# Opens the question asked before installing a version
+button.install_ask = Nainštalovať…
+button.install = Nainštalovať
+button.skip_version = Preskočiť túto verziu
+button.later = Neskôr
+button.search = Vyhľadať
+button.licenses = Zobraziť licencie
+button.check_again = Skontrolovať znova
+button.copy = Kopírovať
+button.open_log = Otvoriť denník
+# Turn the disabled display driver back on
+button.reactivate = Znova zapnúť
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Otvoriť priečinok
+# Read this file again after changing it
+button.reload = Načítať znova
+# Opens a menu: edit a translation, add a language…
+button.contribute = Prispieť…
+# Start a translation: "Add a language" window
+button.create_file = Vytvoriť súbor
+# Both computers show the same code
+button.code_matches = Kódy sa zhodujú
+button.refuse = Odmietnuť
+
+# State of a switch, written next to it
+switch.on = Zapnuté
+switch.off = Vypnuté
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = vybraté
+narrator.more_actions = Ďalšie akcie
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Možné konflikty: {programs}
+
+menu.dashboard = Otvoriť prehľad
+menu.install = Nainštalovať verziu {version}…
+menu.diagnostics = Diagnostika
+menu.about = O programe
+menu.hide = Skryť túto ikonu
+
+status.starting = spúšťa sa…
+status.paused = pozastavené
+status.stopped = zastavené
+status.incomplete = neúplná inštalácia
+status.changing = okamih…
+status.searching = hľadá sa počítač {computer}…
+status.none = žiadny pripojený počítač
+status.connecting = pripája sa k počítaču {computer}…
+# Both computers show a code, which the user must compare
+status.code = kód na porovnanie s počítačom {computer}
+# {time}: 21:44
+status.connected = pripojené k počítaču {computer} od {time}
+status.connected_without_screens = pripojené k počítaču {computer}, ale obrazovky sa nedajú zdieľať
+status.updating = aktualizuje sa na verziu {version}…
+status.lost = spojenie s počítačom {computer} sa stratilo, ďalší pokus…
+status.test_mode = skúšobný režim od {time}
+status.disconnected = počítač {computer} sa odpojil
+status.waiting_for_other = počítač {computer} čaká na iný počítač
+# {available}: names of other computers, separated by commas
+status.not_found = počítač {computer} sa nenašiel; dostupné: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = počítač {computer} je pripojený k počítaču {other_computer}
+status.accept_update_there = aktualizáciu treba prijať na počítači {computer}
+status.too_old_there = príliš stará verzia na počítači {computer}
+status.update_needed = pripojenie k počítaču {computer} vyžaduje aktualizáciu
+status.too_old_here = príliš stará verzia na pripojenie k počítaču {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (bez názvu)
+# At the start of a sentence
+computer.other_capitalized = (bez názvu)
+computer.unknown = (bez názvu)
+computer.this_one = (tento počítač)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Počítač {computer} je už pripojený k počítaču {other_computer}. Kliknutím vyberte iný počítač.
+notice.not_found = Počítač {computer} sa nenašiel. Kliknutím vyberte iný počítač.
+notice.version_needed = Na pripojenie k počítaču {computer} je potrebná verzia {version}.
+# Follows the previous one
+notice.install = Kliknutím ju nainštalujete.
+notice.screens_failed = Obrazovky sa už nedajú zdieľať. Problém odstránite reštartovaním systému Windows.
+notice.conflicts = Možné konflikty: {programs}. Kliknutím zistíte, čo robiť.
+
+# Result of an update
+result.installed = Verzia {version} je nainštalovaná.
+result.kept = Aktualizácia zlyhala. Zostala verzia {version}.
+result.old_kept = Aktualizácia zlyhala. Zostala predchádzajúca verzia.
+result.failed = Aktualizácia zlyhala. Preinštalujte {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Verzia na počítači {computer} je na pripojenie príliš stará.
+versions.too_old_here = Verzia na tomto počítači je na pripojenie k počítaču {computer} príliš stará.
+versions.accept_there = Prijmite aktualizáciu na počítači {computer}.
+versions.update_from_dashboard = Aktualizujte ju z prehľadu programu {app}.
+versions.updating = Aktualizácia prebieha.
+versions.install_there = Nainštalujte rovnakú verziu na počítač {computer}.
+versions.install_here = Nainštalujte na tento počítač rovnakú verziu, aká je na počítači {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Súbor „{file}“ sa nedá uložiť na počítač {computer}. Kópia zostala na tomto počítači. Kliknutím ju zobrazíte. Dôvod: {reason}.
+files.not_renamed = Súbor „{file}“ sa nedá premenovať na počítači {computer}: {reason}.
+files.not_deleted = Súbor „{file}“ sa nedá odstrániť z počítača {computer}: {reason}.
+files.several_not_done = Nevykonané zmeny na počítači {computer}: {count}. Posledná, v súbore „{file}“: {reason}.
+reason.modified = medzitým bol zmenený
+reason.not_writable = súbor je chránený alebo už otvorený, alebo je plný disk
+reason.connection_lost = spojenie sa počas odosielania prerušilo
+reason.name_taken = tento názov už má iný súbor
+reason.folder_not_empty = tento priečinok obsahuje iné súbory
+reason.unknown = neznámy dôvod
+
+# Session over, files left on this computer
+files.one_left = Jeden súbor sa neskopíroval na počítač {computer}. Kliknutím ho zobrazíte.
+files.several_left = Súbory neskopírované na počítač {computer}: {count}. Kliknutím ich zobrazíte.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Celá jednotka sa nedá skopírovať. Vyberte súbory v nej.
+copy.protected_folder = Priečinok „{path}“ je chránený. Vyberte súbory v ňom.
+copy.too_many_files = „{path}“ obsahuje príliš veľa súborov (najviac 65 536). Skopírujte obsah po častiach.
+copy.unknown_reason = „{path}“ sa nedá skopírovať na počítač {computer}: neznámy dôvod.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} a {last}
+conflicts.running = Ďalšie programy, ktoré zdieľajú myš a klávesnicu: {programs}.
+conflicts.explanation = Pri spoločnom používaní sa môžu navzájom rušiť: zablokovaná myš, zdvojené písmená…\n\nAko tomu predísť:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: vypnite tento modul v PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: ukončite ho a odstráňte ho z programov spúšťaných so systémom Windows.
+conflicts.solved = Problém je vyriešený: žiadny možný konflikt s iným programom.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Pripojenie k počítaču {computer}: kód {code}
+approval.title_done = Pripojenie k počítaču {computer}
+approval.question = Zdieľať obrazovky, myš a klávesnicu s počítačom {computer}?
+approval.instruction = Prijmite, len ak počítač {computer} zobrazuje rovnaký kód.
+# Check box
+approval.block = Zablokovať počítač {computer}, ak odmietnem
+# {seconds}: 25
+approval.countdown = Automatické odmietnutie o {seconds} s
+approval.waiting = Čaká sa na počítač {computer}…
+approval.accept_there = Prijmite kód aj na počítači {computer}.
+approval.refused = Počítač {computer} odmietol pripojenie
+approval.connection_lost = Spojenie s počítačom {computer} sa prerušilo
+approval.try_again = Ak to chcete skúsiť znova, otvorte prehľad programu {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Pripojenie — {app}
+connecting.to_computer = Pripája sa k počítaču {computer}…
+connecting.searching = Hľadá sa počítač…
+connecting.in_progress = Pripája sa…
+# {computer}: the one still connected
+connecting.still_connected = Počas hľadania zostáva spojenie s počítačom {computer}.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = K počítaču {computer} sa nedá pripojiť
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Vzdať to“ vás znova pripojí k počítaču {computer}.
+connecting.stays_connected = Spojenie s počítačom {computer} stále trvá.
+# "Resume": the text of button.resume
+connecting.paused_here = Počítač {computer} je pozastavený. Najprv kliknite na „Pokračovať“ v prehľade programu {app}.
+connecting.sharing_paused_there = Zdieľanie je na počítači {computer} pozastavené.
+connecting.busy = Počítač {computer} je už pripojený k počítaču {other_computer}.
+connecting.refused = Počítač {computer} odmietol pripojenie.
+connecting.connection_lost = Spojenie sa prerušilo.
+connecting.not_accepted_here = Žiadosť nebola na tomto počítači prijatá.
+connecting.waiting_for_other = Počítač {computer} čaká na iný počítač.
+connecting.no_answer = Počítač {computer} neodpovedá. Skontrolujte, či je zapnutý a v rovnakej sieti.
+connecting.settings_not_saved = Nastavenia sa nedajú uložiť.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Aktualizácia — {app}
+update.question = Nainštalovať verziu {version}?
+update.explanation = Poskytuje ju počítač {computer}. Zdieľanie sa asi na minútu preruší. Vaše nastavenia zostanú zachované.
+update.explanation_website = Pochádza z oficiálnej webovej lokality. Zdieľanie sa asi na minútu preruší. Vaše nastavenia zostanú zachované.
+update.no_longer_available = Táto verzia už nie je dostupná.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Pridať počítač
+add.name = Názov alebo adresa počítača
+add.port = Port (nepovinný)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Napríklad KANCELARIA alebo 192.168.1.24. Adresa a port sú na danom počítači hore na stránke Počítače.
+add.invalid_name = Zadajte platný názov alebo adresu bez medzier.
+add.invalid_port = Port musí byť medzi 1024 a 65535, alebo zostať prázdny.
+add.will_disconnect = Ak počítač odpovie, odpojíte sa od počítača {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — spojenie sa stratilo
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Posledné
+list.frequent = Časté
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = Položka „{file}“ nie je k dispozícii. Možno bola presunutá, premenovaná alebo odstránená. Odstrániť ju zo zoznamu?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Prehľad
+dashboard.action_failed = Akcia zlyhala. Skúste to znova.
+dashboard.setting_unavailable = Nastavenie teraz nie je dostupné.
+
+page.computers = Počítače
+page.layout = Rozloženie
+page.updates = Aktualizácie
+page.diagnostics = Diagnostika
+page.options = Možnosti
+page.about = O programe
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Neúplná inštalácia
+connection.reinstall = Preinštalujte {app}.
+connection.paused = Zdieľanie pozastavené
+# "Resume": the text of button.resume
+connection.resume = Kliknutím na „Pokračovať“ sa znova pripojíte.
+connection.stopped = Zdieľanie zastavené
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Otvorte stránku Diagnostika.
+connection.starting = Spúšťa sa…
+connection.connected = Pripojené k počítaču {computer}
+connection.without_screens = Obrazovky sa nedajú zdieľať. Otvorte stránku Diagnostika.
+connection.since = Od {time}.
+connection.none = Žiadny pripojený počítač
+connection.choose = Vyberte niektorý nižšie.
+connection.check_computer = Skontrolujte, či je zapnutý a v rovnakej sieti.
+connection.compare_codes = Prijmite, len ak sú oba kódy rovnaké.
+# "Updates": the text of page.updates
+connection.see_updates = Otvorte stránku Aktualizácie.
+
+# Titles of the parts of the page
+computers.allowed = Povolené počítače
+computers.blocked_title = Blokované počítače
+computers.add = Pridať počítač
+
+computers.this_one = Tento počítač
+computers.this_one_named = Tento počítač: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adresa {address}, port {port}. Zadajte ich na inom počítači, ak nenachádza tento.
+computers.port = Port {port}. Zadajte ho na inom počítači, ak nenachádza tento.
+
+# Below the name of a computer
+computers.searching = Hľadá sa…
+# {date}: 28/12/2026
+computers.not_found = Nenašiel sa. Povolený {date}.
+computers.paused = Pozastavený.
+computers.blocked = Zablokovaný {date}.
+computers.never_connected = Nikdy nepripojený.
+computers.never_connected_port = Nikdy nepripojený (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Pripojený
+state.available = Dostupný
+state.busy = Pripojený k počítaču {other_computer}
+state.sharing_paused = Zdieľanie je na počítači {computer} pozastavené
+computers.state = {state}.
+computers.state_version = {state}, verzia {version}.
+computers.state_older = {state}, staršia verzia.
+computers.state_newer = {state}, novšia verzia.
+
+# No computer allowed yet
+computers.first = Ak chcete zdieľať obrazovky, nainštalujte {app} na ďalší počítač
+computers.first_detail = Potom sa zobrazí nižšie.
+computers.not_listed = Nie je v zozname?
+computers.not_listed_detail = Pridajte ho podľa názvu alebo adresy.
+computers.list_unavailable = Zoznam teraz nie je dostupný
+
+# Questions asked before acting
+question.connect = Pripojiť sa k počítaču {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Ak počítač {computer} odpovie, odpojíte sa od počítača {other_computer}.
+question.unblock = Odblokovať počítač {computer}?
+question.unblock_detail = Bude môcť znova požiadať o povolenie na zdieľanie.
+question.pause = Pozastaviť počítač {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Bude odpojený, kým nekliknete na „Pokračovať“.
+question.forget = Zabudnúť počítač {computer}?
+question.forget_detail = Povolenie na zdieľanie bude treba udeliť znova.
+question.forget_connected = Bude odpojený. Povolenie na zdieľanie bude treba udeliť znova.
+question.pause_sharing = Pozastaviť zdieľanie?
+question.pause_sharing_detail = Počítač {computer} bude odpojený.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Obrazovky zľava doprava: {screens}
+layout.other_screen = {number} počítača {computer}
+layout.position = Umiestnenie počítača {computer}
+layout.position_other = Umiestnenie iného počítača
+layout.custom = Vlastné umiestnenie nastavené vo Windows. Výber strany ho nahradí.
+layout.unknown = Aktuálne umiestnenie uvidíte po pripojení.
+layout.centered = Zvislo na stred.
+layout.apply = Použiť toto umiestnenie?
+layout.stays_connected = Spojenie sa nepreruší.
+layout.next_connection = Použije sa pri ďalšom pripojení.
+layout.precise = Presné umiestnenie
+layout.precise_detail = Ak chcete umiestniť počítač {computer} vyššie, nižšie alebo medzi dve obrazovky, použite nastavenia systému Windows.
+layout.precise_later = Dostupné v nastaveniach systému Windows po pripojení.
+layout.failed = Obrazovky sa nedajú presunúť.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Verzia {version}
+updates.installing = Inštaluje sa verzia {version}…
+updates.interruption = Zdieľanie sa asi na minútu preruší.
+updates.available = Je dostupná verzia {version}
+updates.needed = Je potrebná na pripojenie k počítaču {computer}.
+updates.current_version = Máte verziu {version}.
+updates.newer_there = Počítač {computer} má novšiu verziu
+updates.outdated_there = Počítač {computer} nie je aktuálny
+updates.same_version = Vaše počítače majú rovnakú verziu
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} na počítačoch {this_computer} a {computer}.
+updates.install_here = Nainštalujte rovnakú verziu na tento počítač.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Keď má povolený počítač novšiu verziu
+updates.automatic = Nainštalovať ju automaticky
+updates.automatic_detail = Keď sa počítač nepoužíva, alebo hneď, ak je potrebná na pripojenie.
+updates.website_section = Oficiálna webová lokalita
+updates.search = Vyhľadať novú verziu
+updates.checking = Vyhľadáva sa…
+updates.up_to_date = Máte najnovšiu verziu.
+updates.unreachable = Oficiálna webová lokalita neodpovedá. Skúste to neskôr.
+updates.downloading = Sťahovanie: {percent} %
+updates.download_interrupted = Sťahovanie bolo prerušené. Skúste to znova.
+updates.unverified = Nájdenú verziu sa nepodarilo overiť: nebude nainštalovaná.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Verzia {version} vyžaduje aspoň systém {windows}.
+updates.weekly = Vyhľadávať automaticky každý týždeň
+updates.weekly_detail = Pred každou inštaláciou sa vždy zobrazí otázka.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Jazyk
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Jazyk systému Windows
+options.translations = Preklady
+options.translations_detail = Opravte text alebo pridajte jazyk.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Upraviť preklad: {language}
+options.add_language = Pridať jazyk…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Iný jazyk…
+options.report_error = Nahlásiť chybu…
+options.send_translation = Odoslať môj preklad…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Skúšaný preklad: {file}
+options.trial_count = Preložené texty: {count} z {total}. Chyby: {errors}.
+# After the first ten errors
+options.trial_more = Ďalšie chyby: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Preklady na vyskúšanie
+options.trials_detail = Vyberte niektorý v zozname jazykov.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Pridanie jazyka
+new_language.name = Názov jazyka
+new_language.code = Kód
+new_language.help = Napíšte názov tak, ako znie v danom jazyku. Kód má dve alebo tri písmená, napríklad eo pre esperanto. Variant pre určitú krajinu: fr-ca.
+new_language.invalid_name = Zadajte názov jazyka.
+new_language.invalid_code = Zadajte kód z dvoch alebo troch písmen, napríklad eo, alebo variant pre určitú krajinu, napríklad fr-ca.
+new_language.exists = Tento jazyk už je v zozname jazykov.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Riadok {line}, {name}: {error}
+translation.line = Riadok {line}: {error}
+translation.unreadable = súbor sa nedá prečítať alebo je príliš veľký
+translation.encoding = uložte súbor vo formáte UTF-8
+translation.format = riadok musí mať tvar „názov = text“
+translation.empty = prázdny text
+translation.duplicate = tento názov je už použitý vyššie
+translation.unknown = neznámy názov
+translation.braces = slová v zložených zátvorkách nie sú rovnaké ako v anglickom texte
+translation.too_long = príliš dlhý text, najviac {maximum} znakov
+translation.comma = čiarka v tlačidle nie je povolená
+options.advanced = Rozšírené možnosti
+options.drag_image = Prispôsobiť veľkosť obrázka pri presúvaní medzi dvoma obrazovkami s rôznou mierkou
+options.drag_image_detail = Ak obrázok nesleduje myš správne, túto možnosť vypnite.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Zdieľajte okná, myš, klávesnicu a schránku medzi svojimi počítačmi a presúvajte myšou z jedného na druhý.\nVerzia z {date}, protokol {number}.
+about.date = {date} o {time}
+about.date_unknown = neznámeho dátumu
+about.license = Licencia MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Slobodný softvér, poskytovaný bez záruky.
+about.licenses_failed = Licencie sa nedajú zobraziť.
+about.third_party = Softvér tretích strán
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licencia {license}.\nAutori: {authors}
+about.installed = Nainštalovaná verzia: {driver}
+about.website = Web programu {program}
+component.sudovda = Ovládač virtuálnych obrazoviek
+component.nefcon = Inštalácia ovládača
+component.lz4 = Kompresia prenášaných obrazov
+component.monocypher = Šifrovanie komunikácie medzi počítačmi
+component.inno_setup = Inštalácia programu
+license.mit = MIT
+license.mit_or_cc0 = MIT alebo CC0 (voľné dielo)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause alebo CC0 (voľné dielo)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA chýba
+driver.status = {driver} {version}, {status}
+driver.status_unknown = neznámy stav
+driver.error = chyba (kód {code})
+driver.running = v prevádzke
+driver.stopped = zastavený
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Skontrolované položky
+diagnostics.checking = Prebieha kontrola…
+diagnostics.reactivating = Prebieha opätovné zapnutie…
+diagnostics.this_computer_only = Týka sa len tohto počítača.
+diagnostics.copied = Diagnostika bola skopírovaná.
+diagnostics.copy_failed = Nedá sa skopírovať. Skúste to znova.
+diagnostics.all_good = Všetko je v poriadku
+diagnostics.problems = Nájdené problémy: {count}
+diagnostics.to_check = Položky na kontrolu: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnostika programu {app} {version}, počítač {computer}, {date} o {time}
+
+# Items checked
+check.service = Služba systému Windows
+check.sharing = Zdieľanie
+check.keyboard = Klávesnica na uzamknutej obrazovke
+check.drag_and_drop = Presúvanie myšou
+check.screens = Zdieľanie obrazoviek
+check.taskbars = Panel úloh
+check.connection = Pripojenie
+check.versions = Verzie
+check.other_programs = Ďalšie programy na zdieľanie
+check.windows = Verzia Windowsu
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = neskontrolované
+finding.running = v prevádzke
+finding.paused = pozastavené
+finding.stopped = mimo prevádzky
+finding.not_installed = nenainštalované
+finding.starting_or_stopping = prebieha spúšťanie alebo zastavovanie
+finding.sharing_answers = v prevádzke, odpovedá
+finding.stuck = zablokované {seconds} s
+finding.sharing_silent = spustené, ale neodpovedá
+finding.other_version = iná verzia ako táto ikona
+finding.missing = chýba
+finding.missing_like_service = chýba, rovnako ako služba
+finding.answers_in = odpovedá za {milliseconds} ms
+finding.program_frozen = program zamrzol, neodpovedá
+finding.program_missing = program chýba
+finding.drag_frozen = program zamrzol
+finding.drag_admin_frozen = program pre okná správcu zamrzol
+finding.drag_stopped = program sa zastavil, reštart o {seconds} s
+finding.drag_admin_stopped = program pre okná správcu sa zastavil, reštart o {seconds} s
+finding.starting = spúšťa sa
+finding.answers = odpovedá
+finding.not_in_use = teraz sa nepoužíva
+finding.driver_failed = ovládač virtuálnych obrazoviek nefunguje
+finding.driver_disabled = ovládač virtuálnych obrazoviek je vypnutý
+finding.reactivating = prebieha opätovné zapnutie
+finding.reactivation_failed = opätovné zapnutie zlyhalo
+# {found} screens out of {expected}
+finding.screens_starting = vytvárajú sa, {found} z {expected}
+finding.screens_missing = len {found} z {expected}
+finding.screens_good = {found} z {expected}, ovládač funguje normálne
+finding.taskbars_match = rovnaký ako na {computer}
+finding.taskbars_size = iná veľkosť ako na {computer}
+finding.taskbars_edge = na inej strane obrazovky ako na {computer}
+finding.taskbars_screens = nezobrazuje sa na rovnakých obrazovkách ako na {computer}
+finding.taskbars_compensated = {finding} (rozdiel vyrovnaný)
+finding.versions_unknown = budú známe po pripojení
+finding.compatible = kompatibilné (protokol {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = nekompatibilné (protokol {other_protocol} na počítači {computer}, {this_protocol} na tomto počítači)
+finding.no_computer = žiadny pripojený počítač
+finding.no_program = žiadny nie je spustený
+finding.programs_running = spustené: {programs}
+finding.waiting_for_connection = čaká sa na pripojenie
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, s programom {app} nevyskúšané
+
+# What to do
+advice.restart_or_reinstall = Reštartujte Windows. Ak problém pretrváva, preinštalujte {app}.
+advice.restart = Reštartujte Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Kliknite na „Pokračovať“ na stránke Počítače.
+advice.reinstall = Preinštalujte {app}.
+advice.one_minute = Skontrolujte znova o minútu.
+advice.few_seconds = Skontrolujte znova o niekoľko sekúnd.
+advice.pause_then_resume = Ak problém pretrváva, pozastavte zdieľanie a potom v ňom pokračujte.
+advice.sign_in_again = Odhláste sa z Windows a znova sa prihláste.
+advice.restarting_one_minute = Reštartuje sa samo. Skontrolujte znova o minútu.
+advice.restarting_few_seconds = Reštartuje sa samo. Skontrolujte znova o niekoľko sekúnd.
+advice.local_keyboard = Zatiaľ zadajte PIN alebo heslo systému Windows na klávesnici tohto počítača.
+advice.drag_frozen = Presúvanie myšou už nefunguje. Pozastavte zdieľanie a potom v ňom pokračujte.
+advice.drag_coming_back = Presúvanie myšou bude znova fungovať o niekoľko sekúnd.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Kliknutím na „Znova zapnúť“ začnete obrazovky opäť zdieľať.
+advice.screens_coming_back = Prebieha ich obnova. Skontrolujte znova o niekoľko sekúnd.
+advice.taskbars = Maximalizované okná nemusia presne sedieť. Vo Windowse nastavte panel úloh na každom počítači rovnako.
+# "Computers": the text of page.computers
+advice.choose = Vyberte počítač na stránke Počítače.
+advice.check_network = Skontrolujte sieť a či počítač {computer} nie je v režime spánku.
+advice.check_computer = Skontrolujte, či je počítač {computer} zapnutý, v rovnakej sieti a či na ňom nie je zdieľanie pozastavené.
+advice.quit_programs = Možné konflikty: ukončite {programs}.
+advice.windows_untested = Niektoré funkcie môžu chýbať alebo nemusia fungovať správne.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Verzia {installed} programu {app} je už nainštalovaná. Je novšia ako táto ({package}), nič sa nezmenilo.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Program {app} nebol s Windowsom 10 vyskúšaný. Niektoré funkcie môžu chýbať alebo nemusia fungovať správne.\nNapriek tomu nainštalovať?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Inštalácia nie je dokončená. Reštartujte Windows a skúste to znova.\nAk sa to zopakuje, podrobnosti nájdete v {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Ikona programu {app} je pri hodinách. Nainštalujte {app} aj na svoje ďalšie počítače.
+setup.open_computers = Vybrať počítač na zdieľanie
+# Uninstalling: a Yes / No question
+setup.keep = Zachovať nastavenia a zoznam povolených počítačov?\nPoužijú sa, ak {app} znova nainštalujete.
+setup.leftovers = Niektoré súbory sa nepodarilo odstrániť. Reštartujte Windows a odstráňte priečinok {folder}

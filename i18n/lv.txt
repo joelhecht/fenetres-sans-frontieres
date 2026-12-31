@@ -1,0 +1,627 @@
+# Texts shown by the program, in Latvian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Latviešu
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Atcelt
+button.close = Aizvērt
+button.retry = Mēģināt vēlreiz
+# After a failed connection: stop trying
+button.give_up = Pārtraukt
+# Pause sharing, then resume it
+button.pause = Pauzēt
+button.resume = Atsākt
+button.connect = Izveidot savienojumu
+# Allow a blocked computer again
+button.unblock = Atbloķēt
+# Remove the permission given to a computer
+button.forget = Aizmirst
+button.forget_ask = Aizmirst…
+button.remove = Noņemt no saraksta
+# Opens the "Add a computer" window
+button.add_ask = Pievienot…
+button.add_to_list = Pievienot sarakstam
+# Position of the other computer relative to this one
+button.left = Pa kreisi
+button.right = Pa labi
+button.apply = Lietot
+button.display_settings = Atvērt displeja iestatījumus
+# Opens the question asked before installing a version
+button.install_ask = Instalēt…
+button.install = Instalēt
+button.skip_version = Izlaist šo versiju
+button.later = Vēlāk
+button.search = Meklēt tūlīt
+button.licenses = Skatīt licences
+button.check_again = Pārbaudīt vēlreiz
+button.copy = Kopēt
+button.open_log = Atvērt žurnālu
+# Turn the disabled display driver back on
+button.reactivate = Atkal ieslēgt
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Atvērt mapi
+# Read this file again after changing it
+button.reload = Ielādēt vēlreiz
+# Opens a menu: edit a translation, add a language…
+button.contribute = Piedalīties…
+# Start a translation: "Add a language" window
+button.create_file = Izveidot failu
+# Both computers show the same code
+button.code_matches = Kodi sakrīt
+button.refuse = Noraidīt
+
+# State of a switch, written next to it
+switch.on = Ieslēgts
+switch.off = Izslēgts
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = atlasīts
+narrator.more_actions = Citas darbības
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Iespējami konflikti: {programs}
+
+menu.dashboard = Atvērt vadības paneli
+menu.install = Instalēt versiju {version}…
+menu.diagnostics = Diagnostika
+menu.about = Par programmu
+menu.hide = Paslēpt šo ikonu
+
+status.starting = notiek startēšana…
+status.paused = pauzēts
+status.stopped = apturēts
+status.incomplete = nepilnīga instalācija
+status.changing = acumirkli…
+status.searching = meklē datoru {computer}…
+status.none = nav savienojuma ne ar vienu datoru
+status.connecting = veido savienojumu ar datoru {computer}…
+# Both computers show a code, which the user must compare
+status.code = kods salīdzināšanai ar datoru {computer}
+# {time}: 21:44
+status.connected = savienojums ar datoru {computer} kopš {time}
+status.connected_without_screens = savienojums ar datoru {computer}, bet ekrānus nevar koplietot
+status.updating = atjaunina uz versiju {version}…
+status.lost = savienojums ar datoru {computer} zudis, mēģina vēlreiz…
+status.test_mode = testa režīms kopš {time}
+status.disconnected = dators {computer} pārtrauca savienojumu
+status.waiting_for_other = dators {computer} gaida citu datoru
+# {available}: names of other computers, separated by commas
+status.not_found = dators {computer} nav atrasts; pieejami: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = dators {computer} ir savienots ar datoru {other_computer}
+status.accept_update_there = atjauninājums jāapstiprina datorā {computer}
+status.too_old_there = pārāk veca versija datorā {computer}
+status.update_needed = lai izveidotu savienojumu ar datoru {computer}, vajadzīgs atjauninājums
+status.too_old_here = pārāk veca versija savienojumam ar datoru {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (bez nosaukuma)
+# At the start of a sentence
+computer.other_capitalized = (bez nosaukuma)
+computer.unknown = (bez nosaukuma)
+computer.this_one = (šis dators)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Dators {computer} jau ir savienots ar datoru {other_computer}. Noklikšķiniet, lai izvēlētos citu datoru.
+notice.not_found = Dators {computer} nav atrasts. Noklikšķiniet, lai izvēlētos citu datoru.
+notice.version_needed = Savienojumam ar datoru {computer} ir vajadzīga versija {version}.
+# Follows the previous one
+notice.install = Noklikšķiniet, lai to instalētu.
+notice.screens_failed = Ekrānus vairs nevar koplietot. Lai novērstu problēmu, restartējiet Windows.
+notice.conflicts = Iespējami konflikti: {programs}. Noklikšķiniet, lai uzzinātu, ko darīt.
+
+# Result of an update
+result.installed = Versija {version} ir instalēta.
+result.kept = Atjaunināšana neizdevās. Saglabāta versija {version}.
+result.old_kept = Atjaunināšana neizdevās. Saglabāta iepriekšējā versija.
+result.failed = Atjaunināšana neizdevās. Pārinstalējiet {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Versija datorā {computer} ir pārāk veca, lai izveidotu savienojumu.
+versions.too_old_here = Versija šajā datorā ir pārāk veca, lai izveidotu savienojumu ar datoru {computer}.
+versions.accept_there = Apstipriniet atjauninājumu datorā {computer}.
+versions.update_from_dashboard = Atjauniniet to programmas {app} vadības panelī.
+versions.updating = Notiek atjaunināšana.
+versions.install_there = Instalējiet to pašu versiju datorā {computer}.
+versions.install_here = Instalējiet šajā datorā to pašu versiju, kas ir datorā {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Failu “{file}” nevarēja saglabāt datorā {computer}. Kopija ir saglabāta šajā datorā. Noklikšķiniet, lai to skatītu. Iemesls: {reason}.
+files.not_renamed = Failu “{file}” nevarēja pārdēvēt datorā {computer}: {reason}.
+files.not_deleted = Failu “{file}” nevarēja izdzēst no datora {computer}: {reason}.
+files.several_not_done = Neveiktās izmaiņas datorā {computer}: {count}. Pēdējā, failā “{file}”: {reason}.
+reason.modified = pa to laiku tas ir mainīts
+reason.not_writable = fails ir aizsargāts vai jau atvērts, vai disks ir pilns
+reason.connection_lost = sūtīšanas laikā zuda savienojums
+reason.name_taken = citam failam jau ir šāds nosaukums
+reason.folder_not_empty = šajā mapē ir citi faili
+reason.unknown = nezināms iemesls
+
+# Session over, files left on this computer
+files.one_left = Viens fails nav nokopēts datorā {computer}. Noklikšķiniet, lai to skatītu.
+files.several_left = Datorā {computer} nenokopētie faili: {count}. Noklikšķiniet, lai tos skatītu.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Visu disku nevar nokopēt. Atlasiet tajā esošos failus.
+copy.protected_folder = Mape “{path}” ir aizsargāta. Atlasiet tajā esošos failus.
+copy.too_many_files = “{path}” satur pārāk daudz failu (ne vairāk kā 65 536). Kopējiet saturu vairākās daļās.
+copy.unknown_reason = “{path}” nevar nokopēt datorā {computer}: nezināms iemesls.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} un {last}
+conflicts.running = Citas programmas, kas koplieto peli un tastatūru: {programs}.
+conflicts.explanation = Lietojot kopā, tās var traucēt cita citai: iestrēgusi pele, dubulti burti…\n\nLai no tā izvairītos:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: izslēdziet šo moduli programmā PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: aizveriet to un noņemiet no Windows startēšanas programmām.
+conflicts.solved = Problēma ir atrisināta: vairs nav iespējamu konfliktu ar citu programmu.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Savienojums ar datoru {computer}: kods {code}
+approval.title_done = Savienojums ar datoru {computer}
+approval.question = Vai koplietot ekrānus, peli un tastatūru ar datoru {computer}?
+approval.instruction = Apstipriniet tikai tad, ja datorā {computer} redzams tas pats kods.
+# Check box
+approval.block = Bloķēt datoru {computer}, ja noraidīšu
+# {seconds}: 25
+approval.countdown = Automātiska noraidīšana pēc {seconds} s
+approval.waiting = Gaida datoru {computer}…
+approval.accept_there = Apstipriniet kodu arī datorā {computer}.
+approval.refused = Dators {computer} noraidīja savienojumu
+approval.connection_lost = Savienojums ar datoru {computer} zuda
+approval.try_again = Lai mēģinātu vēlreiz, atveriet programmas {app} vadības paneli.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Savienojums — {app}
+connecting.to_computer = Veido savienojumu ar datoru {computer}…
+connecting.searching = Meklē datoru…
+connecting.in_progress = Veido savienojumu…
+# {computer}: the one still connected
+connecting.still_connected = Meklēšanas laikā savienojums ar datoru {computer} saglabājas.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Nevar izveidot savienojumu ar datoru {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = “Pārtraukt” atjauno savienojumu ar datoru {computer}.
+connecting.stays_connected = Savienojums ar datoru {computer} joprojām darbojas.
+# "Resume": the text of button.resume
+connecting.paused_here = Dators {computer} ir pauzēts. Vispirms noklikšķiniet uz “Atsākt” programmas {app} vadības panelī.
+connecting.sharing_paused_there = Koplietošana ir pauzēta datorā {computer}.
+connecting.busy = Dators {computer} jau ir savienots ar datoru {other_computer}.
+connecting.refused = Dators {computer} noraidīja savienojumu.
+connecting.connection_lost = Savienojums zuda.
+connecting.not_accepted_here = Pieprasījums šajā datorā netika apstiprināts.
+connecting.waiting_for_other = Dators {computer} gaida citu datoru.
+connecting.no_answer = Dators {computer} neatbild. Pārbaudiet, vai tas ir ieslēgts un tajā pašā tīklā.
+connecting.settings_not_saved = Iestatījumus nevar saglabāt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Atjauninājums — {app}
+update.question = Vai instalēt versiju {version}?
+update.explanation = To nodrošina dators {computer}. Koplietošana tiks pārtraukta apmēram uz minūti. Jūsu iestatījumi tiks saglabāti.
+update.explanation_website = Tā nāk no oficiālās vietnes. Koplietošana tiks pārtraukta apmēram uz minūti. Jūsu iestatījumi tiks saglabāti.
+update.no_longer_available = Šī versija vairs nav pieejama.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Datora pievienošana
+add.name = Datora nosaukums vai adrese
+add.port = Ports (neobligāts)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Piemēram, BIROJS vai 192.168.1.24. Adrese un ports ir redzami otrā datorā, lapas Datori augšdaļā.
+add.invalid_name = Ievadiet derīgu nosaukumu vai adresi bez atstarpēm.
+add.invalid_port = Portam jābūt no 1024 līdz 65535 vai jāpaliek tukšam.
+add.will_disconnect = Ja dators atbildēs, savienojums ar datoru {computer} tiks pārtraukts.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — savienojums zudis
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Nesenie
+list.frequent = Biežie
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = “{file}” nav pieejams. Iespējams, tas ir pārvietots, pārdēvēts vai izdzēsts. Vai noņemt to no saraksta?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Vadības panelis
+dashboard.action_failed = Darbība neizdevās. Mēģiniet vēlreiz.
+dashboard.setting_unavailable = Iestatījums pašlaik nav pieejams.
+
+page.computers = Datori
+page.layout = Izkārtojums
+page.updates = Atjauninājumi
+page.diagnostics = Diagnostika
+page.options = Opcijas
+page.about = Par programmu
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Nepilnīga instalācija
+connection.reinstall = Pārinstalējiet {app}.
+connection.paused = Koplietošana ir pauzēta
+# "Resume": the text of button.resume
+connection.resume = Lai atjaunotu savienojumu, noklikšķiniet uz “Atsākt”.
+connection.stopped = Koplietošana ir apturēta
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Atveriet lapu Diagnostika.
+connection.starting = Notiek startēšana…
+connection.connected = Savienojums ar datoru {computer}
+connection.without_screens = Ekrānus nevar koplietot. Atveriet lapu Diagnostika.
+connection.since = Kopš {time}.
+connection.none = Nav savienojuma ne ar vienu datoru
+connection.choose = Izvēlieties datoru zemāk.
+connection.check_computer = Pārbaudiet, vai tas ir ieslēgts un tajā pašā tīklā.
+connection.compare_codes = Apstipriniet tikai tad, ja abi kodi ir vienādi.
+# "Updates": the text of page.updates
+connection.see_updates = Atveriet lapu Atjauninājumi.
+
+# Titles of the parts of the page
+computers.allowed = Atļautie datori
+computers.blocked_title = Bloķētie datori
+computers.add = Datora pievienošana
+
+computers.this_one = Šis dators
+computers.this_one_named = Šis dators: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adrese {address}, ports {port}. Ievadiet tos citā datorā, ja tas neatrod šo.
+computers.port = Ports {port}. Ievadiet to citā datorā, ja tas neatrod šo.
+
+# Below the name of a computer
+computers.searching = Meklē…
+# {date}: 28/12/2026
+computers.not_found = Nav atrasts. Atļauts: {date}
+computers.paused = Pauzēts.
+computers.blocked = Bloķēts: {date}
+computers.never_connected = Savienojums nekad nav izveidots.
+computers.never_connected_port = Savienojums nekad nav izveidots (ports {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Savienots
+state.available = Pieejams
+state.busy = Savienots ar datoru {other_computer}
+state.sharing_paused = Koplietošana ir pauzēta datorā {computer}
+computers.state = {state}.
+computers.state_version = {state}, versija {version}.
+computers.state_older = {state}, vecāka versija.
+computers.state_newer = {state}, jaunāka versija.
+
+# No computer allowed yet
+computers.first = Lai varētu koplietot ekrānus, instalējiet {app} citā datorā
+computers.first_detail = Pēc tam tas parādīsies zemāk.
+computers.not_listed = Nav sarakstā?
+computers.not_listed_detail = Pievienojiet to pēc nosaukuma vai adreses.
+computers.list_unavailable = Saraksts pašlaik nav pieejams
+
+# Questions asked before acting
+question.connect = Vai izveidot savienojumu ar datoru {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Ja dators {computer} atbildēs, savienojums ar datoru {other_computer} tiks pārtraukts.
+question.unblock = Vai atbloķēt datoru {computer}?
+question.unblock_detail = Tas atkal varēs lūgt koplietošanas atļauju.
+question.pause = Vai pauzēt datoru {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Savienojums būs pārtraukts, līdz noklikšķināsiet uz “Atsākt”.
+question.forget = Vai aizmirst datoru {computer}?
+question.forget_detail = Koplietošanas atļauja būs jādod vēlreiz.
+question.forget_connected = Savienojums tiks pārtraukts. Koplietošanas atļauja būs jādod vēlreiz.
+question.pause_sharing = Vai pauzēt koplietošanu?
+question.pause_sharing_detail = Savienojums ar datoru {computer} tiks pārtraukts.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Ekrāni no kreisās uz labo: {screens}
+layout.other_screen = {number} datorā {computer}
+layout.position = Datora {computer} novietojums
+layout.position_other = Cita datora novietojums
+layout.custom = Pielāgots novietojums, iestatīts sistēmā Windows. Izvēloties pusi, tas tiks aizstāts.
+layout.unknown = Lai redzētu pašreizējo novietojumu, izveidojiet savienojumu.
+layout.centered = Centrēts vertikāli.
+layout.apply = Vai lietot šo novietojumu?
+layout.stays_connected = Savienojums netiks pārtraukts.
+layout.next_connection = Tas tiks izmantots nākamajā savienojuma reizē.
+layout.precise = Precīzs novietojums
+layout.precise_detail = Lai novietotu datoru {computer} augstāk, zemāk vai starp diviem ekrāniem, izmantojiet Windows iestatījumus.
+layout.precise_later = Pieejams Windows iestatījumos pēc savienojuma izveides.
+layout.failed = Ekrānus nevar pārvietot.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versija {version}
+updates.installing = Instalē versiju {version}…
+updates.interruption = Koplietošana ir pārtraukta apmēram uz minūti.
+updates.available = Ir pieejama versija {version}
+updates.needed = Tā ir vajadzīga savienojumam ar datoru {computer}.
+updates.current_version = Jums ir {version}.
+updates.newer_there = Datorā {computer} ir jaunāka versija
+updates.outdated_there = Dators {computer} nav atjaunināts
+updates.same_version = Jūsu datoros ir viena un tā pati versija
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} datoros {this_computer} un {computer}.
+updates.install_here = Instalējiet to pašu versiju šajā datorā.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Kad atļautā datorā ir jaunāka versija
+updates.automatic = Instalēt to automātiski
+updates.automatic_detail = Kad dators netiek lietots, vai tūlīt, ja tā vajadzīga savienojumam.
+updates.website_section = Oficiālā vietne
+updates.search = Meklēt jaunu versiju
+updates.checking = Notiek meklēšana…
+updates.up_to_date = Jums ir jaunākā versija.
+updates.unreachable = Oficiālā vietne neatbild. Mēģiniet vēlreiz vēlāk.
+updates.downloading = Lejupielāde: {percent}%
+updates.download_interrupted = Lejupielāde tika pārtraukta. Mēģiniet vēlreiz.
+updates.unverified = Atrasto versiju neizdevās pārbaudīt: tā netiks instalēta.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Versijai {version} ir nepieciešama vismaz sistēma {windows}.
+updates.weekly = Meklēt automātiski katru nedēļu
+updates.weekly_detail = Pirms instalēšanas vienmēr tiks prasīta jūsu piekrišana.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Valoda
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Windows valoda
+options.translations = Tulkojumi
+options.translations_detail = Izlabojiet tekstu vai pievienojiet valodu.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Rediģēt tulkojumu: {language}
+options.add_language = Pievienot valodu…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Cita valoda…
+options.report_error = Ziņot par kļūdu…
+options.send_translation = Nosūtīt manu tulkojumu…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (tests)
+# {file}: file name, such as pl.txt
+options.trial = Pārbaudāmais tulkojums: {file}
+options.trial_count = Pārtulkotie teksti: {count} no {total}. Kļūdas: {errors}.
+# After the first ten errors
+options.trial_more = Citas kļūdas: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Pārbaudāmie tulkojumi
+options.trials_detail = Izvēlieties kādu valodu sarakstā.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Valodas pievienošana
+new_language.name = Valodas nosaukums
+new_language.code = Kods
+new_language.help = Ierakstiet nosaukumu tā, kā to saka šajā valodā. Kodā ir divi vai trīs burti, piemēram, eo esperanto valodai. Kādas valsts variantam: fr-ca.
+new_language.invalid_name = Ievadiet valodas nosaukumu.
+new_language.invalid_code = Ievadiet divu vai trīs burtu kodu, piemēram, eo, vai kādas valsts variantu, piemēram, fr-ca.
+new_language.exists = Šī valoda jau ir valodu sarakstā.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = {line}. rinda, {name}: {error}
+translation.line = {line}. rinda: {error}
+translation.unreadable = failu nevar nolasīt, vai tas ir pārāk liels
+translation.encoding = saglabājiet failu UTF-8 formātā
+translation.format = rindai jābūt šādā formā: “nosaukums = teksts”
+translation.empty = tukšs teksts
+translation.duplicate = šis nosaukums jau ir izmantots iepriekš
+translation.unknown = nezināms nosaukums
+translation.braces = vārdi figūriekavās nav tie paši, kas angļu tekstā
+translation.too_long = pārāk garš teksts, ne vairāk kā {maximum} rakstzīmes
+translation.comma = pogā nedrīkst būt komats
+options.advanced = Papildu opcijas
+options.drag_image = Pielāgot attēla izmēru, velkot starp diviem ekrāniem ar atšķirīgu mērogu
+options.drag_image_detail = Izslēdziet šo opciju, ja attēls neseko pelei pareizi.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Koplietojiet logus, peli, tastatūru un starpliktuvi savos datoros un velciet un nometiet no viena uz otru.\nVersijas datums: {date}, protokols {number}.
+about.date = {date} plkst. {time}
+about.date_unknown = nezināms
+about.license = MIT licence
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Brīva programmatūra, nodrošināta bez garantijas.
+about.licenses_failed = Licences nevar parādīt.
+about.third_party = Trešo pušu programmatūra
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licence: {license}.\nAutori: {authors}
+about.installed = Instalētā versija: {driver}
+about.website = Programmas {program} vietne
+component.sudovda = Virtuālo ekrānu draiveris
+component.nefcon = Draivera instalēšana
+component.lz4 = Pārsūtīto attēlu saspiešana
+component.monocypher = Datu apmaiņas šifrēšana starp datoriem
+component.inno_setup = Programmas instalēšana
+license.mit = MIT
+license.mit_or_cc0 = MIT vai CC0 (publiskais īpašums)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause vai CC0 (publiskais īpašums)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = Trūkst SudoVDA
+driver.status = {driver} {version}, {status}
+driver.status_unknown = nezināms statuss
+driver.error = kļūda (kods {code})
+driver.running = darbojas
+driver.stopped = apturēts
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Pārbaudītie elementi
+diagnostics.checking = Notiek pārbaude…
+diagnostics.reactivating = Notiek atkārtota ieslēgšana…
+diagnostics.this_computer_only = Attiecas tikai uz šo datoru.
+diagnostics.copied = Diagnostika nokopēta.
+diagnostics.copy_failed = Nevar nokopēt. Mēģiniet vēlreiz.
+diagnostics.all_good = Viss ir kārtībā
+diagnostics.problems = Atrastās problēmas: {count}
+diagnostics.to_check = Pārbaudāmie elementi: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Programmas {app} {version} diagnostika, dators {computer}, {date} plkst. {time}
+
+# Items checked
+check.service = Windows pakalpojums
+check.sharing = Koplietošana
+check.keyboard = Tastatūra bloķēšanas ekrānā
+check.drag_and_drop = Vilkšana un nomešana
+check.screens = Ekrānu koplietošana
+check.taskbars = Uzdevumjosla
+check.connection = Savienojums
+check.versions = Versijas
+check.other_programs = Citas koplietošanas programmas
+check.windows = Windows versija
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = nav pārbaudīts
+finding.running = darbojas
+finding.paused = pauzēts
+finding.stopped = apturēts
+finding.not_installed = nav instalēts
+finding.starting_or_stopping = notiek startēšana vai apturēšana
+finding.sharing_answers = darbojas, atbild
+finding.stuck = iestrēdzis jau {seconds} s
+finding.sharing_silent = ir, bet neatbild
+finding.other_version = cita versija nekā šai ikonai
+finding.missing = trūkst
+finding.missing_like_service = trūkst, tāpat kā pakalpojuma
+finding.answers_in = atbild {milliseconds} ms laikā
+finding.program_frozen = programma ir iestrēgusi, neatbild
+finding.program_missing = programmas trūkst
+finding.drag_frozen = programma ir iestrēgusi
+finding.drag_admin_frozen = administratora logu programma ir iestrēgusi
+finding.drag_stopped = programma ir apturēta, restartēsies pēc {seconds} s
+finding.drag_admin_stopped = administratora logu programma ir apturēta, restartēsies pēc {seconds} s
+finding.starting = notiek startēšana
+finding.answers = atbild
+finding.not_in_use = pašlaik netiek lietots
+finding.driver_failed = virtuālo ekrānu draiveris nedarbojas
+finding.driver_disabled = virtuālo ekrānu draiveris ir izslēgts
+finding.reactivating = notiek atkārtota ieslēgšana
+finding.reactivation_failed = neizdevās atkal ieslēgt
+# {found} screens out of {expected}
+finding.screens_starting = notiek izveide, {found} no {expected}
+finding.screens_missing = tikai {found} no {expected}
+finding.screens_good = {found} no {expected}, draiveris darbojas normāli
+finding.taskbars_match = tāda pati kā datorā {computer}
+finding.taskbars_size = cita izmēra nekā datorā {computer}
+finding.taskbars_edge = citā ekrāna pusē nekā datorā {computer}
+finding.taskbars_screens = nav redzama tajos pašos ekrānos kā datorā {computer}
+finding.taskbars_compensated = {finding} (atšķirība kompensēta)
+finding.versions_unknown = būs zināmas pēc savienojuma izveides
+finding.compatible = saderīgas (protokols {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = nesaderīgas (protokols {other_protocol} datorā {computer}, {this_protocol} šajā datorā)
+finding.no_computer = nav savienojuma ne ar vienu datoru
+finding.no_program = neviena nedarbojas
+finding.programs_running = darbojas: {programs}
+finding.waiting_for_connection = gaida savienojumu
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, nav izmēģināta ar {app}
+
+# What to do
+advice.restart_or_reinstall = Restartējiet Windows. Ja problēma nepazūd, pārinstalējiet {app}.
+advice.restart = Restartējiet Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Noklikšķiniet uz “Atsākt” lapā Datori.
+advice.reinstall = Pārinstalējiet {app}.
+advice.one_minute = Pārbaudiet vēlreiz pēc minūtes.
+advice.few_seconds = Pārbaudiet vēlreiz pēc dažām sekundēm.
+advice.pause_then_resume = Ja problēma nepazūd, pauzējiet koplietošanu un pēc tam to atsāciet.
+advice.sign_in_again = Izrakstieties no Windows un pēc tam pierakstieties vēlreiz.
+advice.restarting_one_minute = Restartējas automātiski. Pārbaudiet vēlreiz pēc minūtes.
+advice.restarting_few_seconds = Restartējas automātiski. Pārbaudiet vēlreiz pēc dažām sekundēm.
+advice.local_keyboard = Pagaidām ievadiet savu Windows PIN vai paroli ar šī datora tastatūru.
+advice.drag_frozen = Vilkšana un nomešana vairs nedarbojas. Pauzējiet koplietošanu un pēc tam to atsāciet.
+advice.drag_coming_back = Vilkšana un nomešana atkal darbosies pēc dažām sekundēm.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Lai atkal koplietotu ekrānus, noklikšķiniet uz “Atkal ieslēgt”.
+advice.screens_coming_back = Notiek to atjaunošana. Pārbaudiet vēlreiz pēc dažām sekundēm.
+advice.taskbars = Maksimizētie logi var neietilpt precīzi. Sistēmā Windows iestatiet uzdevumjoslu vienādi katrā datorā.
+# "Computers": the text of page.computers
+advice.choose = Izvēlieties datoru lapā Datori.
+advice.check_network = Pārbaudiet tīklu un to, vai dators {computer} nav miega režīmā.
+advice.check_computer = Pārbaudiet, vai dators {computer} ir ieslēgts, tajā pašā tīklā un vai koplietošana tajā nav pauzēta.
+advice.quit_programs = Iespējami konflikti: aizveriet {programs}.
+advice.windows_untested = Dažu funkciju var nebūt, vai tās var darboties slikti.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = {app} versija {installed} jau ir instalēta. Tā ir jaunāka par šo ({package}), tāpēc nekas netika mainīts.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Programma {app} nav izmēģināta ar Windows 10. Dažu funkciju var nebūt, vai tās var darboties slikti.\nVai tomēr instalēt?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Instalēšana nav pabeigta. Restartējiet Windows un mēģiniet vēlreiz.\nJa tas atkārtojas, skatiet informāciju mapē {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = {app} ikona ir blakus pulkstenim. Instalējiet {app} arī savos citos datoros.
+setup.open_computers = Izvēlēties datoru, ar ko koplietot
+# Uninstalling: a Yes / No question
+setup.keep = Vai saglabāt iestatījumus un atļauto datoru sarakstu?\nTie tiks izmantoti, ja pārinstalēsiet {app}.
+setup.leftovers = Dažus failus neizdevās izdzēst. Restartējiet Windows un pēc tam izdzēsiet mapi {folder}

@@ -1,0 +1,627 @@
+# Texts shown by the program, in Bulgarian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Български
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Отказ
+button.close = Затваряне
+button.retry = Нов опит
+# After a failed connection: stop trying
+button.give_up = Прекратяване
+# Pause sharing, then resume it
+button.pause = Пауза
+button.resume = Продължаване
+button.connect = Свързване
+# Allow a blocked computer again
+button.unblock = Отблокиране
+# Remove the permission given to a computer
+button.forget = Забравяне
+button.forget_ask = Забравяне…
+button.remove = Премахване от списъка
+# Opens the "Add a computer" window
+button.add_ask = Добавяне…
+button.add_to_list = Добавяне в списъка
+# Position of the other computer relative to this one
+button.left = Отляво
+button.right = Отдясно
+button.apply = Прилагане
+button.display_settings = Отваряне на настройките на екрана
+# Opens the question asked before installing a version
+button.install_ask = Инсталиране…
+button.install = Инсталиране
+button.skip_version = Пропускане на тази версия
+button.later = По-късно
+button.search = Проверка сега
+button.licenses = Преглед на лицензите
+button.check_again = Повторна проверка
+button.copy = Копиране
+button.open_log = Отваряне на дневника
+# Turn the disabled display driver back on
+button.reactivate = Повторно включване
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Отваряне на папката
+# Read this file again after changing it
+button.reload = Презареждане
+# Opens a menu: edit a translation, add a language…
+button.contribute = Допринасяне…
+# Start a translation: "Add a language" window
+button.create_file = Създаване на файла
+# Both computers show the same code
+button.code_matches = Кодовете съвпадат
+button.refuse = Отхвърляне
+
+# State of a switch, written next to it
+switch.on = Включено
+switch.off = Изключено
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = избрано
+narrator.more_actions = Още действия
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Възможни конфликти с {programs}
+
+menu.dashboard = Отваряне на таблото
+menu.install = Инсталиране на версия {version}…
+menu.diagnostics = Диагностика
+menu.about = Относно
+menu.hide = Скриване на тази икона
+
+status.starting = стартиране…
+status.paused = на пауза
+status.stopped = спряно
+status.incomplete = непълна инсталация
+status.changing = един момент…
+status.searching = търсене на {computer}…
+status.none = няма свързан компютър
+status.connecting = свързване с {computer}…
+# Both computers show a code, which the user must compare
+status.code = код за сравнение с {computer}
+# {time}: 21:44
+status.connected = свързан с {computer} от {time}
+status.connected_without_screens = свързан с {computer}, но екраните не могат да се споделят
+status.updating = актуализиране до версия {version}…
+status.lost = връзката с {computer} е загубена, нов опит…
+status.test_mode = тестов режим от {time}
+status.disconnected = {computer} прекъсна връзката
+status.waiting_for_other = {computer} чака друг компютър
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} не е намерен; налични: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} е свързан с {other_computer}
+status.accept_update_there = актуализация за приемане на {computer}
+status.too_old_there = твърде стара версия на {computer}
+status.update_needed = нужна е актуализация за свързване с {computer}
+status.too_old_here = твърде стара версия за свързване с {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = друг компютър
+# At the start of a sentence
+computer.other_capitalized = Друг компютър
+computer.unknown = неизвестен компютър
+computer.this_one = този компютър
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} вече е свързан с {other_computer}. Щракнете, за да изберете друг компютър.
+notice.not_found = {computer} не е намерен. Щракнете, за да изберете друг компютър.
+notice.version_needed = За свързване с {computer} е нужна версия {version}.
+# Follows the previous one
+notice.install = Щракнете, за да я инсталирате.
+notice.screens_failed = Екраните вече не могат да се споделят. Рестартирайте Windows, за да отстраните проблема.
+notice.conflicts = Възможни конфликти с {programs}. Щракнете, за да разберете какво да направите.
+
+# Result of an update
+result.installed = Версия {version} е инсталирана.
+result.kept = Актуализацията е неуспешна. Запазена е версия {version}.
+result.old_kept = Актуализацията е неуспешна. Запазена е предишната версия.
+result.failed = Актуализацията е неуспешна. Инсталирайте отново {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Версията на {computer} е твърде стара за свързване.
+versions.too_old_here = Версията на този компютър е твърде стара за свързване с {computer}.
+versions.accept_there = Приемете актуализацията на {computer}.
+versions.update_from_dashboard = Актуализирайте я от таблото на {app}.
+versions.updating = Актуализацията е в ход.
+versions.install_there = Инсталирайте същата версия на {computer}.
+versions.install_here = Инсталирайте на този компютър същата версия като на {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = „{file}“ не можа да се запише на {computer}. Запазено е копие на този компютър. Щракнете, за да го видите. Причина: {reason}.
+files.not_renamed = „{file}“ не можа да се преименува на {computer}: {reason}.
+files.not_deleted = „{file}“ не можа да се изтрие от {computer}: {reason}.
+files.several_not_done = Неизвършени промени на {computer}: {count}. Последната, в „{file}“: {reason}.
+reason.modified = междувременно е променен
+reason.not_writable = файлът е защитен или вече отворен, или дискът е пълен
+reason.connection_lost = връзката е прекъсната при изпращането
+reason.name_taken = друг файл вече има това име
+reason.folder_not_empty = тази папка съдържа други файлове
+reason.unknown = неизвестна причина
+
+# Session over, files left on this computer
+files.one_left = Един файл не е копиран на {computer}. Щракнете, за да го видите.
+files.several_left = Файлове, които не са копирани на {computer}: {count}. Щракнете, за да ги видите.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Цяло устройство не може да се копира. Изберете файловете в него.
+copy.protected_folder = Папката „{path}“ е защитена. Изберете файловете в нея.
+copy.too_many_files = „{path}“ съдържа твърде много файлове (най-много 65 536). Копирайте съдържанието на няколко пъти.
+copy.unknown_reason = „{path}“ не може да се копира на {computer}: неизвестна причина.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} и {last}
+conflicts.running = Други програми, които споделят мишката и клавиатурата: {programs}.
+conflicts.explanation = Когато се използват заедно, може да си пречат: блокирана мишка, двойни букви…\n\nЗа да го избегнете:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: изключете този модул в PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: затворете програмата и я премахнете от стартирането на Windows.
+conflicts.solved = Проблемът е решен: няма повече възможни конфликти с друга програма.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Свързване с {computer}: код {code}
+approval.title_done = Свързване с {computer}
+approval.question = Да се споделят ли екраните, мишката и клавиатурата с {computer}?
+approval.instruction = Приемете само ако {computer} показва същия код.
+# Check box
+approval.block = Блокиране на {computer}, ако отхвърля
+# {seconds}: 25
+approval.countdown = Автоматично отхвърляне след {seconds} сек
+approval.waiting = Изчакване на {computer}…
+approval.accept_there = Приемете кода и на {computer}.
+approval.refused = {computer} отхвърли връзката
+approval.connection_lost = Връзката с {computer} е прекъсната
+approval.try_again = За нов опит отворете таблото на {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Връзка — {app}
+connecting.to_computer = Свързване с {computer}…
+connecting.searching = Търсене на компютъра…
+connecting.in_progress = Свързване…
+# {computer}: the one still connected
+connecting.still_connected = Оставате свързани с {computer} по време на търсенето.
+# Time left
+connecting.time_left = {seconds} сек
+connecting.failed = Не може да се осъществи връзка с {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Прекратяване“ ви свързва отново с {computer}.
+connecting.stays_connected = Все още сте свързани с {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} е на пауза. Първо щракнете върху „Продължаване“ в таблото на {app}.
+connecting.sharing_paused_there = Споделянето е на пауза на {computer}.
+connecting.busy = {computer} вече е свързан с {other_computer}.
+connecting.refused = {computer} отхвърли връзката.
+connecting.connection_lost = Връзката е прекъсната.
+connecting.not_accepted_here = Заявката не е приета на този компютър.
+connecting.waiting_for_other = {computer} чака друг компютър.
+connecting.no_answer = {computer} не отговаря. Проверете дали е включен и в същата мрежа.
+connecting.settings_not_saved = Настройките не могат да се запишат.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Актуализация — {app}
+update.question = Да се инсталира ли версия {version}?
+update.explanation = Тя се предоставя от {computer}. Споделянето ще бъде прекъснато за около минута. Настройките ви ще бъдат запазени.
+update.explanation_website = Тя идва от официалния уебсайт. Споделянето ще бъде прекъснато за около минута. Настройките ви ще бъдат запазени.
+update.no_longer_available = Тази версия вече не е налична.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Добавяне на компютър
+add.name = Име или адрес на компютъра
+add.port = Порт (по избор)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Например OFIS или 192.168.1.24. Адресът и портът са показани на другия компютър, в горната част на страницата „Компютри“.
+add.invalid_name = Въведете валидно име или адрес, без интервали.
+add.invalid_port = Портът трябва да е между 1024 и 65535 или да остане празен.
+add.will_disconnect = Ако компютърът отговори, връзката ви с {computer} ще бъде прекъсната.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — връзката е загубена
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Скорошни
+list.frequent = Често използвани
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = „{file}“ не е налично. Може да е преместено, преименувано или изтрито. Да се премахне ли от списъка?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Табло
+dashboard.action_failed = Действието е неуспешно. Опитайте отново.
+dashboard.setting_unavailable = Настройката не е налична в момента.
+
+page.computers = Компютри
+page.layout = Разположение
+page.updates = Актуализации
+page.diagnostics = Диагностика
+page.options = Опции
+page.about = Относно
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Непълна инсталация
+connection.reinstall = Инсталирайте отново {app}.
+connection.paused = Споделянето е на пауза
+# "Resume": the text of button.resume
+connection.resume = Щракнете върху „Продължаване“, за да се свържете отново.
+connection.stopped = Споделянето е спряно
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Отворете страницата „Диагностика“.
+connection.starting = Стартиране…
+connection.connected = Свързан с {computer}
+connection.without_screens = Екраните не могат да се споделят. Отворете страницата „Диагностика“.
+connection.since = От {time}.
+connection.none = Няма свързан компютър
+connection.choose = Изберете компютър по-долу.
+connection.check_computer = Проверете дали е включен и в същата мрежа.
+connection.compare_codes = Приемете само ако двата кода са еднакви.
+# "Updates": the text of page.updates
+connection.see_updates = Отворете страницата „Актуализации“.
+
+# Titles of the parts of the page
+computers.allowed = Разрешени компютри
+computers.blocked_title = Блокирани компютри
+computers.add = Добавяне на компютър
+
+computers.this_one = Този компютър
+computers.this_one_named = Този компютър: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Адрес {address}, порт {port}. Въведете ги на друг компютър, ако той не намира този.
+computers.port = Порт {port}. Въведете го на друг компютър, ако той не намира този.
+
+# Below the name of a computer
+computers.searching = Търсене…
+# {date}: 28/12/2026
+computers.not_found = Не е намерен. Разрешен на: {date}
+computers.paused = На пауза.
+computers.blocked = Блокиран на: {date}
+computers.never_connected = Никога не е свързван.
+computers.never_connected_port = Никога не е свързван (порт {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Свързан
+state.available = Наличен
+state.busy = Свързан с {other_computer}
+state.sharing_paused = Споделянето е на пауза на {computer}
+computers.state = {state}.
+computers.state_version = {state}, версия {version}.
+computers.state_older = {state}, по-стара версия.
+computers.state_newer = {state}, по-нова версия.
+
+# No computer allowed yet
+computers.first = Инсталирайте {app} на друг компютър, за да можете да споделяте екраните
+computers.first_detail = След това той ще се появи по-долу.
+computers.not_listed = Не е в списъка?
+computers.not_listed_detail = Добавете го по име или адрес.
+computers.list_unavailable = Списъкът не е наличен в момента
+
+# Questions asked before acting
+question.connect = Свързване с {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Ако {computer} отговори, връзката ви с {other_computer} ще бъде прекъсната.
+question.unblock = Отблокиране на {computer}?
+question.unblock_detail = Ще може отново да поиска разрешение за споделяне.
+question.pause = Пауза на {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Връзката ще бъде прекъсната, докато не щракнете върху „Продължаване“.
+question.forget = Забравяне на {computer}?
+question.forget_detail = Разрешението за споделяне ще трябва да се даде отново.
+question.forget_connected = Връзката ще бъде прекъсната. Разрешението за споделяне ще трябва да се даде отново.
+question.pause_sharing = Пауза на споделянето?
+question.pause_sharing_detail = Връзката с {computer} ще бъде прекъсната.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Екрани, отляво надясно: {screens}
+layout.other_screen = {number} на {computer}
+layout.position = Положение на {computer}
+layout.position_other = Положение на друг компютър
+layout.custom = Персонализирано положение, зададено в Windows. Изборът на страна ще го замени.
+layout.unknown = Свържете се, за да видите текущото положение.
+layout.centered = Центриран по вертикала.
+layout.apply = Да се приложи ли това положение?
+layout.stays_connected = Връзката няма да бъде прекъсната.
+layout.next_connection = Ще се използва при следващото свързване.
+layout.precise = Точно положение
+layout.precise_detail = За да поставите {computer} по-високо, по-ниско или между два екрана, използвайте настройките на Windows.
+layout.precise_later = Налично в настройките на Windows след свързване.
+layout.failed = Екраните не могат да се преместят.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Версия {version}
+updates.installing = Инсталиране на версия {version}…
+updates.interruption = Споделянето се прекъсва за около минута.
+updates.available = Налична е версия {version}
+updates.needed = Тя е нужна за свързване с {computer}.
+updates.current_version = Имате версия {version}.
+updates.newer_there = {computer} има по-нова версия
+updates.outdated_there = {computer} не е актуализиран
+updates.same_version = Компютрите ви имат една и съща версия
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} на {this_computer} и {computer}.
+updates.install_here = Инсталирайте същата версия на този компютър.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Когато разрешен компютър има по-нова версия
+updates.automatic = Автоматично инсталиране
+updates.automatic_detail = Докато компютърът не се използва или веднага, ако е нужна за свързване.
+updates.website_section = Официален уебсайт
+updates.search = Проверка за нова версия
+updates.checking = Проверка…
+updates.up_to_date = Имате най-новата версия.
+updates.unreachable = Официалният уебсайт не отговаря. Опитайте отново по-късно.
+updates.downloading = Изтегляне: {percent}%
+updates.download_interrupted = Изтеглянето беше прекъснато. Опитайте отново.
+updates.unverified = Намерената версия не можа да бъде проверена: няма да бъде инсталирана.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Версия {version} изисква поне {windows}.
+updates.weekly = Автоматична проверка всяка седмица
+updates.weekly_detail = Винаги ще бъдете питани преди инсталиране.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Език
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Езикът на Windows
+options.translations = Преводи
+options.translations_detail = Поправете текст или добавете език.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Редактиране на превода: {language}
+options.add_language = Добавяне на език…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Друг език…
+options.report_error = Съобщаване за грешка…
+options.send_translation = Изпращане на моя превод…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (тест)
+# {file}: file name, such as pl.txt
+options.trial = Превод, който се тества: {file}
+options.trial_count = Преведени текстове: {count} от {total}. Грешки: {errors}.
+# After the first ten errors
+options.trial_more = Още грешки: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Преводи за тестване
+options.trials_detail = Изберете един от списъка с езици.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Добавяне на език
+new_language.name = Име на езика
+new_language.code = Код
+new_language.help = Напишете името така, както се казва на този език. Кодът има две или три букви, например eo за есперанто. За вариант на дадена държава: fr-ca.
+new_language.invalid_name = Въведете името на езика.
+new_language.invalid_code = Въведете код от две или три букви, например eo, или вариант на дадена държава, например fr-ca.
+new_language.exists = Този език вече е в списъка с езици.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Ред {line}, {name}: {error}
+translation.line = Ред {line}: {error}
+translation.unreadable = файлът не може да се прочете или е твърде голям
+translation.encoding = запишете файла във формат UTF-8
+translation.format = редът трябва да изглежда така: „име = текст“
+translation.empty = празен текст
+translation.duplicate = това име вече е използвано по-горе
+translation.unknown = неизвестно име
+translation.braces = думите във фигурни скоби не са тези от английския текст
+translation.too_long = твърде дълъг текст, най-много {maximum} знака
+translation.comma = в бутон не се допуска запетая
+options.advanced = Разширени опции
+options.drag_image = Напасване на размера на изображението при плъзгане между два екрана с различен мащаб
+options.drag_image_detail = Изключете тази опция, ако изображението не следва правилно мишката.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Споделяйте прозорци, мишка, клавиатура и клипборд между компютрите си и плъзгайте и пускайте от единия на другия.\nВерсия: {date}, протокол {number}.
+about.date = {date} в {time}
+about.date_unknown = неизвестна дата
+about.license = Лиценз MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Свободен софтуер, предоставен без гаранция.
+about.licenses_failed = Лицензите не могат да се покажат.
+about.third_party = Софтуер на трети страни
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Лиценз {license}.\nСъздадено от {authors}
+about.installed = Инсталирана версия: {driver}
+about.website = Уебсайт на {program}
+component.sudovda = Драйвер за виртуални екрани
+component.nefcon = Инсталиране на драйвера
+component.lz4 = Компресиране на предаваните изображения
+component.monocypher = Шифроване на обмена между компютрите
+component.inno_setup = Инсталиране на програмата
+license.mit = MIT
+license.mit_or_cc0 = MIT или CC0 (обществено достояние)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause или CC0 (обществено достояние)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA липсва
+driver.status = {driver} {version}, {status}
+driver.status_unknown = неизвестно състояние
+driver.error = грешка (код {code})
+driver.running = работи
+driver.stopped = спрян
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Проверени елементи
+diagnostics.checking = Проверява се…
+diagnostics.reactivating = Включва се отново…
+diagnostics.this_computer_only = Отнася се само за този компютър.
+diagnostics.copied = Диагностиката е копирана.
+diagnostics.copy_failed = Копирането е неуспешно. Опитайте отново.
+diagnostics.all_good = Всичко е наред
+diagnostics.problems = Открити проблеми: {count}
+diagnostics.to_check = Елементи за проверка: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Диагностика на {app} {version}, компютър {computer}, {date} в {time}
+
+# Items checked
+check.service = Услуга на Windows
+check.sharing = Споделяне
+check.keyboard = Клавиатура на заключения екран
+check.drag_and_drop = Плъзгане и пускане
+check.screens = Споделяне на екраните
+check.taskbars = Лента на задачите
+check.connection = Връзка
+check.versions = Версии
+check.other_programs = Други програми за споделяне
+check.windows = Версия на Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = не е проверено
+finding.running = работи
+finding.paused = на пауза
+finding.stopped = не работи
+finding.not_installed = не е инсталирано
+finding.starting_or_stopping = стартира се или се спира
+finding.sharing_answers = работи, отговаря
+finding.stuck = блокирано от {seconds} сек
+finding.sharing_silent = стартирано, но не отговаря
+finding.other_version = различна версия от тази на иконата
+finding.missing = липсва
+finding.missing_like_service = липсва, както и услугата
+finding.answers_in = отговаря за {milliseconds} мсек
+finding.program_frozen = програмата е блокирала, няма отговор
+finding.program_missing = програмата липсва
+finding.drag_frozen = програмата е блокирала
+finding.drag_admin_frozen = програмата за администраторски прозорци е блокирала
+finding.drag_stopped = програмата е спряна, рестартиране след {seconds} сек
+finding.drag_admin_stopped = програмата за администраторски прозорци е спряна, рестартиране след {seconds} сек
+finding.starting = стартира се
+finding.answers = отговаря
+finding.not_in_use = не се използва в момента
+finding.driver_failed = драйверът за виртуални екрани не работи
+finding.driver_disabled = драйверът за виртуални екрани е изключен
+finding.reactivating = включва се отново
+finding.reactivation_failed = повторното включване е неуспешно
+# {found} screens out of {expected}
+finding.screens_starting = създават се, {found} от {expected}
+finding.screens_missing = само {found} от {expected}
+finding.screens_good = {found} от {expected}, драйверът работи нормално
+finding.taskbars_match = както на {computer}
+finding.taskbars_size = с различен размер от тази на {computer}
+finding.taskbars_edge = не е от същата страна на екрана като на {computer}
+finding.taskbars_screens = не се показва на същите екрани като на {computer}
+finding.taskbars_compensated = {finding} (разликата е компенсирана)
+finding.versions_unknown = ще са известни след свързване
+finding.compatible = съвместими (протокол {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = несъвместими (протокол {other_protocol} на {computer}, {this_protocol} на този компютър)
+finding.no_computer = няма свързан компютър
+finding.no_program = няма работещи
+finding.programs_running = работят: {programs}
+finding.waiting_for_connection = изчаква се връзка
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, не е изпробвана с {app}
+
+# What to do
+advice.restart_or_reinstall = Рестартирайте Windows. Ако проблемът продължава, инсталирайте отново {app}.
+advice.restart = Рестартирайте Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Щракнете върху „Продължаване“ на страницата „Компютри“.
+advice.reinstall = Инсталирайте отново {app}.
+advice.one_minute = Проверете отново след минута.
+advice.few_seconds = Проверете отново след няколко секунди.
+advice.pause_then_resume = Ако проблемът продължава, поставете споделянето на пауза и после го продължете.
+advice.sign_in_again = Излезте от Windows и после влезте отново.
+advice.restarting_one_minute = Рестартира се само. Проверете отново след минута.
+advice.restarting_few_seconds = Рестартира се само. Проверете отново след няколко секунди.
+advice.local_keyboard = Междувременно въведете своя ПИН или парола за Windows от клавиатурата на този компютър.
+advice.drag_frozen = Плъзгането и пускането вече не работи. Поставете споделянето на пауза и после го продължете.
+advice.drag_coming_back = Плъзгането и пускането ще заработи отново след няколко секунди.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Щракнете върху „Повторно включване“, за да споделяте отново екраните.
+advice.screens_coming_back = Те се възстановяват. Проверете отново след няколко секунди.
+advice.taskbars = Увеличените прозорци може да не прилягат добре. В Windows настройте лентата на задачите по един и същ начин на всеки компютър.
+# "Computers": the text of page.computers
+advice.choose = Изберете компютър на страницата „Компютри“.
+advice.check_network = Проверете мрежата и дали {computer} не е в режим на заспиване.
+advice.check_computer = Проверете дали {computer} е включен, в същата мрежа и дали споделянето на него не е на пауза.
+advice.quit_programs = Възможни конфликти: затворете {programs}.
+advice.windows_untested = Някои функции може да липсват или да не работят добре.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Версия {installed} на {app} вече е инсталирана. Тя е по-нова от тази ({package}) и нищо не е променено.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} не е изпробвана с Windows 10. Някои функции може да липсват или да не работят добре.\nДа се инсталира ли въпреки това?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Инсталирането не е завършено. Рестартирайте Windows и опитайте отново.\nАко това се повтори, вижте подробностите в {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Иконата на {app} е до часовника. Инсталирайте {app} и на другите си компютри.
+setup.open_computers = Избор на компютър за споделяне
+# Uninstalling: a Yes / No question
+setup.keep = Да се запазят ли настройките и списъкът с разрешени компютри?\nТе ще се използват, ако инсталирате отново {app}.
+setup.leftovers = Някои файлове не можаха да бъдат изтрити. Рестартирайте Windows и изтрийте папката {folder}

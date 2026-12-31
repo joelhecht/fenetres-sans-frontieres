@@ -1,0 +1,627 @@
+# Texts shown by the program, in Swedish: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Svenska
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Avbryt
+button.close = Stäng
+button.retry = Försök igen
+# After a failed connection: stop trying
+button.give_up = Ge upp
+# Pause sharing, then resume it
+button.pause = Pausa
+button.resume = Återuppta
+button.connect = Anslut
+# Allow a blocked computer again
+button.unblock = Häv blockeringen
+# Remove the permission given to a computer
+button.forget = Glöm
+button.forget_ask = Glöm…
+button.remove = Ta bort från listan
+# Opens the "Add a computer" window
+button.add_ask = Lägg till…
+button.add_to_list = Lägg till i listan
+# Position of the other computer relative to this one
+button.left = Till vänster
+button.right = Till höger
+button.apply = Använd
+button.display_settings = Öppna bildskärmsinställningar
+# Opens the question asked before installing a version
+button.install_ask = Installera…
+button.install = Installera
+button.skip_version = Hoppa över den här versionen
+button.later = Senare
+button.search = Sök nu
+button.licenses = Visa licenser
+button.check_again = Kontrollera igen
+button.copy = Kopiera
+button.open_log = Öppna loggen
+# Turn the disabled display driver back on
+button.reactivate = Aktivera igen
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Öppna mappen
+# Read this file again after changing it
+button.reload = Läs in igen
+# Opens a menu: edit a translation, add a language…
+button.contribute = Bidra…
+# Start a translation: "Add a language" window
+button.create_file = Skapa filen
+# Both computers show the same code
+button.code_matches = Koderna stämmer överens
+button.refuse = Neka
+
+# State of a switch, written next to it
+switch.on = På
+switch.off = Av
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = valt
+narrator.more_actions = Fler åtgärder
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Möjliga konflikter med {programs}
+
+menu.dashboard = Öppna översikten
+menu.install = Installera version {version}…
+menu.diagnostics = Diagnostik
+menu.about = Om
+menu.hide = Dölj den här ikonen
+
+status.starting = startar…
+status.paused = pausad
+status.stopped = stoppad
+status.incomplete = ofullständig installation
+status.changing = ett ögonblick…
+status.searching = söker efter {computer}…
+status.none = ingen dator ansluten
+status.connecting = ansluter till {computer}…
+# Both computers show a code, which the user must compare
+status.code = kod att jämföra med {computer}
+# {time}: 21:44
+status.connected = ansluten till {computer} sedan {time}
+status.connected_without_screens = ansluten till {computer}, men skärmar kan inte delas
+status.updating = uppdaterar till version {version}…
+status.lost = anslutningen till {computer} bröts, försöker igen…
+status.test_mode = testläge sedan {time}
+status.disconnected = {computer} har kopplat från
+status.waiting_for_other = {computer} väntar på en annan dator
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} hittades inte; tillgängliga: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} är ansluten till {other_computer}
+status.accept_update_there = uppdatering att godkänna på {computer}
+status.too_old_there = för gammal version på {computer}
+status.update_needed = uppdatering krävs för att ansluta till {computer}
+status.too_old_here = för gammal version för att ansluta till {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = en annan dator
+# At the start of a sentence
+computer.other_capitalized = En annan dator
+computer.unknown = en okänd dator
+computer.this_one = den här datorn
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} är redan ansluten till {other_computer}. Klicka för att välja en annan dator.
+notice.not_found = {computer} hittades inte. Klicka för att välja en annan dator.
+notice.version_needed = Version {version} krävs för att ansluta till {computer}.
+# Follows the previous one
+notice.install = Klicka för att installera den.
+notice.screens_failed = Skärmar kan inte längre delas. Starta om Windows för att lösa problemet.
+notice.conflicts = Möjliga konflikter med {programs}. Klicka för att se vad du kan göra.
+
+# Result of an update
+result.installed = Version {version} är installerad.
+result.kept = Uppdateringen misslyckades. Version {version} har behållits.
+result.old_kept = Uppdateringen misslyckades. Den tidigare versionen har behållits.
+result.failed = Uppdateringen misslyckades. Installera om {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Versionen på {computer} är för gammal för att ansluta.
+versions.too_old_here = Versionen på den här datorn är för gammal för att ansluta till {computer}.
+versions.accept_there = Godkänn uppdateringen på {computer}.
+versions.update_from_dashboard = Uppdatera den från översikten i {app}.
+versions.updating = Uppdateringen pågår.
+versions.install_there = Installera samma version på {computer}.
+versions.install_here = Installera samma version på den här datorn som på {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Det gick inte att spara "{file}" på {computer}. En kopia finns kvar på den här datorn. Klicka för att se den. Orsak: {reason}.
+files.not_renamed = Det gick inte att byta namn på "{file}" på {computer}: {reason}.
+files.not_deleted = Det gick inte att ta bort "{file}" från {computer}: {reason}.
+files.several_not_done = Ändringar som inte gjordes på {computer}: {count}. Den senaste, i "{file}": {reason}.
+reason.modified = filen har ändrats under tiden
+reason.not_writable = filen är skyddad eller redan öppen, eller så är disken full
+reason.connection_lost = anslutningen bröts under överföringen
+reason.name_taken = en annan fil har redan det här namnet
+reason.folder_not_empty = den här mappen innehåller andra filer
+reason.unknown = okänd orsak
+
+# Session over, files left on this computer
+files.one_left = En fil kopierades inte till {computer}. Klicka för att se den.
+files.several_left = Filer som inte kopierades till {computer}: {count}. Klicka för att se dem.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Det går inte att kopiera en hel enhet. Markera filerna i den.
+copy.protected_folder = Mappen "{path}" är skyddad. Markera filerna i den.
+copy.too_many_files = "{path}" innehåller för många filer (högst 65 536). Kopiera innehållet i flera omgångar.
+copy.unknown_reason = Det går inte att kopiera "{path}" till {computer}: okänd orsak.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} och {last}
+conflicts.running = Andra program som delar mus och tangentbord: {programs}.
+conflicts.explanation = Om de används samtidigt kan de störa varandra: mus som fastnar, dubbla bokstäver…\n\nSå undviker du det:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mus utan gränser
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: stäng av den här modulen i PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: avsluta programmet och ta bort det från Windows autostart.
+conflicts.solved = Problemet är löst: inga fler möjliga konflikter med något annat program.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Anslutning till {computer}: kod {code}
+approval.title_done = Anslutning till {computer}
+approval.question = Dela skärmar, mus och tangentbord med {computer}?
+approval.instruction = Godkänn bara om {computer} visar samma kod.
+# Check box
+approval.block = Blockera {computer} om jag nekar
+# {seconds}: 25
+approval.countdown = Nekas automatiskt om {seconds} s
+approval.waiting = Väntar på {computer}…
+approval.accept_there = Godkänn koden på {computer} också.
+approval.refused = {computer} nekade anslutningen
+approval.connection_lost = Anslutningen till {computer} bröts
+approval.try_again = Öppna översikten i {app} om du vill försöka igen.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Anslutning — {app}
+connecting.to_computer = Ansluter till {computer}…
+connecting.searching = Söker efter datorn…
+connecting.in_progress = Ansluter…
+# {computer}: the one still connected
+connecting.still_connected = Du är fortfarande ansluten till {computer} under sökningen.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Det går inte att ansluta till {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = "Ge upp" ansluter dig till {computer} igen.
+connecting.stays_connected = Du är fortfarande ansluten till {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} är pausad. Klicka först på "Återuppta" i översikten i {app}.
+connecting.sharing_paused_there = Delningen är pausad på {computer}.
+connecting.busy = {computer} är redan ansluten till {other_computer}.
+connecting.refused = {computer} nekade anslutningen.
+connecting.connection_lost = Anslutningen bröts.
+connecting.not_accepted_here = Begäran godkändes inte på den här datorn.
+connecting.waiting_for_other = {computer} väntar på en annan dator.
+connecting.no_answer = {computer} svarar inte. Kontrollera att den är på och i samma nätverk.
+connecting.settings_not_saved = Det går inte att spara inställningarna.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Uppdatering — {app}
+update.question = Installera version {version}?
+update.explanation = Den kommer från {computer}. Delningen avbryts i ungefär en minut. Dina inställningar behålls.
+update.explanation_website = Den kommer från den officiella webbplatsen. Delningen avbryts i ungefär en minut. Dina inställningar behålls.
+update.no_longer_available = Den här versionen är inte längre tillgänglig.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Lägg till en dator
+add.name = Datorns namn eller adress
+add.port = Port (valfritt)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Till exempel KONTOR eller 192.168.1.24. Adressen och porten visas där högst upp på sidan Datorer.
+add.invalid_name = Ange ett giltigt namn eller en giltig adress, utan mellanslag.
+add.invalid_port = Porten måste vara mellan 1024 och 65535, eller lämnas tom.
+add.will_disconnect = Om datorn svarar kopplas du från {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — anslutningen bröts
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Senaste
+list.frequent = Ofta använda
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = "{file}" är inte tillgänglig. Filen kan ha flyttats, bytt namn eller tagits bort. Vill du ta bort den från listan?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Översikt
+dashboard.action_failed = Åtgärden misslyckades. Försök igen.
+dashboard.setting_unavailable = Inställningen är inte tillgänglig just nu.
+
+page.computers = Datorer
+page.layout = Placering
+page.updates = Uppdateringar
+page.diagnostics = Diagnostik
+page.options = Alternativ
+page.about = Om
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Ofullständig installation
+connection.reinstall = Installera om {app}.
+connection.paused = Delningen är pausad
+# "Resume": the text of button.resume
+connection.resume = Klicka på "Återuppta" för att ansluta igen.
+connection.stopped = Delningen är stoppad
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Öppna sidan Diagnostik.
+connection.starting = Startar…
+connection.connected = Ansluten till {computer}
+connection.without_screens = Skärmar kan inte delas. Öppna sidan Diagnostik.
+connection.since = Sedan {time}.
+connection.none = Ingen dator ansluten
+connection.choose = Välj en nedan.
+connection.check_computer = Kontrollera att den är på och i samma nätverk.
+connection.compare_codes = Godkänn bara om båda koderna är identiska.
+# "Updates": the text of page.updates
+connection.see_updates = Öppna sidan Uppdateringar.
+
+# Titles of the parts of the page
+computers.allowed = Tillåtna datorer
+computers.blocked_title = Blockerade datorer
+computers.add = Lägg till en dator
+
+computers.this_one = Den här datorn
+computers.this_one_named = Den här datorn: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adress {address}, port {port}. Ange dem på en annan dator om den inte hittar den här.
+computers.port = Port {port}. Ange den på en annan dator om den inte hittar den här.
+
+# Below the name of a computer
+computers.searching = Söker…
+# {date}: 28/12/2026
+computers.not_found = Hittades inte. Tillåten {date}.
+computers.paused = Pausad.
+computers.blocked = Blockerad {date}.
+computers.never_connected = Aldrig ansluten.
+computers.never_connected_port = Aldrig ansluten (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Ansluten
+state.available = Tillgänglig
+state.busy = Ansluten till {other_computer}
+state.sharing_paused = Delningen är pausad på {computer}
+computers.state = {state}.
+computers.state_version = {state}, version {version}.
+computers.state_older = {state}, äldre version.
+computers.state_newer = {state}, nyare version.
+
+# No computer allowed yet
+computers.first = Installera {app} på en annan dator för att kunna dela skärmar
+computers.first_detail = Den visas sedan nedan.
+computers.not_listed = Finns den inte i listan?
+computers.not_listed_detail = Lägg till den med namn eller adress.
+computers.list_unavailable = Listan är inte tillgänglig just nu
+
+# Questions asked before acting
+question.connect = Ansluta till {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Om {computer} svarar kopplas du från {other_computer}.
+question.unblock = Häva blockeringen av {computer}?
+question.unblock_detail = Den kan då begära tillåtelse att dela igen.
+question.pause = Pausa {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Den är frånkopplad tills du klickar på "Återuppta".
+question.forget = Glömma {computer}?
+question.forget_detail = Tillåtelsen att dela måste ges på nytt.
+question.forget_connected = Den kopplas från. Tillåtelsen att dela måste ges på nytt.
+question.pause_sharing = Pausa delningen?
+question.pause_sharing_detail = {computer} kopplas från.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Skärmar, från vänster till höger: {screens}
+layout.other_screen = {number} på {computer}
+layout.position = Placering av {computer}
+layout.position_other = Placering av en annan dator
+layout.custom = Egen placering som ställts in i Windows. Den ersätts om du väljer en sida.
+layout.unknown = Anslut för att se den aktuella placeringen.
+layout.centered = Centrerad i höjdled.
+layout.apply = Använda den här placeringen?
+layout.stays_connected = Anslutningen avbryts inte.
+layout.next_connection = Den används vid nästa anslutning.
+layout.precise = Exakt placering
+layout.precise_detail = Använd Windows inställningar om du vill placera {computer} högre upp, längre ned eller mellan två skärmar.
+layout.precise_later = Finns i Windows inställningar när du är ansluten.
+layout.failed = Det går inte att flytta skärmarna.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Version {version}
+updates.installing = Installerar version {version}…
+updates.interruption = Delningen avbryts i ungefär en minut.
+updates.available = Version {version} är tillgänglig
+updates.needed = Den krävs för att ansluta till {computer}.
+updates.current_version = Du har {version}.
+updates.newer_there = {computer} har en nyare version
+updates.outdated_there = {computer} är inte uppdaterad
+updates.same_version = Dina datorer har samma version
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} på {this_computer} och {computer}.
+updates.install_here = Installera samma version på den här datorn.
+
+# Title of the part that contains the next switch
+updates.allowed_section = När en tillåten dator har en nyare version
+updates.automatic = Installera den automatiskt
+updates.automatic_detail = När datorn inte används, eller genast om den krävs för att ansluta.
+updates.website_section = Officiell webbplats
+updates.search = Sök efter en ny version
+updates.checking = Söker…
+updates.up_to_date = Du har den senaste versionen.
+updates.unreachable = Den officiella webbplatsen svarar inte. Försök igen senare.
+updates.downloading = Hämtar: {percent} %
+updates.download_interrupted = Hämtningen avbröts. Försök igen.
+updates.unverified = Den hittade versionen kunde inte verifieras: den installeras inte.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Version {version} kräver minst {windows}.
+updates.weekly = Sök automatiskt varje vecka
+updates.weekly_detail = Du tillfrågas alltid innan något installeras.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Språk
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Språket i Windows
+options.translations = Översättningar
+options.translations_detail = Rätta en text eller lägg till ett språk.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Redigera översättningen: {language}
+options.add_language = Lägg till ett språk…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Annat språk…
+options.report_error = Rapportera ett fel…
+options.send_translation = Skicka min översättning…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Översättning som testas: {file}
+options.trial_count = Översatta texter: {count} av {total}. Fel: {errors}.
+# After the first ten errors
+options.trial_more = Fler fel: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Översättningar att testa
+options.trials_detail = Välj en i listan över språk.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Lägg till ett språk
+new_language.name = Språkets namn
+new_language.code = Kod
+new_language.help = Skriv namnet som det heter på det språket. Koden har två eller tre bokstäver, till exempel eo för esperanto. För ett lands variant: fr-ca.
+new_language.invalid_name = Ange språkets namn.
+new_language.invalid_code = Ange en kod med två eller tre bokstäver, till exempel eo, eller ett lands variant, till exempel fr-ca.
+new_language.exists = Språket finns redan i listan över språk.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Rad {line}, {name}: {error}
+translation.line = Rad {line}: {error}
+translation.unreadable = filen kan inte läsas eller är för stor
+translation.encoding = spara filen i UTF-8-format
+translation.format = raden måste ha formen "namn = text"
+translation.empty = tom text
+translation.duplicate = det här namnet används redan ovan
+translation.unknown = okänt namn
+translation.braces = orden inom klammerparentes är inte desamma som i den engelska texten
+translation.too_long = för lång text, högst {maximum} tecken
+translation.comma = kommatecken är inte tillåtna i en knapp
+options.advanced = Avancerade alternativ
+options.drag_image = Anpassa bildens storlek när du drar mellan två skärmar med olika skalning
+options.drag_image_detail = Stäng av det här alternativet om bilden inte följer musen ordentligt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Dela fönster, mus, tangentbord och urklipp mellan dina datorer, och dra och släpp från den ena till den andra.\nVersion från {date}, protokoll {number}.
+about.date = {date} kl. {time}
+about.date_unknown = okänt datum
+about.license = MIT-licens
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Fri programvara, tillhandahålls utan garanti.
+about.licenses_failed = Det går inte att visa licenserna.
+about.third_party = Programvara från tredje part
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licens: {license}.\nSkrivet av {authors}
+about.installed = Installerad version: {driver}
+about.website = Webbplats för {program}
+component.sudovda = Drivrutin för virtuella skärmar
+component.nefcon = Installation av drivrutinen
+component.lz4 = Komprimering av överförda bilder
+component.monocypher = Kryptering av datautbytet mellan datorer
+component.inno_setup = Installation av programmet
+license.mit = MIT
+license.mit_or_cc0 = MIT eller CC0 (public domain)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause eller CC0 (public domain)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA saknas
+driver.status = {driver} {version}, {status}
+driver.status_unknown = okänd status
+driver.error = fel (kod {code})
+driver.running = igång
+driver.stopped = stoppad
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Kontrollerade punkter
+diagnostics.checking = Kontrollerar…
+diagnostics.reactivating = Aktiverar igen…
+diagnostics.this_computer_only = Gäller bara den här datorn.
+diagnostics.copied = Diagnostiken har kopierats.
+diagnostics.copy_failed = Det går inte att kopiera. Försök igen.
+diagnostics.all_good = Allt är i sin ordning
+diagnostics.problems = Problem som hittats: {count}
+diagnostics.to_check = Punkter att kontrollera: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnostik för {app} {version}, dator {computer}, {date} kl. {time}
+
+# Items checked
+check.service = Windows-tjänst
+check.sharing = Delning
+check.keyboard = Tangentbord på låsskärmen
+check.drag_and_drop = Dra och släpp
+check.screens = Skärmdelning
+check.taskbars = Aktivitetsfält
+check.connection = Anslutning
+check.versions = Versioner
+check.other_programs = Andra delningsprogram
+check.windows = Windows-version
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = inte kontrollerat
+finding.running = igång
+finding.paused = pausad
+finding.stopped = stoppad
+finding.not_installed = inte installerad
+finding.starting_or_stopping = startar eller stoppas
+finding.sharing_answers = igång, svarar
+finding.stuck = har hängt sig i {seconds} s
+finding.sharing_silent = finns, men svarar inte
+finding.other_version = inte samma version som den här ikonen
+finding.missing = saknas
+finding.missing_like_service = saknas, liksom tjänsten
+finding.answers_in = svarar på {milliseconds} ms
+finding.program_frozen = programmet har hängt sig, inget svar
+finding.program_missing = programmet saknas
+finding.drag_frozen = programmet har hängt sig
+finding.drag_admin_frozen = programmet för administratörsfönster har hängt sig
+finding.drag_stopped = programmet har stoppats, startas om om {seconds} s
+finding.drag_admin_stopped = programmet för administratörsfönster har stoppats, startas om om {seconds} s
+finding.starting = startar
+finding.answers = svarar
+finding.not_in_use = används inte just nu
+finding.driver_failed = drivrutinen för virtuella skärmar fungerar inte
+finding.driver_disabled = drivrutinen för virtuella skärmar är avstängd
+finding.reactivating = aktiveras igen
+finding.reactivation_failed = kunde inte aktiveras igen
+# {found} screens out of {expected}
+finding.screens_starting = skapas, {found} av {expected}
+finding.screens_missing = bara {found} av {expected}
+finding.screens_good = {found} av {expected}, drivrutinen fungerar normalt
+finding.taskbars_match = som på {computer}
+finding.taskbars_size = inte samma storlek som på {computer}
+finding.taskbars_edge = inte på samma sida av skärmen som på {computer}
+finding.taskbars_screens = visas inte på samma skärmar som på {computer}
+finding.taskbars_compensated = {finding} (skillnaden kompenseras)
+finding.versions_unknown = visas när du är ansluten
+finding.compatible = kompatibla (protokoll {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = inte kompatibla (protokoll {other_protocol} på {computer}, {this_protocol} på den här datorn)
+finding.no_computer = ingen dator ansluten
+finding.no_program = inget är igång
+finding.programs_running = {programs} är igång
+finding.waiting_for_connection = väntar på en anslutning
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, inte provad med {app}
+
+# What to do
+advice.restart_or_reinstall = Starta om Windows. Installera om {app} om problemet kvarstår.
+advice.restart = Starta om Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Klicka på "Återuppta" på sidan Datorer.
+advice.reinstall = Installera om {app}.
+advice.one_minute = Kontrollera igen om en minut.
+advice.few_seconds = Kontrollera igen om några sekunder.
+advice.pause_then_resume = Om problemet kvarstår pausar du delningen och återupptar den sedan.
+advice.sign_in_again = Logga ut från Windows och logga sedan in igen.
+advice.restarting_one_minute = Den startar om av sig själv. Kontrollera igen om en minut.
+advice.restarting_few_seconds = Den startar om av sig själv. Kontrollera igen om några sekunder.
+advice.local_keyboard = Ange så länge din PIN-kod eller ditt lösenord för Windows med den här datorns tangentbord.
+advice.drag_frozen = Dra och släpp fungerar inte längre. Pausa delningen och återuppta den sedan.
+advice.drag_coming_back = Dra och släpp fungerar igen om några sekunder.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Klicka på "Aktivera igen" för att dela skärmar på nytt.
+advice.screens_coming_back = De återställs. Kontrollera igen om några sekunder.
+advice.taskbars = Maximerade fönster kanske inte passar riktigt. Ställ in aktivitetsfältet i Windows på samma sätt på varje dator.
+# "Computers": the text of page.computers
+advice.choose = Välj en dator på sidan Datorer.
+advice.check_network = Kontrollera nätverket och att {computer} inte är i viloläge.
+advice.check_computer = Kontrollera att {computer} är på, i samma nätverk och att delningen inte är pausad på den.
+advice.quit_programs = Möjliga konflikter: avsluta {programs}.
+advice.windows_untested = Vissa funktioner kan saknas eller fungera dåligt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Version {installed} av {app} är redan installerad. Den är nyare än den här ({package}), så inget har ändrats.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} har inte provats med Windows 10. Vissa funktioner kan saknas eller fungera dåligt.\nVill du installera ändå?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Installationen är inte klar. Starta om Windows och försök igen.\nOm det händer igen finns detaljerna i {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Ikonen för {app} finns vid klockan. Installera {app} även på dina andra datorer.
+setup.open_computers = Välj en dator att dela med
+# Uninstalling: a Yes / No question
+setup.keep = Vill du behålla dina inställningar och listan över tillåtna datorer?\nDe används om du installerar om {app}.
+setup.leftovers = Vissa filer kunde inte tas bort. Starta om Windows och ta sedan bort mappen {folder}

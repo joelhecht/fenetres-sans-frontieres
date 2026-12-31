@@ -1,0 +1,15 @@
+construction/
+# Dépôt à part : essais entre deux ordinateurs, sondes et notes de travail
+prive/
+# Clés privées de signature
+*.cle
+# Restes d'essais : programmes copiés, images mémoire, journaux
+*.exe
+!pilotes/**/*.exe
+*.dmp
+*.bmp
+*.log
+/journal_*.txt
+/essai_*.txt
+/Anomalie*
+/Référence*

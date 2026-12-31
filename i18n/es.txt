@@ -1,0 +1,627 @@
+# Texts shown by the program, in Spanish: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Español
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Cancelar
+button.close = Cerrar
+button.retry = Reintentar
+# After a failed connection: stop trying
+button.give_up = Abandonar
+# Pause sharing, then resume it
+button.pause = Pausar
+button.resume = Reanudar
+button.connect = Conectar
+# Allow a blocked computer again
+button.unblock = Desbloquear
+# Remove the permission given to a computer
+button.forget = Olvidar
+button.forget_ask = Olvidar…
+button.remove = Quitar de la lista
+# Opens the "Add a computer" window
+button.add_ask = Agregar…
+button.add_to_list = Agregar a la lista
+# Position of the other computer relative to this one
+button.left = Izquierda
+button.right = Derecha
+button.apply = Aplicar
+button.display_settings = Abrir la configuración de pantalla
+# Opens the question asked before installing a version
+button.install_ask = Instalar…
+button.install = Instalar
+button.skip_version = Omitir esta versión
+button.later = Más tarde
+button.search = Buscar ahora
+button.licenses = Ver licencias
+button.check_again = Comprobar de nuevo
+button.copy = Copiar
+button.open_log = Abrir registro
+# Turn the disabled display driver back on
+button.reactivate = Reactivar
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Abrir carpeta
+# Read this file again after changing it
+button.reload = Recargar
+# Opens a menu: edit a translation, add a language…
+button.contribute = Contribuir…
+# Start a translation: "Add a language" window
+button.create_file = Crear el archivo
+# Both computers show the same code
+button.code_matches = Los códigos coinciden
+button.refuse = Rechazar
+
+# State of a switch, written next to it
+switch.on = Activado
+switch.off = Desactivado
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = seleccionado
+narrator.more_actions = Más acciones
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Posibles conflictos con {programs}
+
+menu.dashboard = Abrir el panel
+menu.install = Instalar la versión {version}…
+menu.diagnostics = Diagnóstico
+menu.about = Acerca de
+menu.hide = Ocultar este icono
+
+status.starting = iniciando…
+status.paused = en pausa
+status.stopped = detenido
+status.incomplete = instalación incompleta
+status.changing = un momento…
+status.searching = buscando {computer}…
+status.none = ningún equipo conectado
+status.connecting = conectando con {computer}…
+# Both computers show a code, which the user must compare
+status.code = código para comparar con {computer}
+# {time}: 21:44
+status.connected = conectado a {computer} desde las {time}
+status.connected_without_screens = conectado a {computer}, pero no se pueden compartir las pantallas
+status.updating = actualizando a la versión {version}…
+status.lost = conexión con {computer} perdida, reintentando…
+status.test_mode = modo de prueba desde las {time}
+status.disconnected = {computer} se ha desconectado
+status.waiting_for_other = {computer} espera a otro equipo
+# {available}: names of other computers, separated by commas
+status.not_found = no se encuentra {computer}; disponibles: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} está conectado a {other_computer}
+status.accept_update_there = actualización pendiente de aceptar en {computer}
+status.too_old_there = versión demasiado antigua en {computer}
+status.update_needed = se necesita una actualización para conectar con {computer}
+status.too_old_here = versión demasiado antigua para conectar con {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = otro equipo
+# At the start of a sentence
+computer.other_capitalized = Otro equipo
+computer.unknown = un equipo desconocido
+computer.this_one = este equipo
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} ya está conectado a {other_computer}. Haga clic para elegir otro equipo.
+notice.not_found = No se encuentra {computer}. Haga clic para elegir otro equipo.
+notice.version_needed = Se necesita la versión {version} para conectar con {computer}.
+# Follows the previous one
+notice.install = Haga clic para instalarla.
+notice.screens_failed = Ya no se pueden compartir las pantallas. Reinicie Windows para solucionar el problema.
+notice.conflicts = Posibles conflictos con {programs}. Haga clic para saber qué hacer.
+
+# Result of an update
+result.installed = La versión {version} está instalada.
+result.kept = Error en la actualización. Se ha conservado la versión {version}.
+result.old_kept = Error en la actualización. Se ha conservado la versión anterior.
+result.failed = Error en la actualización. Vuelva a instalar {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = La versión de {computer} es demasiado antigua para conectarse.
+versions.too_old_here = La versión de este equipo es demasiado antigua para conectar con {computer}.
+versions.accept_there = Acepte la actualización en {computer}.
+versions.update_from_dashboard = Actualícelo desde el panel de {app}.
+versions.updating = La actualización está en curso.
+versions.install_there = Instale la misma versión en {computer}.
+versions.install_here = Instale en este equipo la misma versión que en {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = No se pudo guardar «{file}» en {computer}. Se ha conservado una copia en este equipo. Haga clic para verla. Motivo: {reason}.
+files.not_renamed = No se pudo cambiar el nombre de «{file}» en {computer}: {reason}.
+files.not_deleted = No se pudo eliminar «{file}» de {computer}: {reason}.
+files.several_not_done = Cambios no realizados en {computer}: {count}. El último, en «{file}»: {reason}.
+reason.modified = se ha modificado entretanto
+reason.not_writable = archivo protegido, ya abierto o disco lleno
+reason.connection_lost = la conexión se perdió durante el envío
+reason.name_taken = otro archivo ya tiene este nombre
+reason.folder_not_empty = esta carpeta contiene otros archivos
+reason.unknown = motivo desconocido
+
+# Session over, files left on this computer
+files.one_left = Un archivo no se ha copiado en {computer}. Haga clic para verlo.
+files.several_left = Archivos no copiados en {computer}: {count}. Haga clic para verlos.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = No se puede copiar una unidad entera. Seleccione los archivos que contiene.
+copy.protected_folder = La carpeta «{path}» está protegida. Seleccione los archivos que contiene.
+copy.too_many_files = «{path}» contiene demasiados archivos (65 536 como máximo). Cópiela en varias veces.
+copy.unknown_reason = No se puede copiar «{path}» en {computer}: motivo desconocido.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} y {last}
+conflicts.running = Otros programas que comparten el ratón y el teclado: {programs}.
+conflicts.explanation = Si se usan a la vez, pueden interferir entre sí: ratón bloqueado, letras duplicadas…\n\nPara evitarlo:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse sin bordes
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: desactive este módulo en PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: ciérrelo y quítelo del inicio de Windows.
+conflicts.solved = El problema está resuelto: ya no hay posibles conflictos con otro programa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Conexión con {computer}: código {code}
+approval.title_done = Conexión con {computer}
+approval.question = ¿Compartir pantallas, ratón y teclado con {computer}?
+approval.instruction = Acepte solo si {computer} muestra el mismo código.
+# Check box
+approval.block = Bloquear {computer} si rechazo
+# {seconds}: 25
+approval.countdown = Rechazo automático en {seconds} s
+approval.waiting = Esperando a {computer}…
+approval.accept_there = Acepte también el código en {computer}.
+approval.refused = {computer} ha rechazado la conexión
+approval.connection_lost = Se ha perdido la conexión con {computer}
+approval.try_again = Para volver a intentarlo, abra el panel de {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Conexión — {app}
+connecting.to_computer = Conectando con {computer}…
+connecting.searching = Buscando el equipo…
+connecting.in_progress = Conectando…
+# {computer}: the one still connected
+connecting.still_connected = Seguirá conectado a {computer} durante la búsqueda.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = No se puede conectar con {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = «Abandonar» le vuelve a conectar a {computer}.
+connecting.stays_connected = Sigue conectado a {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} está en pausa. Primero haga clic en «Reanudar» en el panel de {app}.
+connecting.sharing_paused_there = El uso compartido está en pausa en {computer}.
+connecting.busy = {computer} ya está conectado a {other_computer}.
+connecting.refused = {computer} ha rechazado la conexión.
+connecting.connection_lost = Se ha perdido la conexión.
+connecting.not_accepted_here = La solicitud no se ha aceptado en este equipo.
+connecting.waiting_for_other = {computer} espera a otro equipo.
+connecting.no_answer = {computer} no responde. Compruebe que está encendido y en la misma red.
+connecting.settings_not_saved = No se puede guardar la configuración.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Actualización — {app}
+update.question = ¿Instalar la versión {version}?
+update.explanation = La proporciona {computer}. El uso compartido se interrumpirá durante un minuto aproximadamente. Se conservará su configuración.
+update.explanation_website = Procede del sitio web oficial. El uso compartido se interrumpirá durante un minuto aproximadamente. Se conservará su configuración.
+update.no_longer_available = Esta versión ya no está disponible.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Agregar un equipo
+add.name = Nombre o dirección del equipo
+add.port = Puerto (opcional)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Por ejemplo, OFICINA o 192.168.1.24. Su dirección y su puerto aparecen en la parte superior de su página Equipos.
+add.invalid_name = Escriba un nombre o una dirección válidos, sin espacios.
+add.invalid_port = El puerto debe estar entre 1024 y 65535, o quedar vacío.
+add.will_disconnect = Si el equipo responde, se desconectará de {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — conexión perdida
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Reciente
+list.frequent = Frecuente
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = «{file}» no está disponible. Es posible que se haya movido, eliminado o que tenga otro nombre. ¿Quitarlo de la lista?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Panel
+dashboard.action_failed = Error en la acción. Vuelva a intentarlo.
+dashboard.setting_unavailable = Ajuste no disponible en este momento.
+
+page.computers = Equipos
+page.layout = Disposición
+page.updates = Actualizaciones
+page.diagnostics = Diagnóstico
+page.options = Opciones
+page.about = Acerca de
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Instalación incompleta
+connection.reinstall = Vuelva a instalar {app}.
+connection.paused = Uso compartido en pausa
+# "Resume": the text of button.resume
+connection.resume = Haga clic en «Reanudar» para volver a conectarse.
+connection.stopped = Uso compartido detenido
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Abra la página Diagnóstico.
+connection.starting = Iniciando…
+connection.connected = Conectado a {computer}
+connection.without_screens = No se pueden compartir las pantallas. Abra la página Diagnóstico.
+connection.since = Desde las {time}.
+connection.none = Ningún equipo conectado
+connection.choose = Elija uno a continuación.
+connection.check_computer = Compruebe que está encendido y en la misma red.
+connection.compare_codes = Acepte solo si los dos códigos son idénticos.
+# "Updates": the text of page.updates
+connection.see_updates = Abra la página Actualizaciones.
+
+# Titles of the parts of the page
+computers.allowed = Equipos autorizados
+computers.blocked_title = Equipos bloqueados
+computers.add = Agregar un equipo
+
+computers.this_one = Este equipo
+computers.this_one_named = Este equipo: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Dirección {address}, puerto {port}. Escríbalos en otro equipo si no encuentra este.
+computers.port = Puerto {port}. Escríbalo en otro equipo si no encuentra este.
+
+# Below the name of a computer
+computers.searching = Buscando…
+# {date}: 28/12/2026
+computers.not_found = No encontrado. Autorizado el {date}.
+computers.paused = En pausa.
+computers.blocked = Bloqueado el {date}.
+computers.never_connected = Nunca conectado.
+computers.never_connected_port = Nunca conectado (puerto {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Conectado
+state.available = Disponible
+state.busy = Conectado a {other_computer}
+state.sharing_paused = El uso compartido está en pausa en {computer}
+computers.state = {state}.
+computers.state_version = {state}, versión {version}.
+computers.state_older = {state}, versión anterior.
+computers.state_newer = {state}, versión más reciente.
+
+# No computer allowed yet
+computers.first = Instale {app} en otro equipo para poder compartir las pantallas
+computers.first_detail = Después aparecerá aquí abajo.
+computers.not_listed = ¿No aparece en la lista?
+computers.not_listed_detail = Agréguelo por su nombre o su dirección.
+computers.list_unavailable = Lista no disponible en este momento
+
+# Questions asked before acting
+question.connect = ¿Conectar con {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Si {computer} responde, se desconectará de {other_computer}.
+question.unblock = ¿Desbloquear {computer}?
+question.unblock_detail = Podrá volver a pedir permiso para compartir.
+question.pause = ¿Pausar {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Estará desconectado hasta que haga clic en «Reanudar».
+question.forget = ¿Olvidar {computer}?
+question.forget_detail = Habrá que volver a dar el permiso para compartir.
+question.forget_connected = Se desconectará. Habrá que volver a dar el permiso para compartir.
+question.pause_sharing = ¿Pausar el uso compartido?
+question.pause_sharing_detail = {computer} se desconectará.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Pantallas, de izquierda a derecha: {screens}
+layout.other_screen = {number} de {computer}
+layout.position = Posición de {computer}
+layout.position_other = Posición de otro equipo
+layout.custom = Posición personalizada en Windows. Si elige un lado, la sustituirá.
+layout.unknown = Conéctese para ver su posición actual.
+layout.centered = Centrado verticalmente.
+layout.apply = ¿Aplicar esta posición?
+layout.stays_connected = La conexión no se interrumpirá.
+layout.next_connection = Se usará en la próxima conexión.
+layout.precise = Posición precisa
+layout.precise_detail = Para colocar {computer} más arriba, más abajo o entre dos pantallas, use la configuración de Windows.
+layout.precise_later = Disponible en la configuración de Windows una vez conectado.
+layout.failed = No se pueden mover las pantallas.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versión {version}
+updates.installing = Instalando la versión {version}…
+updates.interruption = El uso compartido se interrumpe durante un minuto aproximadamente.
+updates.available = La versión {version} está disponible
+updates.needed = Es necesaria para conectar con {computer}.
+updates.current_version = Tiene la {version}.
+updates.newer_there = {computer} tiene una versión más reciente
+updates.outdated_there = {computer} no está actualizado
+updates.same_version = Sus equipos tienen la misma versión
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} en {this_computer} y {computer}.
+updates.install_here = Instale la misma versión en este equipo.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Cuando un equipo autorizado tiene una versión más reciente
+updates.automatic = Instalarla automáticamente
+updates.automatic_detail = Mientras el equipo está inactivo, o de inmediato si es necesaria para conectarse.
+updates.website_section = Sitio web oficial
+updates.search = Buscar una versión nueva
+updates.checking = Buscando…
+updates.up_to_date = Tiene la última versión.
+updates.unreachable = El sitio web oficial no responde. Inténtelo más tarde.
+updates.downloading = Descargando: {percent} %
+updates.download_interrupted = La descarga se ha interrumpido. Inténtelo de nuevo.
+updates.unverified = No se ha podido verificar la versión encontrada: no se instalará.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = La versión {version} necesita como mínimo {windows}.
+updates.weekly = Buscar automáticamente cada semana
+updates.weekly_detail = Siempre se le preguntará antes de instalar.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Idioma
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Idioma de Windows
+options.translations = Traducciones
+options.translations_detail = Corregir un texto o agregar un idioma.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Editar la traducción: {language}
+options.add_language = Agregar un idioma…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Otro idioma…
+options.report_error = Informar de un error…
+options.send_translation = Enviar mi traducción…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (prueba)
+# {file}: file name, such as pl.txt
+options.trial = Traducción en prueba: {file}
+options.trial_count = Textos traducidos: {count} de {total}. Errores: {errors}.
+# After the first ten errors
+options.trial_more = Otros errores: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Traducciones para probar
+options.trials_detail = Elija una en la lista de idiomas.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Agregar un idioma
+new_language.name = Nombre del idioma
+new_language.code = Código
+new_language.help = Escriba el nombre tal como se dice en ese idioma. El código tiene dos o tres letras, como eo para el esperanto. Para la variante de un país: fr-ca.
+new_language.invalid_name = Escriba el nombre del idioma.
+new_language.invalid_code = Escriba un código de dos o tres letras, como eo, o la variante de un país, como fr-ca.
+new_language.exists = Este idioma ya está en la lista de idiomas.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Línea {line}, {name}: {error}
+translation.line = Línea {line}: {error}
+translation.unreadable = el archivo no se puede leer o es demasiado grande
+translation.encoding = guarde el archivo en formato UTF-8
+translation.format = la línea debe tener la forma «nombre = texto»
+translation.empty = texto vacío
+translation.duplicate = este nombre ya se usa más arriba
+translation.unknown = nombre desconocido
+translation.braces = las palabras entre llaves no son las del texto inglés
+translation.too_long = texto demasiado largo, {maximum} caracteres como máximo
+translation.comma = no se permiten comas en un botón
+options.advanced = Opciones avanzadas
+options.drag_image = Ajustar el tamaño de la imagen al arrastrar entre dos pantallas con distinta escala
+options.drag_image_detail = Desactive esta opción si la imagen no sigue bien al ratón.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Comparta ventanas, ratón, teclado y portapapeles entre sus equipos, y arrastre y suelte de uno a otro.\nVersión del {date}, protocolo {number}.
+about.date = {date} a las {time}
+about.date_unknown = fecha desconocida
+about.license = Licencia MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Software libre, proporcionado sin garantía.
+about.licenses_failed = No se pueden mostrar las licencias.
+about.third_party = Software de terceros
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licencia {license}.\nEscrito por {authors}
+about.installed = Versión instalada: {driver}
+about.website = Sitio web de {program}
+component.sudovda = Controlador de pantallas virtuales
+component.nefcon = Instalación del controlador
+component.lz4 = Compresión de las imágenes transmitidas
+component.monocypher = Cifrado de los intercambios entre equipos
+component.inno_setup = Instalación del programa
+license.mit = MIT
+license.mit_or_cc0 = MIT o CC0 (dominio público)
+license.bsd = BSD de 2 cláusulas
+license.bsd_or_cc0 = BSD de 2 cláusulas o CC0 (dominio público)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = Falta SudoVDA
+driver.status = {driver} {version}, {status}
+driver.status_unknown = estado desconocido
+driver.error = error (código {code})
+driver.running = en funcionamiento
+driver.stopped = detenido
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Elementos comprobados
+diagnostics.checking = Comprobando…
+diagnostics.reactivating = Reactivando…
+diagnostics.this_computer_only = Solo afecta a este equipo.
+diagnostics.copied = Diagnóstico copiado.
+diagnostics.copy_failed = No se puede copiar. Vuelva a intentarlo.
+diagnostics.all_good = Todo está en orden
+diagnostics.problems = Problemas encontrados: {count}
+diagnostics.to_check = Elementos por revisar: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnóstico de {app} {version}, equipo {computer}, el {date} a las {time}
+
+# Items checked
+check.service = Servicio de Windows
+check.sharing = Uso compartido
+check.keyboard = Teclado en la pantalla de bloqueo
+check.drag_and_drop = Arrastrar y soltar
+check.screens = Pantallas compartidas
+check.taskbars = Barra de tareas
+check.connection = Conexión
+check.versions = Versiones
+check.other_programs = Otros programas para compartir
+check.windows = Versión de Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = sin comprobar
+finding.running = en funcionamiento
+finding.paused = en pausa
+finding.stopped = detenido
+finding.not_installed = no instalado
+finding.starting_or_stopping = iniciándose o deteniéndose
+finding.sharing_answers = en funcionamiento, responde
+finding.stuck = bloqueado desde hace {seconds} s
+finding.sharing_silent = presente, pero no responde
+finding.other_version = versión distinta de la de este icono
+finding.missing = no está presente
+finding.missing_like_service = no está presente, igual que el servicio
+finding.answers_in = responde en {milliseconds} ms
+finding.program_frozen = programa bloqueado, sin respuesta
+finding.program_missing = falta el programa
+finding.drag_frozen = programa bloqueado
+finding.drag_admin_frozen = programa para ventanas de administrador bloqueado
+finding.drag_stopped = programa detenido, se reinicia en {seconds} s
+finding.drag_admin_stopped = programa para ventanas de administrador detenido, se reinicia en {seconds} s
+finding.starting = iniciándose
+finding.answers = responde
+finding.not_in_use = no se usa en este momento
+finding.driver_failed = el controlador de pantallas virtuales no funciona
+finding.driver_disabled = controlador de pantallas virtuales desactivado
+finding.reactivating = reactivándose
+finding.reactivation_failed = no se pudo reactivar
+# {found} screens out of {expected}
+finding.screens_starting = creándose, {found} de {expected}
+finding.screens_missing = solo {found} de {expected}
+finding.screens_good = {found} de {expected}, el controlador funciona con normalidad
+finding.taskbars_match = igual que en {computer}
+finding.taskbars_size = no tiene el mismo tamaño que en {computer}
+finding.taskbars_edge = no está en el mismo lado de la pantalla que en {computer}
+finding.taskbars_screens = no se muestra en las mismas pantallas que en {computer}
+finding.taskbars_compensated = {finding} (diferencia compensada)
+finding.versions_unknown = se conocerán una vez conectado
+finding.compatible = compatibles (protocolo {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = incompatibles (protocolo {other_protocol} en {computer}, {this_protocol} en este equipo)
+finding.no_computer = ningún equipo conectado
+finding.no_program = ninguno en funcionamiento
+finding.programs_running = {programs} en funcionamiento
+finding.waiting_for_connection = esperando una conexión
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, no probado con {app}
+
+# What to do
+advice.restart_or_reinstall = Reinicie Windows. Si el problema continúa, vuelva a instalar {app}.
+advice.restart = Reinicie Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Haga clic en «Reanudar» en la página Equipos.
+advice.reinstall = Vuelva a instalar {app}.
+advice.one_minute = Compruebe de nuevo dentro de un minuto.
+advice.few_seconds = Compruebe de nuevo dentro de unos segundos.
+advice.pause_then_resume = Si el problema continúa, pause el uso compartido y luego reanúdelo.
+advice.sign_in_again = Cierre la sesión de Windows y vuelva a iniciarla.
+advice.restarting_one_minute = Se reinicia solo. Compruebe de nuevo dentro de un minuto.
+advice.restarting_few_seconds = Se reinicia solo. Compruebe de nuevo dentro de unos segundos.
+advice.local_keyboard = Mientras tanto, escriba el PIN o la contraseña de Windows con el teclado de este equipo.
+advice.drag_frozen = Arrastrar y soltar ya no funciona. Pause el uso compartido y luego reanúdelo.
+advice.drag_coming_back = Arrastrar y soltar volverá dentro de unos segundos.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Haga clic en «Reactivar» para volver a compartir las pantallas.
+advice.screens_coming_back = Se están restableciendo. Compruebe de nuevo dentro de unos segundos.
+advice.taskbars = Las ventanas maximizadas pueden no ajustarse bien. En Windows, configure la barra de tareas de la misma forma en cada equipo.
+# "Computers": the text of page.computers
+advice.choose = Elija un equipo en la página Equipos.
+advice.check_network = Compruebe la red y que {computer} no esté en suspensión.
+advice.check_computer = Compruebe que {computer} está encendido, en la misma red, y que el uso compartido no está en pausa en él.
+advice.quit_programs = Posibles conflictos: cierre {programs}.
+advice.windows_untested = Es posible que algunas funciones falten o no funcionen bien.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = La versión {installed} de {app} ya está instalada. Es más reciente que esta ({package}), por lo que no se ha cambiado nada.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} no se ha probado con Windows 10. Es posible que algunas funciones falten o no funcionen bien.\n¿Instalar de todos modos?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = La instalación no está completa. Reinicie Windows y vuelva a intentarlo.\nSi vuelve a ocurrir, consulte los detalles en {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = El icono de {app} está junto al reloj. Instale también {app} en sus otros equipos.
+setup.open_computers = Elegir un equipo con el que compartir
+# Uninstalling: a Yes / No question
+setup.keep = ¿Conservar su configuración y la lista de equipos autorizados?\nSe usarán si vuelve a instalar {app}.
+setup.leftovers = No se han podido eliminar algunos archivos. Reinicie Windows y elimine la carpeta {folder}

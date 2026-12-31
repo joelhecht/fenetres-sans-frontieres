@@ -1,0 +1,12 @@
+-xc
+-std=c17
+-Isource/commun
+-Isource/windows
+-Iprogramme
+-Iconstruction/genere
+-Iexterne
+-Iexterne/lz4
+-Iexterne/monocypher
+-DUNICODE
+-D_UNICODE
+-DWIN32_LEAN_AND_MEAN

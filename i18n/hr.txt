@@ -1,0 +1,627 @@
+# Texts shown by the program, in Croatian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Hrvatski
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Odustani
+button.close = Zatvori
+button.retry = Pokušaj ponovno
+# After a failed connection: stop trying
+button.give_up = Prekini
+# Pause sharing, then resume it
+button.pause = Pauziraj
+button.resume = Nastavi
+button.connect = Poveži
+# Allow a blocked computer again
+button.unblock = Deblokiraj
+# Remove the permission given to a computer
+button.forget = Zaboravi
+button.forget_ask = Zaboravi…
+button.remove = Ukloni s popisa
+# Opens the "Add a computer" window
+button.add_ask = Dodaj…
+button.add_to_list = Dodaj na popis
+# Position of the other computer relative to this one
+button.left = Lijevo
+button.right = Desno
+button.apply = Primijeni
+button.display_settings = Otvori postavke zaslona
+# Opens the question asked before installing a version
+button.install_ask = Instaliraj…
+button.install = Instaliraj
+button.skip_version = Preskoči ovu verziju
+button.later = Kasnije
+button.search = Provjeri sada
+button.licenses = Prikaži licence
+button.check_again = Provjeri ponovno
+button.copy = Kopiraj
+button.open_log = Otvori zapisnik
+# Turn the disabled display driver back on
+button.reactivate = Ponovno uključi
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Otvori mapu
+# Read this file again after changing it
+button.reload = Ponovno učitaj
+# Opens a menu: edit a translation, add a language…
+button.contribute = Doprinesi…
+# Start a translation: "Add a language" window
+button.create_file = Stvori datoteku
+# Both computers show the same code
+button.code_matches = Kodovi se podudaraju
+button.refuse = Odbij
+
+# State of a switch, written next to it
+switch.on = Uključeno
+switch.off = Isključeno
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = odabrano
+narrator.more_actions = Više radnji
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Mogući sukobi s programima: {programs}
+
+menu.dashboard = Otvori nadzornu ploču
+menu.install = Instaliraj verziju {version}…
+menu.diagnostics = Dijagnostika
+menu.about = O programu
+menu.hide = Sakrij ovu ikonu
+
+status.starting = pokretanje…
+status.paused = pauzirano
+status.stopped = zaustavljeno
+status.incomplete = nepotpuna instalacija
+status.changing = trenutak…
+status.searching = traženje računala {computer}…
+status.none = nijedno računalo nije povezano
+status.connecting = povezivanje s računalom {computer}…
+# Both computers show a code, which the user must compare
+status.code = kod za usporedbu s računalom {computer}
+# {time}: 21:44
+status.connected = povezano s računalom {computer} od {time}
+status.connected_without_screens = povezano s računalom {computer}, ali zasloni se ne mogu dijeliti
+status.updating = ažuriranje na verziju {version}…
+status.lost = veza s računalom {computer} je prekinuta, novi pokušaj…
+status.test_mode = probni način rada od {time}
+status.disconnected = računalo {computer} prekinulo je vezu
+status.waiting_for_other = računalo {computer} čeka drugo računalo
+# {available}: names of other computers, separated by commas
+status.not_found = računalo {computer} nije pronađeno; dostupno: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = računalo {computer} povezano je s računalom {other_computer}
+status.accept_update_there = ažuriranje treba prihvatiti na računalu {computer}
+status.too_old_there = prestara verzija na računalu {computer}
+status.update_needed = za povezivanje s računalom {computer} potrebno je ažuriranje
+status.too_old_here = prestara verzija za povezivanje s računalom {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (bez naziva)
+# At the start of a sentence
+computer.other_capitalized = (bez naziva)
+computer.unknown = (bez naziva)
+computer.this_one = (ovo računalo)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Računalo {computer} već je povezano s računalom {other_computer}. Kliknite za odabir drugog računala.
+notice.not_found = Računalo {computer} nije pronađeno. Kliknite za odabir drugog računala.
+notice.version_needed = Za povezivanje s računalom {computer} potrebna je verzija {version}.
+# Follows the previous one
+notice.install = Kliknite za instalaciju.
+notice.screens_failed = Zasloni se više ne mogu dijeliti. Ponovno pokrenite Windows da biste riješili problem.
+notice.conflicts = Mogući sukobi s programima: {programs}. Kliknite da biste saznali što učiniti.
+
+# Result of an update
+result.installed = Instalirana je verzija {version}.
+result.kept = Ažuriranje nije uspjelo. Zadržana je verzija {version}.
+result.old_kept = Ažuriranje nije uspjelo. Zadržana je prethodna verzija.
+result.failed = Ažuriranje nije uspjelo. Ponovno instalirajte {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Verzija na računalu {computer} prestara je za povezivanje.
+versions.too_old_here = Verzija na ovom računalu prestara je za povezivanje s računalom {computer}.
+versions.accept_there = Prihvatite ažuriranje na računalu {computer}.
+versions.update_from_dashboard = Ažurirajte je na nadzornoj ploči programa {app}.
+versions.updating = Ažuriranje je u tijeku.
+versions.install_there = Instalirajte istu verziju na računalo {computer}.
+versions.install_here = Na ovo računalo instalirajte istu verziju kao na računalu {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Datoteka „{file}” nije spremljena na računalo {computer}. Kopija je zadržana na ovom računalu. Kliknite da biste je vidjeli. Razlog: {reason}.
+files.not_renamed = Datoteka „{file}” nije preimenovana na računalu {computer}: {reason}.
+files.not_deleted = Datoteka „{file}” nije izbrisana s računala {computer}: {reason}.
+files.several_not_done = Neizvršene promjene na računalu {computer}: {count}. Posljednja, u datoteci „{file}”: {reason}.
+reason.modified = u međuvremenu je promijenjena
+reason.not_writable = datoteka je zaštićena ili već otvorena ili je disk pun
+reason.connection_lost = veza je prekinuta tijekom slanja
+reason.name_taken = druga datoteka već ima taj naziv
+reason.folder_not_empty = ova mapa sadrži druge datoteke
+reason.unknown = nepoznat razlog
+
+# Session over, files left on this computer
+files.one_left = Jedna datoteka nije kopirana na računalo {computer}. Kliknite da biste je vidjeli.
+files.several_left = Datoteke koje nisu kopirane na računalo {computer}: {count}. Kliknite da biste ih vidjeli.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Cijeli pogon ne može se kopirati. Odaberite datoteke na njemu.
+copy.protected_folder = Mapa „{path}” je zaštićena. Odaberite datoteke u njoj.
+copy.too_many_files = „{path}” sadrži previše datoteka (najviše 65.536). Kopirajte sadržaj u više koraka.
+copy.unknown_reason = „{path}” se ne može kopirati na računalo {computer}: nepoznat razlog.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} i {last}
+conflicts.running = Drugi programi koji dijele miš i tipkovnicu: {programs}.
+conflicts.explanation = Ako se koriste istodobno, mogu smetati jedan drugome: blokiran miš, dvostruka slova…\n\nDa biste to izbjegli:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: isključite ovaj modul u programu PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: zatvorite ga i uklonite iz pokretanja sustava Windows.
+conflicts.solved = Problem je riješen: nema više mogućih sukoba s drugim programom.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Povezivanje s računalom {computer}: kod {code}
+approval.title_done = Povezivanje s računalom {computer}
+approval.question = Dijeliti zaslone, miš i tipkovnicu s računalom {computer}?
+approval.instruction = Prihvatite samo ako računalo {computer} prikazuje isti kod.
+# Check box
+approval.block = Blokiraj računalo {computer} ako odbijem
+# {seconds}: 25
+approval.countdown = Automatsko odbijanje za {seconds} s
+approval.waiting = Čekanje računala {computer}…
+approval.accept_there = Prihvatite kod i na računalu {computer}.
+approval.refused = Računalo {computer} odbilo je povezivanje
+approval.connection_lost = Veza s računalom {computer} je prekinuta
+approval.try_again = Za novi pokušaj otvorite nadzornu ploču programa {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Povezivanje — {app}
+connecting.to_computer = Povezivanje s računalom {computer}…
+connecting.searching = Traženje računala…
+connecting.in_progress = Povezivanje…
+# {computer}: the one still connected
+connecting.still_connected = Tijekom traženja ostajete povezani s računalom {computer}.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Povezivanje s računalom {computer} nije moguće
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Prekini” vas ponovno povezuje s računalom {computer}.
+connecting.stays_connected = I dalje ste povezani s računalom {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = Računalo {computer} je pauzirano. Najprije kliknite „Nastavi” na nadzornoj ploči programa {app}.
+connecting.sharing_paused_there = Dijeljenje je pauzirano na računalu {computer}.
+connecting.busy = Računalo {computer} već je povezano s računalom {other_computer}.
+connecting.refused = Računalo {computer} odbilo je povezivanje.
+connecting.connection_lost = Veza je prekinuta.
+connecting.not_accepted_here = Zahtjev nije prihvaćen na ovom računalu.
+connecting.waiting_for_other = Računalo {computer} čeka drugo računalo.
+connecting.no_answer = Računalo {computer} ne odgovara. Provjerite je li uključeno i na istoj mreži.
+connecting.settings_not_saved = Postavke se ne mogu spremiti.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Ažuriranje — {app}
+update.question = Instalirati verziju {version}?
+update.explanation = Dolazi s računala {computer}. Dijeljenje će se prekinuti na otprilike jednu minutu. Vaše će postavke biti zadržane.
+update.explanation_website = Dolazi sa službenog web-mjesta. Dijeljenje će se prekinuti na otprilike jednu minutu. Vaše će postavke biti zadržane.
+update.no_longer_available = Ova verzija više nije dostupna.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Dodaj računalo
+add.name = Naziv ili adresa računala
+add.port = Priključak (neobavezno)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Na primjer, URED ili 192.168.1.24. Adresa i priključak prikazani su na tom računalu, na vrhu stranice Računala.
+add.invalid_name = Unesite valjani naziv ili adresu, bez razmaka.
+add.invalid_port = Priključak mora biti između 1024 i 65535 ili ostati prazan.
+add.will_disconnect = Ako računalo odgovori, prekinut će se veza s računalom {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — veza je prekinuta
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Nedavno
+list.frequent = Često
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = „{file}” nije dostupno. Možda je premješteno, preimenovano ili izbrisano. Ukloniti s popisa?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Nadzorna ploča
+dashboard.action_failed = Radnja nije uspjela. Pokušajte ponovno.
+dashboard.setting_unavailable = Postavka trenutačno nije dostupna.
+
+page.computers = Računala
+page.layout = Raspored
+page.updates = Ažuriranja
+page.diagnostics = Dijagnostika
+page.options = Mogućnosti
+page.about = O programu
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Nepotpuna instalacija
+connection.reinstall = Ponovno instalirajte {app}.
+connection.paused = Dijeljenje je pauzirano
+# "Resume": the text of button.resume
+connection.resume = Kliknite „Nastavi” za ponovno povezivanje.
+connection.stopped = Dijeljenje je zaustavljeno
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Otvorite stranicu Dijagnostika.
+connection.starting = Pokretanje…
+connection.connected = Povezano s računalom {computer}
+connection.without_screens = Zasloni se ne mogu dijeliti. Otvorite stranicu Dijagnostika.
+connection.since = Od {time}.
+connection.none = Nijedno računalo nije povezano
+connection.choose = Odaberite računalo u nastavku.
+connection.check_computer = Provjerite je li uključeno i na istoj mreži.
+connection.compare_codes = Prihvatite samo ako su oba koda jednaka.
+# "Updates": the text of page.updates
+connection.see_updates = Otvorite stranicu Ažuriranja.
+
+# Titles of the parts of the page
+computers.allowed = Dopuštena računala
+computers.blocked_title = Blokirana računala
+computers.add = Dodaj računalo
+
+computers.this_one = Ovo računalo
+computers.this_one_named = Ovo računalo: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adresa {address}, priključak {port}. Unesite ih na drugom računalu ako ne pronalazi ovo.
+computers.port = Priključak {port}. Unesite ga na drugom računalu ako ne pronalazi ovo.
+
+# Below the name of a computer
+computers.searching = Traženje…
+# {date}: 28/12/2026
+computers.not_found = Nije pronađeno. Dopušteno: {date}
+computers.paused = Pauzirano.
+computers.blocked = Blokirano: {date}
+computers.never_connected = Nikad povezano.
+computers.never_connected_port = Nikad povezano (priključak {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Povezano
+state.available = Dostupno
+state.busy = Povezano s računalom {other_computer}
+state.sharing_paused = Dijeljenje je pauzirano na računalu {computer}
+computers.state = {state}.
+computers.state_version = {state}, verzija {version}.
+computers.state_older = {state}, starija verzija.
+computers.state_newer = {state}, novija verzija.
+
+# No computer allowed yet
+computers.first = Instalirajte {app} na drugo računalo da biste mogli dijeliti zaslone
+computers.first_detail = Zatim će se pojaviti u nastavku.
+computers.not_listed = Nije na popisu?
+computers.not_listed_detail = Dodajte ga prema nazivu ili adresi.
+computers.list_unavailable = Popis trenutačno nije dostupan
+
+# Questions asked before acting
+question.connect = Povezati se s računalom {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Ako računalo {computer} odgovori, prekinut će se veza s računalom {other_computer}.
+question.unblock = Deblokirati računalo {computer}?
+question.unblock_detail = Moći će ponovno zatražiti dopuštenje za dijeljenje.
+question.pause = Pauzirati računalo {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Veza će biti prekinuta dok ne kliknete „Nastavi”.
+question.forget = Zaboraviti računalo {computer}?
+question.forget_detail = Dopuštenje za dijeljenje trebat će dati ponovno.
+question.forget_connected = Veza će se prekinuti. Dopuštenje za dijeljenje trebat će dati ponovno.
+question.pause_sharing = Pauzirati dijeljenje?
+question.pause_sharing_detail = Prekinut će se veza s računalom {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Zasloni, slijeva nadesno: {screens}
+layout.other_screen = {number} računala {computer}
+layout.position = Položaj računala {computer}
+layout.position_other = Položaj drugog računala
+layout.custom = Prilagođeni položaj, postavljen u sustavu Windows. Zamijenit će ga odabir strane.
+layout.unknown = Povežite se da biste vidjeli trenutačni položaj.
+layout.centered = Okomito centrirano.
+layout.apply = Primijeniti ovaj položaj?
+layout.stays_connected = Veza se neće prekinuti.
+layout.next_connection = Upotrijebit će se pri sljedećem povezivanju.
+layout.precise = Precizan položaj
+layout.precise_detail = Da biste računalo {computer} smjestili više, niže ili između dva zaslona, upotrijebite postavke sustava Windows.
+layout.precise_later = Dostupno u postavkama sustava Windows nakon povezivanja.
+layout.failed = Zasloni se ne mogu premjestiti.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Verzija {version}
+updates.installing = Instaliranje verzije {version}…
+updates.interruption = Dijeljenje se prekida na otprilike jednu minutu.
+updates.available = Dostupna je verzija {version}
+updates.needed = Potrebna je za povezivanje s računalom {computer}.
+updates.current_version = Imate verziju {version}.
+updates.newer_there = Računalo {computer} ima noviju verziju
+updates.outdated_there = Računalo {computer} nije ažurirano
+updates.same_version = Vaša računala imaju istu verziju
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} na računalima {this_computer} i {computer}.
+updates.install_here = Instalirajte istu verziju na ovo računalo.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Kad dopušteno računalo ima noviju verziju
+updates.automatic = Instaliraj je automatski
+updates.automatic_detail = Dok se računalo ne koristi ili odmah ako je potrebna za povezivanje.
+updates.website_section = Službeno web-mjesto
+updates.search = Provjeri postoji li nova verzija
+updates.checking = Provjera…
+updates.up_to_date = Imate najnoviju verziju.
+updates.unreachable = Službeno web-mjesto ne odgovara. Pokušajte ponovno kasnije.
+updates.downloading = Preuzimanje: {percent} %
+updates.download_interrupted = Preuzimanje je prekinuto. Pokušajte ponovno.
+updates.unverified = Pronađenu verziju nije bilo moguće provjeriti: neće biti instalirana.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Verzija {version} zahtijeva najmanje sustav {windows}.
+updates.weekly = Automatski provjeri svaki tjedan
+updates.weekly_detail = Prije svake instalacije uvijek ćete biti upitani.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Jezik
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Jezik sustava Windows
+options.translations = Prijevodi
+options.translations_detail = Ispravite tekst ili dodajte jezik.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Uredi prijevod: {language}
+options.add_language = Dodaj jezik…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Drugi jezik…
+options.report_error = Prijavi pogrešku…
+options.send_translation = Pošalji moj prijevod…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Prijevod koji se isprobava: {file}
+options.trial_count = Prevedeni tekstovi: {count} od {total}. Pogreške: {errors}.
+# After the first ten errors
+options.trial_more = Ostale pogreške: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Prijevodi za isprobavanje
+options.trials_detail = Odaberite jedan na popisu jezika.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Dodavanje jezika
+new_language.name = Naziv jezika
+new_language.code = Kod
+new_language.help = Napišite naziv onako kako glasi na tom jeziku. Kod ima dva ili tri slova, na primjer eo za esperanto. Za varijantu neke zemlje: fr-ca.
+new_language.invalid_name = Unesite naziv jezika.
+new_language.invalid_code = Unesite kod od dva ili tri slova, na primjer eo, ili varijantu neke zemlje, na primjer fr-ca.
+new_language.exists = Taj je jezik već na popisu jezika.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Redak {line}, {name}: {error}
+translation.line = Redak {line}: {error}
+translation.unreadable = datoteka se ne može pročitati ili je prevelika
+translation.encoding = spremite datoteku u obliku UTF-8
+translation.format = redak mora imati oblik „naziv = tekst”
+translation.empty = prazan tekst
+translation.duplicate = ovaj naziv već je upotrijebljen iznad
+translation.unknown = nepoznat naziv
+translation.braces = riječi u vitičastim zagradama nisu iste kao u engleskom tekstu
+translation.too_long = predug tekst, najviše {maximum} znakova
+translation.comma = zarez nije dopušten u gumbu
+options.advanced = Napredne mogućnosti
+options.drag_image = Prilagodi veličinu slike pri povlačenju između dvaju zaslona s različitim skaliranjem
+options.drag_image_detail = Isključite ovu mogućnost ako slika ne prati pravilno miš.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Dijelite prozore, miš, tipkovnicu i međuspremnik između svojih računala te povlačite i ispuštajte s jednog na drugo.\nVerzija: {date}, protokol {number}.
+about.date = {date} u {time}
+about.date_unknown = nepoznat datum
+about.license = Licenca MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Slobodni softver, isporučuje se bez jamstva.
+about.licenses_failed = Licence se ne mogu prikazati.
+about.third_party = Softver drugih proizvođača
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licenca {license}.\nAutori: {authors}
+about.installed = Instalirana verzija: {driver}
+about.website = Web-mjesto programa {program}
+component.sudovda = Upravljački program za virtualne zaslone
+component.nefcon = Instalacija upravljačkog programa
+component.lz4 = Sažimanje prenesenih slika
+component.monocypher = Šifriranje razmjene među računalima
+component.inno_setup = Instalacija programa
+license.mit = MIT
+license.mit_or_cc0 = MIT ili CC0 (javno dobro)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause ili CC0 (javno dobro)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA nedostaje
+driver.status = {driver} {version}, {status}
+driver.status_unknown = nepoznato stanje
+driver.error = pogreška (kod {code})
+driver.running = radi
+driver.stopped = zaustavljen
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Provjerene stavke
+diagnostics.checking = Provjera u tijeku…
+diagnostics.reactivating = Ponovno uključivanje…
+diagnostics.this_computer_only = Odnosi se samo na ovo računalo.
+diagnostics.copied = Dijagnostika je kopirana.
+diagnostics.copy_failed = Kopiranje nije moguće. Pokušajte ponovno.
+diagnostics.all_good = Sve je u redu
+diagnostics.problems = Pronađeni problemi: {count}
+diagnostics.to_check = Stavke za provjeru: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Dijagnostika programa {app} {version}, računalo {computer}, {date} u {time}
+
+# Items checked
+check.service = Servis sustava Windows
+check.sharing = Dijeljenje
+check.keyboard = Tipkovnica na zaključanom zaslonu
+check.drag_and_drop = Povlačenje i ispuštanje
+check.screens = Dijeljenje zaslona
+check.taskbars = Programska traka
+check.connection = Veza
+check.versions = Verzije
+check.other_programs = Drugi programi za dijeljenje
+check.windows = Verzija sustava Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = nije provjereno
+finding.running = radi
+finding.paused = pauzirano
+finding.stopped = ne radi
+finding.not_installed = nije instalirano
+finding.starting_or_stopping = pokretanje ili zaustavljanje u tijeku
+finding.sharing_answers = radi, odgovara
+finding.stuck = blokirano već {seconds} s
+finding.sharing_silent = pokrenuto, ali ne odgovara
+finding.other_version = nije ista verzija kao ova ikona
+finding.missing = nedostaje
+finding.missing_like_service = nedostaje, kao i servis
+finding.answers_in = odgovara za {milliseconds} ms
+finding.program_frozen = program se zamrznuo, nema odgovora
+finding.program_missing = program nedostaje
+finding.drag_frozen = program se zamrznuo
+finding.drag_admin_frozen = program za administratorske prozore se zamrznuo
+finding.drag_stopped = program je zaustavljen, ponovno pokretanje za {seconds} s
+finding.drag_admin_stopped = program za administratorske prozore je zaustavljen, ponovno pokretanje za {seconds} s
+finding.starting = pokretanje u tijeku
+finding.answers = odgovara
+finding.not_in_use = trenutačno se ne koristi
+finding.driver_failed = upravljački program za virtualne zaslone ne radi
+finding.driver_disabled = upravljački program za virtualne zaslone je isključen
+finding.reactivating = ponovno uključivanje u tijeku
+finding.reactivation_failed = ponovno uključivanje nije uspjelo
+# {found} screens out of {expected}
+finding.screens_starting = stvaranje u tijeku, {found} od {expected}
+finding.screens_missing = samo {found} od {expected}
+finding.screens_good = {found} od {expected}, upravljački program radi normalno
+finding.taskbars_match = ista kao na {computer}
+finding.taskbars_size = nije iste veličine kao na {computer}
+finding.taskbars_edge = nije na istoj strani zaslona kao na {computer}
+finding.taskbars_screens = nije prikazana na istim zaslonima kao na {computer}
+finding.taskbars_compensated = {finding} (razlika izjednačena)
+finding.versions_unknown = poznate nakon povezivanja
+finding.compatible = kompatibilne (protokol {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = nekompatibilne (protokol {other_protocol} na računalu {computer}, {this_protocol} na ovom računalu)
+finding.no_computer = nijedno računalo nije povezano
+finding.no_program = nijedan nije pokrenut
+finding.programs_running = pokrenuto: {programs}
+finding.waiting_for_connection = čeka se povezivanje
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, nije isprobano s programom {app}
+
+# What to do
+advice.restart_or_reinstall = Ponovno pokrenite Windows. Ako se problem nastavi, ponovno instalirajte {app}.
+advice.restart = Ponovno pokrenite Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Kliknite „Nastavi” na stranici Računala.
+advice.reinstall = Ponovno instalirajte {app}.
+advice.one_minute = Provjerite ponovno za minutu.
+advice.few_seconds = Provjerite ponovno za nekoliko sekundi.
+advice.pause_then_resume = Ako se problem nastavi, pauzirajte dijeljenje i zatim ga nastavite.
+advice.sign_in_again = Odjavite se iz sustava Windows, a zatim se ponovno prijavite.
+advice.restarting_one_minute = Ponovno se pokreće samo. Provjerite ponovno za minutu.
+advice.restarting_few_seconds = Ponovno se pokreće samo. Provjerite ponovno za nekoliko sekundi.
+advice.local_keyboard = U međuvremenu unesite PIN ili lozinku za Windows na tipkovnici ovog računala.
+advice.drag_frozen = Povlačenje i ispuštanje više ne radi. Pauzirajte dijeljenje i zatim ga nastavite.
+advice.drag_coming_back = Povlačenje i ispuštanje ponovno će raditi za nekoliko sekundi.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Kliknite „Ponovno uključi” da biste opet dijelili zaslone.
+advice.screens_coming_back = U tijeku je njihovo vraćanje. Provjerite ponovno za nekoliko sekundi.
+advice.taskbars = Maksimizirani prozori možda neće dobro pristajati. U sustavu Windows postavite programsku traku jednako na svakom računalu.
+# "Computers": the text of page.computers
+advice.choose = Odaberite računalo na stranici Računala.
+advice.check_network = Provjerite mrežu i je li računalo {computer} u stanju mirovanja.
+advice.check_computer = Provjerite je li računalo {computer} uključeno, na istoj mreži i nije li dijeljenje na njemu pauzirano.
+advice.quit_programs = Mogući sukobi: zatvorite {programs}.
+advice.windows_untested = Neke funkcije mogu nedostajati ili loše raditi.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Verzija {installed} programa {app} već je instalirana. Novija je od ove ({package}), pa ništa nije promijenjeno.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Program {app} nije isproban sa sustavom Windows 10. Neke funkcije mogu nedostajati ili loše raditi.\nIpak instalirati?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Instalacija nije dovršena. Ponovno pokrenite Windows i pokušajte ponovno.\nAko se to ponovi, pojedinosti potražite u {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Ikona programa {app} nalazi se pokraj sata. Instalirajte {app} i na svoja druga računala.
+setup.open_computers = Odaberi računalo za dijeljenje
+# Uninstalling: a Yes / No question
+setup.keep = Želite li zadržati postavke i popis dopuštenih računala?\nKoristit će se ako ponovno instalirate {app}.
+setup.leftovers = Neke datoteke nije bilo moguće izbrisati. Ponovno pokrenite Windows i zatim izbrišite mapu {folder}

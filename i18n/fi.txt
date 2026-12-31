@@ -1,0 +1,627 @@
+# Texts shown by the program, in Finnish: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Suomi
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Peruuta
+button.close = Sulje
+button.retry = Yritä uudelleen
+# After a failed connection: stop trying
+button.give_up = Luovuta
+# Pause sharing, then resume it
+button.pause = Keskeytä
+button.resume = Jatka
+button.connect = Yhdistä
+# Allow a blocked computer again
+button.unblock = Poista esto
+# Remove the permission given to a computer
+button.forget = Unohda
+button.forget_ask = Unohda…
+button.remove = Poista luettelosta
+# Opens the "Add a computer" window
+button.add_ask = Lisää…
+button.add_to_list = Lisää luetteloon
+# Position of the other computer relative to this one
+button.left = Vasemmalla
+button.right = Oikealla
+button.apply = Käytä
+button.display_settings = Avaa näyttöasetukset
+# Opens the question asked before installing a version
+button.install_ask = Asenna…
+button.install = Asenna
+button.skip_version = Ohita tämä versio
+button.later = Myöhemmin
+button.search = Hae nyt
+button.licenses = Näytä lisenssit
+button.check_again = Tarkista uudelleen
+button.copy = Kopioi
+button.open_log = Avaa loki
+# Turn the disabled display driver back on
+button.reactivate = Ota uudelleen käyttöön
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Avaa kansio
+# Read this file again after changing it
+button.reload = Lataa uudelleen
+# Opens a menu: edit a translation, add a language…
+button.contribute = Osallistu…
+# Start a translation: "Add a language" window
+button.create_file = Luo tiedosto
+# Both computers show the same code
+button.code_matches = Koodit täsmäävät
+button.refuse = Hylkää
+
+# State of a switch, written next to it
+switch.on = Käytössä
+switch.off = Ei käytössä
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = valittu
+narrator.more_actions = Lisää toimintoja
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Mahdollisia ristiriitoja: {programs}
+
+menu.dashboard = Avaa hallintanäkymä
+menu.install = Asenna versio {version}…
+menu.diagnostics = Diagnostiikka
+menu.about = Tietoja
+menu.hide = Piilota tämä kuvake
+
+status.starting = käynnistyy…
+status.paused = keskeytetty
+status.stopped = pysäytetty
+status.incomplete = asennus on puutteellinen
+status.changing = hetkinen…
+status.searching = haetaan tietokonetta {computer}…
+status.none = ei yhdistettyä tietokonetta
+status.connecting = yhdistetään tietokoneeseen {computer}…
+# Both computers show a code, which the user must compare
+status.code = koodi verrattavaksi tietokoneen {computer} kanssa
+# {time}: 21:44
+status.connected = yhdistetty tietokoneeseen {computer} klo {time} alkaen
+status.connected_without_screens = yhdistetty tietokoneeseen {computer}, mutta näyttöjä ei voi jakaa
+status.updating = päivitetään versioon {version}…
+status.lost = yhteys tietokoneeseen {computer} katkesi, yritetään uudelleen…
+status.test_mode = testitila klo {time} alkaen
+status.disconnected = tietokone {computer} katkaisi yhteyden
+status.waiting_for_other = tietokone {computer} odottaa toista tietokonetta
+# {available}: names of other computers, separated by commas
+status.not_found = tietokonetta {computer} ei löytynyt; saatavilla: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = tietokone {computer} on yhdistetty tietokoneeseen {other_computer}
+status.accept_update_there = päivitys on hyväksyttävä tietokoneessa {computer}
+status.too_old_there = liian vanha versio tietokoneessa {computer}
+status.update_needed = yhdistäminen tietokoneeseen {computer} vaatii päivityksen
+status.too_old_here = liian vanha versio tietokoneeseen {computer} yhdistämiseen
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (nimetön)
+# At the start of a sentence
+computer.other_capitalized = (nimetön)
+computer.unknown = (nimetön)
+computer.this_one = (tämä tietokone)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Tietokone {computer} on jo yhdistetty tietokoneeseen {other_computer}. Valitse toinen tietokone napsauttamalla.
+notice.not_found = Tietokonetta {computer} ei löytynyt. Valitse toinen tietokone napsauttamalla.
+notice.version_needed = Yhdistäminen tietokoneeseen {computer} vaatii version {version}.
+# Follows the previous one
+notice.install = Asenna se napsauttamalla.
+notice.screens_failed = Näyttöjä ei voi enää jakaa. Korjaa ongelma käynnistämällä Windows uudelleen.
+notice.conflicts = Mahdollisia ristiriitoja: {programs}. Napsauta, niin näet, mitä voit tehdä.
+
+# Result of an update
+result.installed = Versio {version} on asennettu.
+result.kept = Päivitys epäonnistui. Versio {version} säilytettiin.
+result.old_kept = Päivitys epäonnistui. Edellinen versio säilytettiin.
+result.failed = Päivitys epäonnistui. Asenna {app} uudelleen.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Tietokoneen {computer} versio on liian vanha yhdistämiseen.
+versions.too_old_here = Tämän tietokoneen versio on liian vanha tietokoneeseen {computer} yhdistämiseen.
+versions.accept_there = Hyväksy päivitys tietokoneessa {computer}.
+versions.update_from_dashboard = Päivitä se sovelluksen {app} hallintanäkymästä.
+versions.updating = Päivitys on käynnissä.
+versions.install_there = Asenna sama versio tietokoneeseen {computer}.
+versions.install_here = Asenna tähän tietokoneeseen sama versio kuin tietokoneessa {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Tiedostoa ”{file}” ei voitu tallentaa tietokoneeseen {computer}. Kopio säilytettiin tässä tietokoneessa. Näytä se napsauttamalla. Syy: {reason}.
+files.not_renamed = Tiedostoa ”{file}” ei voitu nimetä uudelleen tietokoneessa {computer}: {reason}.
+files.not_deleted = Tiedostoa ”{file}” ei voitu poistaa tietokoneesta {computer}: {reason}.
+files.several_not_done = Tekemättömät muutokset tietokoneessa {computer}: {count}. Viimeisin, tiedostossa ”{file}”: {reason}.
+reason.modified = sitä on muutettu tällä välin
+reason.not_writable = tiedosto on suojattu tai jo avoinna, tai levy on täynnä
+reason.connection_lost = yhteys katkesi lähetyksen aikana
+reason.name_taken = toisella tiedostolla on jo tämä nimi
+reason.folder_not_empty = tässä kansiossa on muita tiedostoja
+reason.unknown = tuntematon syy
+
+# Session over, files left on this computer
+files.one_left = Yhtä tiedostoa ei kopioitu tietokoneeseen {computer}. Näytä se napsauttamalla.
+files.several_left = Tiedostoja, joita ei kopioitu tietokoneeseen {computer}: {count}. Näytä ne napsauttamalla.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Koko asemaa ei voi kopioida. Valitse siinä olevat tiedostot.
+copy.protected_folder = Kansio ”{path}” on suojattu. Valitse siinä olevat tiedostot.
+copy.too_many_files = ”{path}” sisältää liikaa tiedostoja (enintään 65 536). Kopioi sisältö useassa osassa.
+copy.unknown_reason = Kohdetta ”{path}” ei voi kopioida tietokoneeseen {computer}: tuntematon syy.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} ja {last}
+conflicts.running = Muut ohjelmat, jotka jakavat hiiren ja näppäimistön: {programs}.
+conflicts.explanation = Yhdessä käytettyinä ne voivat häiritä toisiaan: hiiri jumittuu, kirjaimia tulee kahdesti…\n\nVältä tämä näin:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: poista tämä moduuli käytöstä PowerToysissa.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: sulje se ja poista se Windowsin käynnistyksestä.
+conflicts.solved = Ongelma on ratkaistu: ei enää mahdollisia ristiriitoja toisen ohjelman kanssa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Yhteys tietokoneeseen {computer}: koodi {code}
+approval.title_done = Yhteys tietokoneeseen {computer}
+approval.question = Jaetaanko näytöt, hiiri ja näppäimistö tietokoneen {computer} kanssa?
+approval.instruction = Hyväksy vain, jos tietokoneessa {computer} näkyy sama koodi.
+# Check box
+approval.block = Estä tietokone {computer}, jos hylkään
+# {seconds}: 25
+approval.countdown = Hylätään automaattisesti {seconds} s kuluttua
+approval.waiting = Odotetaan tietokonetta {computer}…
+approval.accept_there = Hyväksy koodi myös tietokoneessa {computer}.
+approval.refused = Tietokone {computer} hylkäsi yhteyden
+approval.connection_lost = Yhteys tietokoneeseen {computer} katkesi
+approval.try_again = Yritä uudelleen avaamalla sovelluksen {app} hallintanäkymä.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Yhteys — {app}
+connecting.to_computer = Yhdistetään tietokoneeseen {computer}…
+connecting.searching = Haetaan tietokonetta…
+connecting.in_progress = Yhdistetään…
+# {computer}: the one still connected
+connecting.still_connected = Yhteys tietokoneeseen {computer} säilyy haun ajan.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Tietokoneeseen {computer} ei voi yhdistää
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = ”Luovuta” yhdistää sinut takaisin tietokoneeseen {computer}.
+connecting.stays_connected = Yhteys tietokoneeseen {computer} on edelleen voimassa.
+# "Resume": the text of button.resume
+connecting.paused_here = Tietokone {computer} on keskeytetty. Napsauta ensin ”Jatka” sovelluksen {app} hallintanäkymässä.
+connecting.sharing_paused_there = Jakaminen on keskeytetty tietokoneessa {computer}.
+connecting.busy = Tietokone {computer} on jo yhdistetty tietokoneeseen {other_computer}.
+connecting.refused = Tietokone {computer} hylkäsi yhteyden.
+connecting.connection_lost = Yhteys katkesi.
+connecting.not_accepted_here = Pyyntöä ei hyväksytty tässä tietokoneessa.
+connecting.waiting_for_other = Tietokone {computer} odottaa toista tietokonetta.
+connecting.no_answer = Tietokone {computer} ei vastaa. Tarkista, että se on päällä ja samassa verkossa.
+connecting.settings_not_saved = Asetuksia ei voi tallentaa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Päivitys — {app}
+update.question = Asennetaanko versio {version}?
+update.explanation = Sen tarjoaa tietokone {computer}. Jakaminen keskeytyy noin minuutiksi. Asetuksesi säilyvät.
+update.explanation_website = Se tulee viralliselta verkkosivustolta. Jakaminen keskeytyy noin minuutiksi. Asetuksesi säilyvät.
+update.no_longer_available = Tämä versio ei ole enää saatavilla.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Lisää tietokone
+add.name = Tietokoneen nimi tai osoite
+add.port = Portti (valinnainen)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Esimerkiksi TOIMISTO tai 192.168.1.24. Osoite ja portti näkyvät toisessa tietokoneessa Tietokoneet-sivun yläosassa.
+add.invalid_name = Anna kelvollinen nimi tai osoite ilman välilyöntejä.
+add.invalid_port = Portin on oltava väliltä 1024–65535 tai tyhjä.
+add.will_disconnect = Jos tietokone vastaa, yhteytesi tietokoneeseen {computer} katkaistaan.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — yhteys katkesi
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Viimeisimmät
+list.frequent = Usein käytetyt
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = ”{file}” ei ole käytettävissä. Se on ehkä siirretty, nimetty uudelleen tai poistettu. Poistetaanko se luettelosta?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Hallintanäkymä
+dashboard.action_failed = Toiminto epäonnistui. Yritä uudelleen.
+dashboard.setting_unavailable = Asetus ei ole juuri nyt käytettävissä.
+
+page.computers = Tietokoneet
+page.layout = Sijoittelu
+page.updates = Päivitykset
+page.diagnostics = Diagnostiikka
+page.options = Asetukset
+page.about = Tietoja
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Asennus on puutteellinen
+connection.reinstall = Asenna {app} uudelleen.
+connection.paused = Jakaminen on keskeytetty
+# "Resume": the text of button.resume
+connection.resume = Yhdistä uudelleen napsauttamalla ”Jatka”.
+connection.stopped = Jakaminen on pysäytetty
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Avaa Diagnostiikka-sivu.
+connection.starting = Käynnistyy…
+connection.connected = Yhdistetty tietokoneeseen {computer}
+connection.without_screens = Näyttöjä ei voi jakaa. Avaa Diagnostiikka-sivu.
+connection.since = Klo {time} alkaen.
+connection.none = Ei yhdistettyä tietokonetta
+connection.choose = Valitse tietokone alta.
+connection.check_computer = Tarkista, että se on päällä ja samassa verkossa.
+connection.compare_codes = Hyväksy vain, jos molemmat koodit ovat samat.
+# "Updates": the text of page.updates
+connection.see_updates = Avaa Päivitykset-sivu.
+
+# Titles of the parts of the page
+computers.allowed = Sallitut tietokoneet
+computers.blocked_title = Estetyt tietokoneet
+computers.add = Lisää tietokone
+
+computers.this_one = Tämä tietokone
+computers.this_one_named = Tämä tietokone: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Osoite {address}, portti {port}. Anna ne toisessa tietokoneessa, jos se ei löydä tätä.
+computers.port = Portti {port}. Anna se toisessa tietokoneessa, jos se ei löydä tätä.
+
+# Below the name of a computer
+computers.searching = Haetaan…
+# {date}: 28/12/2026
+computers.not_found = Ei löytynyt. Sallittu {date}.
+computers.paused = Keskeytetty.
+computers.blocked = Estetty {date}.
+computers.never_connected = Ei koskaan yhdistetty.
+computers.never_connected_port = Ei koskaan yhdistetty (portti {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Yhdistetty
+state.available = Käytettävissä
+state.busy = Yhdistetty tietokoneeseen {other_computer}
+state.sharing_paused = Jakaminen on keskeytetty tietokoneessa {computer}
+computers.state = {state}.
+computers.state_version = {state}, versio {version}.
+computers.state_older = {state}, vanhempi versio.
+computers.state_newer = {state}, uudempi versio.
+
+# No computer allowed yet
+computers.first = Asenna {app} toiseen tietokoneeseen, niin voit jakaa näyttöjä
+computers.first_detail = Se näkyy sen jälkeen alla.
+computers.not_listed = Eikö se ole luettelossa?
+computers.not_listed_detail = Lisää se nimen tai osoitteen perusteella.
+computers.list_unavailable = Luettelo ei ole juuri nyt käytettävissä
+
+# Questions asked before acting
+question.connect = Yhdistetäänkö tietokoneeseen {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Jos tietokone {computer} vastaa, yhteytesi tietokoneeseen {other_computer} katkaistaan.
+question.unblock = Poistetaanko tietokoneen {computer} esto?
+question.unblock_detail = Se voi sitten pyytää uudelleen lupaa jakamiseen.
+question.pause = Keskeytetäänkö tietokone {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Yhteys on katkaistuna, kunnes napsautat ”Jatka”.
+question.forget = Unohdetaanko tietokone {computer}?
+question.forget_detail = Lupa jakamiseen on sen jälkeen annettava uudelleen.
+question.forget_connected = Yhteys katkaistaan. Lupa jakamiseen on sen jälkeen annettava uudelleen.
+question.pause_sharing = Keskeytetäänkö jakaminen?
+question.pause_sharing_detail = Yhteys tietokoneeseen {computer} katkaistaan.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Näytöt vasemmalta oikealle: {screens}
+layout.other_screen = {number} tietokoneessa {computer}
+layout.position = Tietokoneen {computer} sijainti
+layout.position_other = Toisen tietokoneen sijainti
+layout.custom = Windowsissa määritetty mukautettu sijainti. Puolen valitseminen korvaa sen.
+layout.unknown = Yhdistä, niin näet nykyisen sijainnin.
+layout.centered = Keskitetty pystysuunnassa.
+layout.apply = Käytetäänkö tätä sijaintia?
+layout.stays_connected = Yhteys ei katkea.
+layout.next_connection = Sitä käytetään seuraavassa yhteydessä.
+layout.precise = Tarkka sijainti
+layout.precise_detail = Sijoita tietokone {computer} ylemmäs, alemmas tai kahden näytön väliin Windowsin asetuksissa.
+layout.precise_later = Käytettävissä Windowsin asetuksissa yhdistämisen jälkeen.
+layout.failed = Näyttöjä ei voi siirtää.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versio {version}
+updates.installing = Asennetaan versiota {version}…
+updates.interruption = Jakaminen keskeytyy noin minuutiksi.
+updates.available = Versio {version} on saatavilla
+updates.needed = Se tarvitaan tietokoneeseen {computer} yhdistämiseen.
+updates.current_version = Sinulla on {version}.
+updates.newer_there = Tietokoneessa {computer} on uudempi versio
+updates.outdated_there = Tietokone {computer} ei ole ajan tasalla
+updates.same_version = Tietokoneissasi on sama versio
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} tietokoneissa {this_computer} ja {computer}.
+updates.install_here = Asenna sama versio tähän tietokoneeseen.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Kun sallitussa tietokoneessa on uudempi versio
+updates.automatic = Asenna se automaattisesti
+updates.automatic_detail = Kun tietokonetta ei käytetä, tai heti, jos se tarvitaan yhdistämiseen.
+updates.website_section = Virallinen verkkosivusto
+updates.search = Hae uutta versiota
+updates.checking = Haetaan…
+updates.up_to_date = Sinulla on uusin versio.
+updates.unreachable = Virallinen verkkosivusto ei vastaa. Yritä myöhemmin uudelleen.
+updates.downloading = Ladataan: {percent} %
+updates.download_interrupted = Lataus keskeytyi. Yritä uudelleen.
+updates.unverified = Löydettyä versiota ei voitu tarkistaa: sitä ei asenneta.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Versio {version} vaatii vähintään version {windows}.
+updates.weekly = Hae automaattisesti joka viikko
+updates.weekly_detail = Ennen asennusta kysytään aina lupa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Kieli
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Windowsin kieli
+options.translations = Käännökset
+options.translations_detail = Korjaa teksti tai lisää kieli.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Muokkaa käännöstä: {language}
+options.add_language = Lisää kieli…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Muu kieli…
+options.report_error = Ilmoita virheestä…
+options.send_translation = Lähetä käännökseni…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (testi)
+# {file}: file name, such as pl.txt
+options.trial = Testattava käännös: {file}
+options.trial_count = Käännetyt tekstit: {count}/{total}. Virheet: {errors}.
+# After the first ten errors
+options.trial_more = Muut virheet: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Testattavat käännökset
+options.trials_detail = Valitse jokin kieliluettelosta.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Lisää kieli
+new_language.name = Kielen nimi
+new_language.code = Koodi
+new_language.help = Kirjoita nimi niin kuin se on kyseisellä kielellä. Koodissa on kaksi tai kolme kirjainta, esimerkiksi eo esperantolle. Maan muunnelma: fr-ca.
+new_language.invalid_name = Anna kielen nimi.
+new_language.invalid_code = Anna kahden tai kolmen kirjaimen koodi, esimerkiksi eo, tai maan muunnelma, esimerkiksi fr-ca.
+new_language.exists = Tämä kieli on jo kieliluettelossa.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Rivi {line}, {name}: {error}
+translation.line = Rivi {line}: {error}
+translation.unreadable = tiedostoa ei voi lukea tai se on liian suuri
+translation.encoding = tallenna tiedosto UTF-8-muodossa
+translation.format = rivin on oltava muotoa ”nimi = teksti”
+translation.empty = tyhjä teksti
+translation.duplicate = tätä nimeä on jo käytetty aiemmin
+translation.unknown = tuntematon nimi
+translation.braces = aaltosulkeissa olevat sanat eivät ole samat kuin englanninkielisessä tekstissä
+translation.too_long = liian pitkä teksti, enintään {maximum} merkkiä
+translation.comma = pilkku ei ole sallittu painikkeessa
+options.advanced = Lisäasetukset
+options.drag_image = Sovita kuvan koko, kun vedät kahden eri skaalausta käyttävän näytön välillä
+options.drag_image_detail = Poista tämä asetus käytöstä, jos kuva ei seuraa hiirtä kunnolla.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Jaa ikkunat, hiiri, näppäimistö ja leikepöytä tietokoneidesi kesken sekä vedä ja pudota tietokoneesta toiseen.\nVersion päiväys: {date}, protokolla {number}.
+about.date = {date} klo {time}
+about.date_unknown = tuntematon
+about.license = MIT-lisenssi
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Vapaa ohjelmisto, toimitetaan ilman takuuta.
+about.licenses_failed = Lisenssejä ei voi näyttää.
+about.third_party = Kolmansien osapuolten ohjelmistot
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Lisenssi: {license}.\nTekijät: {authors}
+about.installed = Asennettu versio: {driver}
+about.website = {program}: verkkosivusto
+component.sudovda = Virtuaalinäyttöjen ohjain
+component.nefcon = Ohjaimen asennus
+component.lz4 = Siirrettävien kuvien pakkaus
+component.monocypher = Tietokoneiden välisen liikenteen salaus
+component.inno_setup = Ohjelman asennus
+license.mit = MIT
+license.mit_or_cc0 = MIT tai CC0 (vapaasti käytettävä)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause tai CC0 (vapaasti käytettävä)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA puuttuu
+driver.status = {driver} {version}, {status}
+driver.status_unknown = tila tuntematon
+driver.error = virhe (koodi {code})
+driver.running = käynnissä
+driver.stopped = pysäytetty
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Tarkistetut kohdat
+diagnostics.checking = Tarkistetaan…
+diagnostics.reactivating = Otetaan uudelleen käyttöön…
+diagnostics.this_computer_only = Koskee vain tätä tietokonetta.
+diagnostics.copied = Diagnostiikka kopioitu.
+diagnostics.copy_failed = Kopiointi ei onnistu. Yritä uudelleen.
+diagnostics.all_good = Kaikki on kunnossa
+diagnostics.problems = Löydetyt ongelmat: {count}
+diagnostics.to_check = Tarkistettavat kohdat: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnostiikka: {app} {version}, tietokone {computer}, {date} klo {time}
+
+# Items checked
+check.service = Windows-palvelu
+check.sharing = Jakaminen
+check.keyboard = Näppäimistö lukitusnäytössä
+check.drag_and_drop = Vetäminen ja pudottaminen
+check.screens = Näyttöjen jakaminen
+check.taskbars = Tehtäväpalkki
+check.connection = Yhteys
+check.versions = Versiot
+check.other_programs = Muut jakamisohjelmat
+check.windows = Windows-versio
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = ei tarkistettu
+finding.running = käynnissä
+finding.paused = keskeytetty
+finding.stopped = pysäytetty
+finding.not_installed = ei asennettu
+finding.starting_or_stopping = käynnistyy tai pysähtyy
+finding.sharing_answers = käynnissä, vastaa
+finding.stuck = jumissa jo {seconds} s
+finding.sharing_silent = olemassa, mutta ei vastaa
+finding.other_version = eri versio kuin tällä kuvakkeella
+finding.missing = puuttuu
+finding.missing_like_service = puuttuu, kuten palvelukin
+finding.answers_in = vastaa {milliseconds} ms:ssa
+finding.program_frozen = ohjelma on jumissa, ei vastausta
+finding.program_missing = ohjelma puuttuu
+finding.drag_frozen = ohjelma on jumissa
+finding.drag_admin_frozen = järjestelmänvalvojan ikkunoiden ohjelma on jumissa
+finding.drag_stopped = ohjelma on pysähtynyt, käynnistyy uudelleen {seconds} s kuluttua
+finding.drag_admin_stopped = järjestelmänvalvojan ikkunoiden ohjelma on pysähtynyt, käynnistyy uudelleen {seconds} s kuluttua
+finding.starting = käynnistyy
+finding.answers = vastaa
+finding.not_in_use = ei juuri nyt käytössä
+finding.driver_failed = virtuaalinäyttöjen ohjain ei toimi
+finding.driver_disabled = virtuaalinäyttöjen ohjain on poistettu käytöstä
+finding.reactivating = otetaan uudelleen käyttöön
+finding.reactivation_failed = uudelleenkäyttöönotto epäonnistui
+# {found} screens out of {expected}
+finding.screens_starting = luodaan, {found}/{expected}
+finding.screens_missing = vain {found}/{expected}
+finding.screens_good = {found}/{expected}, ohjain toimii normaalisti
+finding.taskbars_match = samanlainen kuin koneessa {computer}
+finding.taskbars_size = erikokoinen kuin koneessa {computer}
+finding.taskbars_edge = näytön eri reunassa kuin koneessa {computer}
+finding.taskbars_screens = ei näy samoilla näytöillä kuin koneessa {computer}
+finding.taskbars_compensated = {finding} (ero tasattu)
+finding.versions_unknown = selviävät yhdistämisen jälkeen
+finding.compatible = yhteensopivat (protokolla {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = eivät yhteensopivat (protokolla {other_protocol} tietokoneessa {computer}, {this_protocol} tässä tietokoneessa)
+finding.no_computer = ei yhdistettyä tietokonetta
+finding.no_program = mikään ei ole käynnissä
+finding.programs_running = käynnissä: {programs}
+finding.waiting_for_connection = odotetaan yhteyttä
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, ei kokeiltu ohjelman {app} kanssa
+
+# What to do
+advice.restart_or_reinstall = Käynnistä Windows uudelleen. Jos ongelma jatkuu, asenna {app} uudelleen.
+advice.restart = Käynnistä Windows uudelleen.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Napsauta ”Jatka” Tietokoneet-sivulla.
+advice.reinstall = Asenna {app} uudelleen.
+advice.one_minute = Tarkista uudelleen minuutin kuluttua.
+advice.few_seconds = Tarkista uudelleen muutaman sekunnin kuluttua.
+advice.pause_then_resume = Jos ongelma jatkuu, keskeytä jakaminen ja jatka sitä sitten.
+advice.sign_in_again = Kirjaudu ulos Windowsista ja kirjaudu sitten takaisin sisään.
+advice.restarting_one_minute = Se käynnistyy itsestään uudelleen. Tarkista uudelleen minuutin kuluttua.
+advice.restarting_few_seconds = Se käynnistyy itsestään uudelleen. Tarkista uudelleen muutaman sekunnin kuluttua.
+advice.local_keyboard = Anna sillä välin Windowsin PIN-koodi tai salasana tämän tietokoneen näppäimistöllä.
+advice.drag_frozen = Vetäminen ja pudottaminen ei enää toimi. Keskeytä jakaminen ja jatka sitä sitten.
+advice.drag_coming_back = Vetäminen ja pudottaminen toimii taas muutaman sekunnin kuluttua.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Jaa näytöt taas napsauttamalla ”Ota uudelleen käyttöön”.
+advice.screens_coming_back = Niitä palautetaan. Tarkista uudelleen muutaman sekunnin kuluttua.
+advice.taskbars = Suurennetut ikkunat eivät ehkä sovi kunnolla. Määritä tehtäväpalkki Windowsissa samalla tavalla jokaisessa tietokoneessa.
+# "Computers": the text of page.computers
+advice.choose = Valitse tietokone Tietokoneet-sivulla.
+advice.check_network = Tarkista verkko ja se, ettei tietokone {computer} ole lepotilassa.
+advice.check_computer = Tarkista, että tietokone {computer} on päällä ja samassa verkossa ja ettei jakaminen ole siinä keskeytetty.
+advice.quit_programs = Mahdollisia ristiriitoja: sulje {programs}.
+advice.windows_untested = Jotkin toiminnot voivat puuttua tai toimia huonosti.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Ohjelman {app} versio {installed} on jo asennettu. Se on uudempi kuin tämä ({package}), joten mitään ei muutettu.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Ohjelmaa {app} ei ole kokeiltu Windows 10:ssä. Jotkin toiminnot voivat puuttua tai toimia huonosti.\nAsennetaanko silti?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Asennus ei ole valmis. Käynnistä Windows uudelleen ja yritä uudelleen.\nJos tämä toistuu, katso tiedot kansiosta {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Ohjelman {app} kuvake on kellon vieressä. Asenna {app} myös muihin tietokoneisiisi.
+setup.open_computers = Valitse tietokone, jonka kanssa jaetaan
+# Uninstalling: a Yes / No question
+setup.keep = Säilytetäänkö asetukset ja sallittujen tietokoneiden luettelo?\nNiitä käytetään, jos asennat ohjelman {app} uudelleen.
+setup.leftovers = Joitakin tiedostoja ei voitu poistaa. Käynnistä Windows uudelleen ja poista sitten kansio {folder}

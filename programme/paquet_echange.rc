@@ -1,0 +1,8 @@
+// Le paquet de mise à jour porte les deux programmes qu'il installe
+#pragma code_page(65001)
+#define NOM_FICHIER "paquet_echange.exe"
+#define DESCRIPTION_FICHIER "Mise à jour de Fenêtres sans frontières"
+#include "version_produit.rc"
+
+PARTAGE RCDATA "partage.exe"
+ICONE RCDATA "icone_partage.exe"

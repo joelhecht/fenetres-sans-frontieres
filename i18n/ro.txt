@@ -1,0 +1,627 @@
+# Texts shown by the program, in Romanian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Română
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Anulare
+button.close = Închidere
+button.retry = Reîncercare
+# After a failed connection: stop trying
+button.give_up = Renunțare
+# Pause sharing, then resume it
+button.pause = Pauză
+button.resume = Reluare
+button.connect = Conectare
+# Allow a blocked computer again
+button.unblock = Deblocare
+# Remove the permission given to a computer
+button.forget = Uitare
+button.forget_ask = Uitare…
+button.remove = Eliminare din listă
+# Opens the "Add a computer" window
+button.add_ask = Adăugare…
+button.add_to_list = Adăugare la listă
+# Position of the other computer relative to this one
+button.left = La stânga
+button.right = La dreapta
+button.apply = Aplicare
+button.display_settings = Deschide setările de afișare
+# Opens the question asked before installing a version
+button.install_ask = Instalare…
+button.install = Instalare
+button.skip_version = Omite această versiune
+button.later = Mai târziu
+button.search = Caută acum
+button.licenses = Afișează licențele
+button.check_again = Verifică din nou
+button.copy = Copiere
+button.open_log = Deschide jurnalul
+# Turn the disabled display driver back on
+button.reactivate = Reactivare
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Deschide folderul
+# Read this file again after changing it
+button.reload = Reîncărcare
+# Opens a menu: edit a translation, add a language…
+button.contribute = Contribuiți…
+# Start a translation: "Add a language" window
+button.create_file = Creare fișier
+# Both computers show the same code
+button.code_matches = Codurile coincid
+button.refuse = Refuz
+
+# State of a switch, written next to it
+switch.on = Activat
+switch.off = Dezactivat
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = selectat
+narrator.more_actions = Mai multe acțiuni
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Conflicte posibile cu {programs}
+
+menu.dashboard = Deschide panoul
+menu.install = Instalează versiunea {version}…
+menu.diagnostics = Diagnosticare
+menu.about = Despre
+menu.hide = Ascunde această pictogramă
+
+status.starting = se pornește…
+status.paused = în pauză
+status.stopped = oprit
+status.incomplete = instalare incompletă
+status.changing = un moment…
+status.searching = se caută {computer}…
+status.none = niciun computer conectat
+status.connecting = se conectează la {computer}…
+# Both computers show a code, which the user must compare
+status.code = cod de comparat cu {computer}
+# {time}: 21:44
+status.connected = conectat la {computer} de la {time}
+status.connected_without_screens = conectat la {computer}, dar ecranele nu pot fi partajate
+status.updating = se actualizează la versiunea {version}…
+status.lost = conexiunea la {computer} s-a pierdut, se reîncearcă…
+status.test_mode = mod de test de la {time}
+status.disconnected = {computer} s-a deconectat
+status.waiting_for_other = {computer} așteaptă alt computer
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} nu a fost găsit; disponibile: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} este conectat la {other_computer}
+status.accept_update_there = actualizare de acceptat pe {computer}
+status.too_old_there = versiune prea veche pe {computer}
+status.update_needed = este necesară o actualizare pentru conectarea la {computer}
+status.too_old_here = versiune prea veche pentru conectarea la {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = alt computer
+# At the start of a sentence
+computer.other_capitalized = Alt computer
+computer.unknown = un computer necunoscut
+computer.this_one = acest computer
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} este deja conectat la {other_computer}. Faceți clic pentru a alege alt computer.
+notice.not_found = {computer} nu a fost găsit. Faceți clic pentru a alege alt computer.
+notice.version_needed = Pentru conectarea la {computer} este necesară versiunea {version}.
+# Follows the previous one
+notice.install = Faceți clic pentru a o instala.
+notice.screens_failed = Ecranele nu mai pot fi partajate. Reporniți Windows pentru a remedia problema.
+notice.conflicts = Conflicte posibile cu {programs}. Faceți clic pentru a afla ce aveți de făcut.
+
+# Result of an update
+result.installed = Versiunea {version} este instalată.
+result.kept = Actualizarea nu a reușit. S-a păstrat versiunea {version}.
+result.old_kept = Actualizarea nu a reușit. S-a păstrat versiunea anterioară.
+result.failed = Actualizarea nu a reușit. Reinstalați {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Versiunea de pe {computer} este prea veche pentru conectare.
+versions.too_old_here = Versiunea de pe acest computer este prea veche pentru conectarea la {computer}.
+versions.accept_there = Acceptați actualizarea pe {computer}.
+versions.update_from_dashboard = Actualizați-o din panoul {app}.
+versions.updating = Actualizarea este în curs.
+versions.install_there = Instalați aceeași versiune pe {computer}.
+versions.install_here = Instalați pe acest computer aceeași versiune ca pe {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = „{file}” nu a putut fi salvat pe {computer}. O copie a fost păstrată pe acest computer. Faceți clic pentru a o vedea. Motiv: {reason}.
+files.not_renamed = „{file}” nu a putut fi redenumit pe {computer}: {reason}.
+files.not_deleted = „{file}” nu a putut fi șters de pe {computer}: {reason}.
+files.several_not_done = Modificări neefectuate pe {computer}: {count}. Ultima, în „{file}”: {reason}.
+reason.modified = a fost modificat între timp
+reason.not_writable = fișier protejat, deja deschis sau disc plin
+reason.connection_lost = conexiunea s-a pierdut în timpul trimiterii
+reason.name_taken = alt fișier are deja acest nume
+reason.folder_not_empty = acest folder conține alte fișiere
+reason.unknown = motiv necunoscut
+
+# Session over, files left on this computer
+files.one_left = Un fișier nu a fost copiat pe {computer}. Faceți clic pentru a-l vedea.
+files.several_left = Fișiere necopiate pe {computer}: {count}. Faceți clic pentru a le vedea.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = O unitate întreagă nu poate fi copiată. Selectați fișierele din ea.
+copy.protected_folder = Folderul „{path}” este protejat. Selectați fișierele din el.
+copy.too_many_files = „{path}” conține prea multe fișiere (cel mult 65.536). Copiați conținutul în mai multe etape.
+copy.unknown_reason = „{path}” nu poate fi copiat pe {computer}: motiv necunoscut.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} și {last}
+conflicts.running = Alte programe care partajează mouse-ul și tastatura: {programs}.
+conflicts.explanation = Folosite împreună, se pot deranja reciproc: mouse blocat, litere duble…\n\nPentru a evita acest lucru:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: dezactivați acest modul în PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: închideți-l și eliminați-l din programele pornite odată cu Windows.
+conflicts.solved = Problema este rezolvată: nu mai există conflicte posibile cu alt program.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Conectare la {computer}: cod {code}
+approval.title_done = Conectare la {computer}
+approval.question = Partajați ecranele, mouse-ul și tastatura cu {computer}?
+approval.instruction = Acceptați numai dacă {computer} afișează același cod.
+# Check box
+approval.block = Blochează {computer} dacă refuz
+# {seconds}: 25
+approval.countdown = Refuz automat în {seconds} s
+approval.waiting = Se așteaptă {computer}…
+approval.accept_there = Acceptați codul și pe {computer}.
+approval.refused = {computer} a refuzat conexiunea
+approval.connection_lost = Conexiunea la {computer} s-a întrerupt
+approval.try_again = Pentru a reîncerca, deschideți panoul {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Conectare — {app}
+connecting.to_computer = Se conectează la {computer}…
+connecting.searching = Se caută computerul…
+connecting.in_progress = Se conectează…
+# {computer}: the one still connected
+connecting.still_connected = Rămâneți conectat la {computer} în timpul căutării.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Conectarea la {computer} nu este posibilă
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Renunțare” vă reconectează la {computer}.
+connecting.stays_connected = Sunteți în continuare conectat la {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} este în pauză. Mai întâi faceți clic pe „Reluare” în panoul {app}.
+connecting.sharing_paused_there = Partajarea este în pauză pe {computer}.
+connecting.busy = {computer} este deja conectat la {other_computer}.
+connecting.refused = {computer} a refuzat conexiunea.
+connecting.connection_lost = Conexiunea s-a întrerupt.
+connecting.not_accepted_here = Solicitarea nu a fost acceptată pe acest computer.
+connecting.waiting_for_other = {computer} așteaptă alt computer.
+connecting.no_answer = {computer} nu răspunde. Verificați dacă este pornit și în aceeași rețea.
+connecting.settings_not_saved = Setările nu pot fi salvate.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Actualizare — {app}
+update.question = Instalați versiunea {version}?
+update.explanation = Este furnizată de {computer}. Partajarea va fi întreruptă aproximativ un minut. Setările dvs. vor fi păstrate.
+update.explanation_website = Provine de pe site-ul oficial. Partajarea va fi întreruptă aproximativ un minut. Setările dvs. vor fi păstrate.
+update.no_longer_available = Această versiune nu mai este disponibilă.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Adăugarea unui computer
+add.name = Numele sau adresa computerului
+add.port = Port (opțional)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = De exemplu, BIROU sau 192.168.1.24. Adresa și portul apar pe celălalt computer, în partea de sus a paginii Computere.
+add.invalid_name = Introduceți un nume sau o adresă validă, fără spații.
+add.invalid_port = Portul trebuie să fie între 1024 și 65535 sau să rămână gol.
+add.will_disconnect = Dacă computerul răspunde, veți fi deconectat de la {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — conexiune pierdută
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Recente
+list.frequent = Frecvente
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = „{file}” nu este disponibil. Este posibil să fi fost mutat, redenumit sau șters. Îl eliminați din listă?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Panou
+dashboard.action_failed = Acțiunea nu a reușit. Reîncercați.
+dashboard.setting_unavailable = Setarea nu este disponibilă momentan.
+
+page.computers = Computere
+page.layout = Aranjare
+page.updates = Actualizări
+page.diagnostics = Diagnosticare
+page.options = Opțiuni
+page.about = Despre
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Instalare incompletă
+connection.reinstall = Reinstalați {app}.
+connection.paused = Partajare în pauză
+# "Resume": the text of button.resume
+connection.resume = Faceți clic pe „Reluare” pentru a vă reconecta.
+connection.stopped = Partajare oprită
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Deschideți pagina Diagnosticare.
+connection.starting = Se pornește…
+connection.connected = Conectat la {computer}
+connection.without_screens = Ecranele nu pot fi partajate. Deschideți pagina Diagnosticare.
+connection.since = De la {time}.
+connection.none = Niciun computer conectat
+connection.choose = Alegeți unul mai jos.
+connection.check_computer = Verificați dacă este pornit și în aceeași rețea.
+connection.compare_codes = Acceptați numai dacă cele două coduri sunt identice.
+# "Updates": the text of page.updates
+connection.see_updates = Deschideți pagina Actualizări.
+
+# Titles of the parts of the page
+computers.allowed = Computere permise
+computers.blocked_title = Computere blocate
+computers.add = Adăugarea unui computer
+
+computers.this_one = Acest computer
+computers.this_one_named = Acest computer: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adresa {address}, portul {port}. Introduceți-le pe alt computer dacă nu îl găsește pe acesta.
+computers.port = Portul {port}. Introduceți-l pe alt computer dacă nu îl găsește pe acesta.
+
+# Below the name of a computer
+computers.searching = Se caută…
+# {date}: 28/12/2026
+computers.not_found = Negăsit. Permis din {date}.
+computers.paused = În pauză.
+computers.blocked = Blocat din {date}.
+computers.never_connected = Niciodată conectat.
+computers.never_connected_port = Niciodată conectat (portul {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Conectat
+state.available = Disponibil
+state.busy = Conectat la {other_computer}
+state.sharing_paused = Partajarea este în pauză pe {computer}
+computers.state = {state}.
+computers.state_version = {state}, versiunea {version}.
+computers.state_older = {state}, versiune mai veche.
+computers.state_newer = {state}, versiune mai nouă.
+
+# No computer allowed yet
+computers.first = Instalați {app} pe alt computer pentru a putea partaja ecranele
+computers.first_detail = Acesta va apărea apoi mai jos.
+computers.not_listed = Nu este în listă?
+computers.not_listed_detail = Adăugați-l după nume sau adresă.
+computers.list_unavailable = Lista nu este disponibilă momentan
+
+# Questions asked before acting
+question.connect = Vă conectați la {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Dacă {computer} răspunde, veți fi deconectat de la {other_computer}.
+question.unblock = Deblocați {computer}?
+question.unblock_detail = Va putea cere din nou permisiunea de partajare.
+question.pause = Puneți {computer} în pauză?
+# "Resume": the text of button.resume
+question.pause_detail = Va fi deconectat până când faceți clic pe „Reluare”.
+question.forget = Uitați {computer}?
+question.forget_detail = Permisiunea de partajare va trebui acordată din nou.
+question.forget_connected = Va fi deconectat. Permisiunea de partajare va trebui acordată din nou.
+question.pause_sharing = Puneți partajarea în pauză?
+question.pause_sharing_detail = {computer} va fi deconectat.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Ecrane, de la stânga la dreapta: {screens}
+layout.other_screen = {number} de pe {computer}
+layout.position = Poziția pentru {computer}
+layout.position_other = Poziția altui computer
+layout.custom = Poziție personalizată în Windows. Alegerea unei părți o va înlocui.
+layout.unknown = Conectați-vă pentru a vedea poziția actuală.
+layout.centered = Centrat pe verticală.
+layout.apply = Aplicați această poziție?
+layout.stays_connected = Conexiunea nu va fi întreruptă.
+layout.next_connection = Va fi folosită la următoarea conectare.
+layout.precise = Poziție precisă
+layout.precise_detail = Pentru a așeza {computer} mai sus, mai jos sau între două ecrane, folosiți setările Windows.
+layout.precise_later = Disponibilă în setările Windows după conectare.
+layout.failed = Ecranele nu pot fi mutate.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versiunea {version}
+updates.installing = Se instalează versiunea {version}…
+updates.interruption = Partajarea este întreruptă aproximativ un minut.
+updates.available = Versiunea {version} este disponibilă
+updates.needed = Este necesară pentru conectarea la {computer}.
+updates.current_version = Aveți versiunea {version}.
+updates.newer_there = {computer} are o versiune mai nouă
+updates.outdated_there = {computer} nu este actualizat
+updates.same_version = Computerele dvs. au aceeași versiune
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} pe {this_computer} și {computer}.
+updates.install_here = Instalați aceeași versiune pe acest computer.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Când un computer permis are o versiune mai nouă
+updates.automatic = Instalează automat
+updates.automatic_detail = Când computerul este inactiv sau imediat, dacă este necesară pentru conectare.
+updates.website_section = Site oficial
+updates.search = Caută o versiune nouă
+updates.checking = Se caută…
+updates.up_to_date = Aveți cea mai recentă versiune.
+updates.unreachable = Site-ul oficial nu răspunde. Încercați din nou mai târziu.
+updates.downloading = Se descarcă: {percent}%
+updates.download_interrupted = Descărcarea a fost întreruptă. Încercați din nou.
+updates.unverified = Versiunea găsită nu a putut fi verificată: nu va fi instalată.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Versiunea {version} necesită cel puțin {windows}.
+updates.weekly = Caută automat în fiecare săptămână
+updates.weekly_detail = Veți fi întrebat întotdeauna înainte de instalare.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Limbă
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Limba Windows
+options.translations = Traduceri
+options.translations_detail = Corectați un text sau adăugați o limbă.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Editare traducere: {language}
+options.add_language = Adăugare limbă…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Altă limbă…
+options.report_error = Raportare eroare…
+options.send_translation = Trimitere traducere…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Traducere în test: {file}
+options.trial_count = Texte traduse: {count} din {total}. Erori: {errors}.
+# After the first ten errors
+options.trial_more = Alte erori: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Traduceri de testat
+options.trials_detail = Alegeți una din lista de limbi.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Adăugarea unei limbi
+new_language.name = Numele limbii
+new_language.code = Cod
+new_language.help = Scrieți numele așa cum se spune în limba respectivă. Codul are două sau trei litere, de exemplu eo pentru esperanto. Pentru varianta unei țări: fr-ca.
+new_language.invalid_name = Introduceți numele limbii.
+new_language.invalid_code = Introduceți un cod din două sau trei litere, de exemplu eo, sau varianta unei țări, de exemplu fr-ca.
+new_language.exists = Această limbă este deja în lista de limbi.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Linia {line}, {name}: {error}
+translation.line = Linia {line}: {error}
+translation.unreadable = fișierul nu poate fi citit sau este prea mare
+translation.encoding = salvați fișierul în format UTF-8
+translation.format = linia trebuie să aibă forma „nume = text”
+translation.empty = text gol
+translation.duplicate = acest nume este deja folosit mai sus
+translation.unknown = nume necunoscut
+translation.braces = cuvintele dintre acolade nu sunt cele din textul englezesc
+translation.too_long = text prea lung, cel mult {maximum} caractere
+translation.comma = virgula nu este permisă într-un buton
+options.advanced = Opțiuni avansate
+options.drag_image = Adaptează dimensiunea imaginii la glisarea între două ecrane cu scalare diferită
+options.drag_image_detail = Dezactivați această opțiune dacă imaginea nu urmărește bine mouse-ul.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Partajați ferestre, mouse, tastatură și clipboard între computerele dvs. și glisați și fixați de pe unul pe altul.\nVersiunea din {date}, protocol {number}.
+about.date = {date} la {time}
+about.date_unknown = dată necunoscută
+about.license = Licență MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Software liber, furnizat fără garanție.
+about.licenses_failed = Licențele nu pot fi afișate.
+about.third_party = Software de la terți
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licență {license}.\nScris de {authors}
+about.installed = Versiune instalată: {driver}
+about.website = Site-ul {program}
+component.sudovda = Driver pentru ecrane virtuale
+component.nefcon = Instalarea driverului
+component.lz4 = Comprimarea imaginilor transmise
+component.monocypher = Criptarea schimburilor dintre computere
+component.inno_setup = Instalarea programului
+license.mit = MIT
+license.mit_or_cc0 = MIT sau CC0 (domeniu public)
+license.bsd = BSD cu 2 clauze
+license.bsd_or_cc0 = BSD cu 2 clauze sau CC0 (domeniu public)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA lipsește
+driver.status = {driver} {version}, {status}
+driver.status_unknown = stare necunoscută
+driver.error = eroare (cod {code})
+driver.running = în funcțiune
+driver.stopped = oprit
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Elemente verificate
+diagnostics.checking = Se verifică…
+diagnostics.reactivating = Se reactivează…
+diagnostics.this_computer_only = Se referă numai la acest computer.
+diagnostics.copied = Diagnosticarea a fost copiată.
+diagnostics.copy_failed = Copierea nu a reușit. Reîncercați.
+diagnostics.all_good = Totul este în ordine
+diagnostics.problems = Probleme găsite: {count}
+diagnostics.to_check = Elemente de verificat: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnosticare {app} {version}, computer {computer}, {date} la {time}
+
+# Items checked
+check.service = Serviciu Windows
+check.sharing = Partajare
+check.keyboard = Tastatură pe ecranul de blocare
+check.drag_and_drop = Glisare și fixare
+check.screens = Partajarea ecranelor
+check.taskbars = Bara de activități
+check.connection = Conexiune
+check.versions = Versiuni
+check.other_programs = Alte programe de partajare
+check.windows = Versiunea Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = neverificat
+finding.running = în funcțiune
+finding.paused = în pauză
+finding.stopped = nu funcționează
+finding.not_installed = neinstalat
+finding.starting_or_stopping = în curs de pornire sau oprire
+finding.sharing_answers = în funcțiune, răspunde
+finding.stuck = în blocaj de {seconds} s
+finding.sharing_silent = prezent, dar nu răspunde
+finding.other_version = altă versiune decât această pictogramă
+finding.missing = lipsește
+finding.missing_like_service = lipsește, la fel ca serviciul
+finding.answers_in = răspunde în {milliseconds} ms
+finding.program_frozen = program blocat, niciun răspuns
+finding.program_missing = programul lipsește
+finding.drag_frozen = program blocat
+finding.drag_admin_frozen = programul pentru ferestrele de administrator este blocat
+finding.drag_stopped = program oprit, repornire în {seconds} s
+finding.drag_admin_stopped = programul pentru ferestrele de administrator este oprit, repornire în {seconds} s
+finding.starting = în curs de pornire
+finding.answers = răspunde
+finding.not_in_use = nefolosit momentan
+finding.driver_failed = driverul pentru ecrane virtuale nu funcționează
+finding.driver_disabled = driverul pentru ecrane virtuale este dezactivat
+finding.reactivating = în curs de reactivare
+finding.reactivation_failed = reactivarea nu a reușit
+# {found} screens out of {expected}
+finding.screens_starting = în curs de creare, {found} din {expected}
+finding.screens_missing = numai {found} din {expected}
+finding.screens_good = {found} din {expected}, driverul funcționează normal
+finding.taskbars_match = la fel ca pe {computer}
+finding.taskbars_size = nu are aceeași dimensiune ca pe {computer}
+finding.taskbars_edge = nu este pe aceeași parte a ecranului ca pe {computer}
+finding.taskbars_screens = nu este afișată pe aceleași ecrane ca pe {computer}
+finding.taskbars_compensated = {finding} (diferență compensată)
+finding.versions_unknown = cunoscute după conectare
+finding.compatible = compatibile (protocol {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = incompatibile (protocol {other_protocol} pe {computer}, {this_protocol} pe acest computer)
+finding.no_computer = niciun computer conectat
+finding.no_program = niciunul în funcțiune
+finding.programs_running = {programs} în funcțiune
+finding.waiting_for_connection = se așteaptă o conexiune
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, netestat cu {app}
+
+# What to do
+advice.restart_or_reinstall = Reporniți Windows. Dacă problema persistă, reinstalați {app}.
+advice.restart = Reporniți Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Faceți clic pe „Reluare” în pagina Computere.
+advice.reinstall = Reinstalați {app}.
+advice.one_minute = Verificați din nou peste un minut.
+advice.few_seconds = Verificați din nou peste câteva secunde.
+advice.pause_then_resume = Dacă problema persistă, puneți partajarea în pauză, apoi reluați-o.
+advice.sign_in_again = Deconectați-vă de la Windows, apoi conectați-vă din nou.
+advice.restarting_one_minute = Repornește singur. Verificați din nou peste un minut.
+advice.restarting_few_seconds = Repornește singur. Verificați din nou peste câteva secunde.
+advice.local_keyboard = Între timp, introduceți codul PIN sau parola Windows de la tastatura acestui computer.
+advice.drag_frozen = Glisarea și fixarea nu mai funcționează. Puneți partajarea în pauză, apoi reluați-o.
+advice.drag_coming_back = Glisarea și fixarea va reveni peste câteva secunde.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Faceți clic pe „Reactivare” pentru a partaja din nou ecranele.
+advice.screens_coming_back = Sunt în curs de restabilire. Verificați din nou peste câteva secunde.
+advice.taskbars = Ferestrele maximizate pot fi ajustate greșit. În Windows, configurați bara de activități la fel pe fiecare computer.
+# "Computers": the text of page.computers
+advice.choose = Alegeți un computer în pagina Computere.
+advice.check_network = Verificați rețeaua și dacă {computer} nu este în stare de repaus.
+advice.check_computer = Verificați dacă {computer} este pornit, în aceeași rețea și dacă partajarea nu este în pauză pe el.
+advice.quit_programs = Conflicte posibile: închideți {programs}.
+advice.windows_untested = Unele funcții pot lipsi sau pot să nu meargă bine.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Versiunea {installed} a {app} este deja instalată. Este mai nouă decât aceasta ({package}), așa că nu s-a schimbat nimic.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} nu a fost testat cu Windows 10. Unele funcții pot lipsi sau pot să nu meargă bine.\nInstalați totuși?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Instalarea nu este completă. Reporniți Windows, apoi încercați din nou.\nDacă se întâmplă din nou, consultați detaliile din {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Pictograma {app} se află lângă ceas. Instalați {app} și pe celelalte computere.
+setup.open_computers = Alegeți un computer cu care să partajați
+# Uninstalling: a Yes / No question
+setup.keep = Păstrați setările și lista computerelor permise?\nVor fi folosite dacă reinstalați {app}.
+setup.leftovers = Unele fișiere nu au putut fi șterse. Reporniți Windows, apoi ștergeți dosarul {folder}

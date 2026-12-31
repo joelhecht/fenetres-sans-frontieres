@@ -1,0 +1,4 @@
+#pragma code_page(65001)
+#define NOM_FICHIER "partage.exe"
+#define DESCRIPTION_FICHIER "Fenêtres sans frontières (partage)"
+#include "version_produit.rc"

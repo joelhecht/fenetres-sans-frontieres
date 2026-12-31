@@ -1,0 +1,3 @@
+// Textes des licences, lus par logiciels_tiers.c
+LICENCE_PROJET RCDATA "../LICENSE"
+MENTIONS_TIERS RCDATA "../THIRD-PARTY-NOTICES.txt"

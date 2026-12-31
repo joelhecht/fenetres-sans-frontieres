@@ -1,0 +1,627 @@
+# Texts shown by the program, in Maltese: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Malti
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Ikkanċella
+button.close = Agħlaq
+button.retry = Erġa' pprova
+# After a failed connection: stop trying
+button.give_up = Ċedi
+# Pause sharing, then resume it
+button.pause = Waqqaf għalissa
+button.resume = Kompli
+button.connect = Qabbad
+# Allow a blocked computer again
+button.unblock = Żblokka
+# Remove the permission given to a computer
+button.forget = Insa
+button.forget_ask = Insa…
+button.remove = Neħħi mil-lista
+# Opens the "Add a computer" window
+button.add_ask = Żid…
+button.add_to_list = Żid mal-lista
+# Position of the other computer relative to this one
+button.left = Fuq ix-xellug
+button.right = Fuq il-lemin
+button.apply = Applika
+button.display_settings = Iftaħ is-settings tal-iskrin
+# Opens the question asked before installing a version
+button.install_ask = Installa…
+button.install = Installa
+button.skip_version = Aqbeż din il-verżjoni
+button.later = Aktar tard
+button.search = Fittex issa
+button.licenses = Ara l-liċenzji
+button.check_again = Erġa' ċċekkja
+button.copy = Ikkopja
+button.open_log = Iftaħ ir-reġistru
+# Turn the disabled display driver back on
+button.reactivate = Erġa' ixgħel
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Iftaħ il-folder
+# Read this file again after changing it
+button.reload = Erġa' tella'
+# Opens a menu: edit a translation, add a language…
+button.contribute = Ikkontribwixxi…
+# Start a translation: "Add a language" window
+button.create_file = Oħloq il-fajl
+# Both computers show the same code
+button.code_matches = Il-kodiċijiet jaqblu
+button.refuse = Irrifjuta
+
+# State of a switch, written next to it
+switch.on = Mixgħul
+switch.off = Mitfi
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = magħżul
+narrator.more_actions = Aktar azzjonijiet
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Kunflitti possibbli ma' {programs}
+
+menu.dashboard = Iftaħ il-pannell
+menu.install = Installa l-verżjoni {version}…
+menu.diagnostics = Dijanjostika
+menu.about = Dwar
+menu.hide = Aħbi din l-ikona
+
+status.starting = qed jibda…
+status.paused = imwaqqaf għalissa
+status.stopped = imwaqqaf
+status.incomplete = installazzjoni mhux kompluta
+status.changing = mument…
+status.searching = qed ifittex lil {computer}…
+status.none = l-ebda kompjuter imqabbad
+status.connecting = qed jitqabbad ma' {computer}…
+# Both computers show a code, which the user must compare
+status.code = kodiċi x'tqabbel ma' {computer}
+# {time}: 21:44
+status.connected = imqabbad ma' {computer} mill-{time}
+status.connected_without_screens = imqabbad ma' {computer}, iżda l-iskrins ma jistgħux jinqasmu
+status.updating = qed jaġġorna għall-verżjoni {version}…
+status.lost = il-konnessjoni ma' {computer} intilfet, qed jerġa' jipprova…
+status.test_mode = modalità ta' prova mill-{time}
+status.disconnected = {computer} inqata'
+status.waiting_for_other = {computer} qed jistenna kompjuter ieħor
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} ma nstabx; disponibbli: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} huwa mqabbad ma' {other_computer}
+status.accept_update_there = aġġornament x'taċċetta fuq {computer}
+status.too_old_there = verżjoni qadima wisq fuq {computer}
+status.update_needed = hemm bżonn aġġornament biex titqabbad ma' {computer}
+status.too_old_here = verżjoni qadima wisq biex titqabbad ma' {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = kompjuter ieħor
+# At the start of a sentence
+computer.other_capitalized = Kompjuter ieħor
+computer.unknown = kompjuter mhux magħruf
+computer.this_one = dan il-kompjuter
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} diġà mqabbad ma' {other_computer}. Ikklikkja biex tagħżel kompjuter ieħor.
+notice.not_found = {computer} ma nstabx. Ikklikkja biex tagħżel kompjuter ieħor.
+notice.version_needed = Hemm bżonn il-verżjoni {version} biex titqabbad ma' {computer}.
+# Follows the previous one
+notice.install = Ikklikkja biex tinstallaha.
+notice.screens_failed = L-iskrins ma jistgħux jinqasmu aktar. Erġa' ibda l-Windows biex issolvi l-problema.
+notice.conflicts = Kunflitti possibbli ma' {programs}. Ikklikkja biex tkun taf x'għandek tagħmel.
+
+# Result of an update
+result.installed = Il-verżjoni {version} hija installata.
+result.kept = L-aġġornament falla. Inżammet il-verżjoni {version}.
+result.old_kept = L-aġġornament falla. Inżammet il-verżjoni ta' qabel.
+result.failed = L-aġġornament falla. Erġa' installa {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Il-verżjoni fuq {computer} hija qadima wisq biex jitqabbad.
+versions.too_old_here = Il-verżjoni fuq dan il-kompjuter hija qadima wisq biex jitqabbad ma' {computer}.
+versions.accept_there = Aċċetta l-aġġornament fuq {computer}.
+versions.update_from_dashboard = Aġġornaha mill-pannell ta' {app}.
+versions.updating = L-aġġornament għaddej.
+versions.install_there = Installa l-istess verżjoni fuq {computer}.
+versions.install_here = Installa fuq dan il-kompjuter l-istess verżjoni bħal ta' {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = "{file}" ma setax jiġi ssejvjat fuq {computer}. Inżammet kopja fuq dan il-kompjuter. Ikklikkja biex taraha. Raġuni: {reason}.
+files.not_renamed = L-isem ta' "{file}" ma setax jinbidel fuq {computer}: {reason}.
+files.not_deleted = "{file}" ma setax jitħassar minn {computer}: {reason}.
+files.several_not_done = Bidliet li ma sarux fuq {computer}: {count}. L-aħħar waħda, f'"{file}": {reason}.
+reason.modified = sadanittant inbidel
+reason.not_writable = fajl protett, diġà miftuħ, jew disk mimli
+reason.connection_lost = il-konnessjoni ntilfet waqt li kien qed jintbagħat
+reason.name_taken = fajl ieħor diġà għandu dan l-isem
+reason.folder_not_empty = dan il-folder fih fajls oħra
+reason.unknown = raġuni mhux magħrufa
+
+# Session over, files left on this computer
+files.one_left = Fajl wieħed ma ġiex ikkopjat fuq {computer}. Ikklikkja biex tarah.
+files.several_left = Fajls li ma ġewx ikkopjati fuq {computer}: {count}. Ikklikkja biex tarahom.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Drive sħiħ ma jistax jiġi kkopjat. Agħżel il-fajls li hemm fih.
+copy.protected_folder = Il-folder "{path}" huwa protett. Agħżel il-fajls li hemm fih.
+copy.too_many_files = "{path}" fih wisq fajls (65,536 l-aktar). Ikkopjah f'diversi drabi.
+copy.unknown_reason = "{path}" ma jistax jiġi kkopjat fuq {computer}: raġuni mhux magħrufa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} u {last}
+conflicts.running = Programmi oħra li jaqsmu l-maws u t-tastiera: {programs}.
+conflicts.explanation = Jekk jintużaw flimkien, jistgħu jfixklu lil xulxin: maws imblukkat, ittri doppji…\n\nBiex tevita dan:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: itfi dan il-modulu f'PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: agħlqu, u neħħih mill-programmi li jibdew mal-Windows.
+conflicts.solved = Il-problema ssolviet: m'hemmx aktar kunflitti possibbli ma' programm ieħor.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Konnessjoni ma' {computer}: kodiċi {code}
+approval.title_done = Konnessjoni ma' {computer}
+approval.question = Taqsam l-iskrins, il-maws u t-tastiera ma' {computer}?
+approval.instruction = Aċċetta biss jekk {computer} juri l-istess kodiċi.
+# Check box
+approval.block = Ibblokka lil {computer} jekk nirrifjuta
+# {seconds}: 25
+approval.countdown = Rifjut awtomatiku fi {seconds} s
+approval.waiting = Qed jistenna lil {computer}…
+approval.accept_there = Aċċetta l-kodiċi fuq {computer} ukoll.
+approval.refused = {computer} irrifjuta l-konnessjoni
+approval.connection_lost = Il-konnessjoni ma' {computer} intilfet
+approval.try_again = Biex terġa' tipprova, iftaħ il-pannell ta' {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Konnessjoni — {app}
+connecting.to_computer = Qed jitqabbad ma' {computer}…
+connecting.searching = Qed ifittex il-kompjuter…
+connecting.in_progress = Qed jitqabbad…
+# {computer}: the one still connected
+connecting.still_connected = Tibqa' mqabbad ma' {computer} waqt it-tfittxija.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Ma tistax titqabbad ma' {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = "Ċedi" terġa' tqabbdek ma' {computer}.
+connecting.stays_connected = Għadek imqabbad ma' {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} imwaqqaf għalissa. L-ewwel ikklikkja "Kompli" fil-pannell ta' {app}.
+connecting.sharing_paused_there = Il-qsim huwa mwaqqaf għalissa fuq {computer}.
+connecting.busy = {computer} diġà mqabbad ma' {other_computer}.
+connecting.refused = {computer} irrifjuta l-konnessjoni.
+connecting.connection_lost = Il-konnessjoni ntilfet.
+connecting.not_accepted_here = It-talba ma ġietx aċċettata fuq dan il-kompjuter.
+connecting.waiting_for_other = {computer} qed jistenna kompjuter ieħor.
+connecting.no_answer = {computer} mhux qed jirrispondi. Iċċekkja li hu mixgħul u fuq l-istess network.
+connecting.settings_not_saved = Is-settings ma jistgħux jiġu ssejvjati.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Aġġornament — {app}
+update.question = Tinstalla l-verżjoni {version}?
+update.explanation = Tiġi minn {computer}. Il-qsim se jieqaf għal madwar minuta. Is-settings tiegħek jinżammu.
+update.explanation_website = Tiġi mis-sit web uffiċjali. Il-qsim se jieqaf għal madwar minuta. Is-settings tiegħek jinżammu.
+update.no_longer_available = Din il-verżjoni m'għadhiex disponibbli.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Żid kompjuter
+add.name = Isem jew indirizz tal-kompjuter
+add.port = Port (mhux obbligatorju)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Pereżempju, UFFICCJU jew 192.168.1.24. L-indirizz u l-port tiegħu jidhru fin-naħa ta' fuq tal-paġna Kompjuters tiegħu.
+add.invalid_name = Daħħal isem jew indirizz validu, mingħajr spazji.
+add.invalid_port = Il-port irid ikun bejn 1024 u 65535, jew jitħalla vojt.
+add.will_disconnect = Jekk il-kompjuter jirrispondi, tinqata' minn {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — konnessjoni mitlufa
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Riċenti
+list.frequent = Frekwenti
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = “{file}” mhux disponibbli. Jista' jkun li tmexxa, ingħata isem ġdid jew tħassar. Tneħħih mil-lista?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Pannell
+dashboard.action_failed = L-azzjoni falliet. Erġa' pprova.
+dashboard.setting_unavailable = Is-setting mhux disponibbli bħalissa.
+
+page.computers = Kompjuters
+page.layout = Tqassim
+page.updates = Aġġornamenti
+page.diagnostics = Dijanjostika
+page.options = Għażliet
+page.about = Dwar
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Installazzjoni mhux kompluta
+connection.reinstall = Erġa' installa {app}.
+connection.paused = Il-qsim imwaqqaf għalissa
+# "Resume": the text of button.resume
+connection.resume = Ikklikkja "Kompli" biex terġa' titqabbad.
+connection.stopped = Il-qsim imwaqqaf
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Iftaħ il-paġna Dijanjostika.
+connection.starting = Qed jibda…
+connection.connected = Imqabbad ma' {computer}
+connection.without_screens = L-iskrins ma jistgħux jinqasmu. Iftaħ il-paġna Dijanjostika.
+connection.since = Mill-{time}.
+connection.none = L-ebda kompjuter imqabbad
+connection.choose = Agħżel wieħed hawn taħt.
+connection.check_computer = Iċċekkja li hu mixgħul u fuq l-istess network.
+connection.compare_codes = Aċċetta biss jekk iż-żewġ kodiċijiet huma l-istess.
+# "Updates": the text of page.updates
+connection.see_updates = Iftaħ il-paġna Aġġornamenti.
+
+# Titles of the parts of the page
+computers.allowed = Kompjuters permessi
+computers.blocked_title = Kompjuters imblukkati
+computers.add = Żid kompjuter
+
+computers.this_one = Dan il-kompjuter
+computers.this_one_named = Dan il-kompjuter: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Indirizz {address}, port {port}. Daħħalhom fuq kompjuter ieħor jekk ma jsibx lil dan.
+computers.port = Port {port}. Daħħlu fuq kompjuter ieħor jekk ma jsibx lil dan.
+
+# Below the name of a computer
+computers.searching = Qed ifittex…
+# {date}: 28/12/2026
+computers.not_found = Ma nstabx. Permess fi {date}.
+computers.paused = Imwaqqaf għalissa.
+computers.blocked = Imblukkat fi {date}.
+computers.never_connected = Qatt ma tqabbad.
+computers.never_connected_port = Qatt ma tqabbad (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Imqabbad
+state.available = Disponibbli
+state.busy = Imqabbad ma' {other_computer}
+state.sharing_paused = Il-qsim huwa mwaqqaf għalissa fuq {computer}
+computers.state = {state}.
+computers.state_version = {state}, verżjoni {version}.
+computers.state_older = {state}, verżjoni eqdem.
+computers.state_newer = {state}, verżjoni aktar ġdida.
+
+# No computer allowed yet
+computers.first = Installa {app} fuq kompjuter ieħor biex tkun tista' taqsam l-iskrins
+computers.first_detail = Imbagħad jidher hawn taħt.
+computers.not_listed = Mhux fil-lista?
+computers.not_listed_detail = Żidu bl-isem jew bl-indirizz.
+computers.list_unavailable = Il-lista mhux disponibbli bħalissa
+
+# Questions asked before acting
+question.connect = Titqabbad ma' {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Jekk {computer} jirrispondi, tinqata' minn {other_computer}.
+question.unblock = Tiżblokka lil {computer}?
+question.unblock_detail = Ikun jista' jerġa' jitlob permess biex jaqsam.
+question.pause = Twaqqaf lil {computer} għalissa?
+# "Resume": the text of button.resume
+question.pause_detail = Jibqa' maqtugħ sakemm tikklikkja "Kompli".
+question.forget = Tinsa lil {computer}?
+question.forget_detail = Il-permess biex jaqsam ikollu jerġa' jingħata.
+question.forget_connected = Jinqata'. Il-permess biex jaqsam ikollu jerġa' jingħata.
+question.pause_sharing = Twaqqaf il-qsim għalissa?
+question.pause_sharing_detail = {computer} jinqata'.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Skrins, mix-xellug għal-lemin: {screens}
+layout.other_screen = {number} ta' {computer}
+layout.position = Pożizzjoni ta' {computer}
+layout.position_other = Pożizzjoni ta' kompjuter ieħor
+layout.custom = Pożizzjoni personalizzata, issettjata fil-Windows. Jekk tagħżel naħa, tinbidel.
+layout.unknown = Qabbad biex tara l-pożizzjoni attwali.
+layout.centered = Iċċentrat vertikalment.
+layout.apply = Tapplika din il-pożizzjoni?
+layout.stays_connected = Il-konnessjoni ma tinqatax.
+layout.next_connection = Tintuża fil-konnessjoni li jmiss.
+layout.precise = Pożizzjoni preċiża
+layout.precise_detail = Biex tpoġġi lil {computer} aktar 'il fuq, aktar 'l isfel jew bejn żewġ skrins, uża s-settings tal-Windows.
+layout.precise_later = Disponibbli fis-settings tal-Windows wara li titqabbad.
+layout.failed = L-iskrins ma jistgħux jiċċaqalqu.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Verżjoni {version}
+updates.installing = Qed tiġi installata l-verżjoni {version}…
+updates.interruption = Il-qsim jieqaf għal madwar minuta.
+updates.available = Il-verżjoni {version} hija disponibbli
+updates.needed = Hemm bżonnha biex titqabbad ma' {computer}.
+updates.current_version = Għandek {version}.
+updates.newer_there = {computer} għandu verżjoni aktar ġdida
+updates.outdated_there = {computer} mhux aġġornat
+updates.same_version = Il-kompjuters tiegħek għandhom l-istess verżjoni
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} fuq {this_computer} u {computer}.
+updates.install_here = Installa l-istess verżjoni fuq dan il-kompjuter.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Meta kompjuter permess ikollu verżjoni aktar ġdida
+updates.automatic = Installaha awtomatikament
+updates.automatic_detail = Meta l-kompjuter ma jkunx qed jintuża, jew minnufih jekk hemm bżonnha biex titqabbad.
+updates.website_section = Sit web uffiċjali
+updates.search = Fittex verżjoni ġdida
+updates.checking = Qed ifittex…
+updates.up_to_date = Għandek l-aħħar verżjoni.
+updates.unreachable = Is-sit web uffiċjali mhux qed jirrispondi. Erġa' pprova aktar tard.
+updates.downloading = Qed jitniżżel: {percent}%
+updates.download_interrupted = It-tniżżil ġie interrott. Erġa' pprova.
+updates.unverified = Il-verżjoni misjuba ma setgħetx tiġi vverifikata: mhux se tiġi installata.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Il-verżjoni {version} teħtieġ mill-inqas {windows}.
+updates.weekly = Fittex awtomatikament kull ġimgħa
+updates.weekly_detail = Dejjem tiġi mistoqsi qabel ma tiġi installata xi ħaġa.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Lingwa
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Il-lingwa tal-Windows
+options.translations = Traduzzjonijiet
+options.translations_detail = Ikkoreġi test jew żid lingwa.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Editja t-traduzzjoni: {language}
+options.add_language = Żid lingwa…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Lingwa oħra…
+options.report_error = Irrapporta żball…
+options.send_translation = Ibgħat it-traduzzjoni tiegħi…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (prova)
+# {file}: file name, such as pl.txt
+options.trial = Traduzzjoni taħt prova: {file}
+options.trial_count = Testi tradotti: {count} minn {total}. Żbalji: {errors}.
+# After the first ten errors
+options.trial_more = Aktar żbalji: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Traduzzjonijiet x'tipprova
+options.trials_detail = Agħżel waħda fil-lista tal-lingwi.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Żid lingwa
+new_language.name = Isem il-lingwa
+new_language.code = Kodiċi
+new_language.help = Ikteb l-isem kif jingħad f'dik il-lingwa. Il-kodiċi fih żewġ jew tliet ittri, bħal eo għall-Esperanto. Għall-varjant ta' pajjiż: fr-ca.
+new_language.invalid_name = Daħħal l-isem tal-lingwa.
+new_language.invalid_code = Daħħal kodiċi ta' żewġ jew tliet ittri, bħal eo, jew il-varjant ta' pajjiż, bħal fr-ca.
+new_language.exists = Din il-lingwa diġà tinsab fil-lista tal-lingwi.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Linja {line}, {name}: {error}
+translation.line = Linja {line}: {error}
+translation.unreadable = il-fajl ma jistax jinqara jew huwa kbir wisq
+translation.encoding = issejvja l-fajl fil-format UTF-8
+translation.format = il-linja trid tkun bħal "isem = test"
+translation.empty = test vojt
+translation.duplicate = dan l-isem diġà ntuża aktar 'il fuq
+translation.unknown = isem mhux magħruf
+translation.braces = il-kliem bejn il-parentesi graffi mhux dak tat-test Ingliż
+translation.too_long = test twil wisq, {maximum} karattru l-aktar
+translation.comma = virgola mhux permessa f'buttuna
+options.advanced = Għażliet avvanzati
+options.drag_image = Aġġusta d-daqs tal-immaġni waqt li tkaxkarha bejn żewġ skrins bi skala differenti
+options.drag_image_detail = Itfi din l-għażla jekk l-immaġni ma ssegwix il-maws sew.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Aqsam twieqi, maws, tastiera u klibbord bejn il-kompjuters tiegħek, u kaxkar u poġġi minn wieħed għall-ieħor.\nVerżjoni: {date}, protokoll {number}.
+about.date = {date} fi {time}
+about.date_unknown = data mhux magħrufa
+about.license = Liċenzja MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Softwer ħieles, ipprovdut mingħajr garanzija.
+about.licenses_failed = Il-liċenzji ma jistgħux jintwerew.
+about.third_party = Softwer ta' partijiet terzi
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Liċenzja {license}.\nMiktub minn {authors}
+about.installed = Verżjoni installata: {driver}
+about.website = Sit web ta' {program}
+component.sudovda = Drajver tal-iskrins virtwali
+component.nefcon = Installazzjoni tad-drajver
+component.lz4 = Kompressjoni tal-immaġnijiet trażmessi
+component.monocypher = Kriptaġġ tal-iskambji bejn il-kompjuters
+component.inno_setup = Installazzjoni tal-programm
+license.mit = MIT
+license.mit_or_cc0 = MIT jew CC0 (dominju pubbliku)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause jew CC0 (dominju pubbliku)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA nieqes
+driver.status = {driver} {version}, {status}
+driver.status_unknown = stat mhux magħruf
+driver.error = żball (kodiċi {code})
+driver.running = jaħdem
+driver.stopped = imwaqqaf
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Punti ċċekkjati
+diagnostics.checking = Qed jiċċekkja…
+diagnostics.reactivating = Qed jerġa' jinxtegħel…
+diagnostics.this_computer_only = Jgħodd biss għal dan il-kompjuter.
+diagnostics.copied = Id-dijanjostika ġiet ikkopjata.
+diagnostics.copy_failed = Ma jistax jiġi kkopjat. Erġa' pprova.
+diagnostics.all_good = Kollox sew
+diagnostics.problems = Problemi misjuba: {count}
+diagnostics.to_check = Punti x'tiċċekkja: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Dijanjostika ta' {app} {version}, kompjuter {computer}, {date} fi {time}
+
+# Items checked
+check.service = Servizz tal-Windows
+check.sharing = Qsim
+check.keyboard = Tastiera fuq l-iskrin tal-illokkjar
+check.drag_and_drop = Kaxkar u poġġi
+check.screens = Qsim tal-iskrins
+check.taskbars = Taskbar
+check.connection = Konnessjoni
+check.versions = Verżjonijiet
+check.other_programs = Programmi oħra tal-qsim
+check.windows = Verżjoni tal-Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = mhux iċċekkjat
+finding.running = jaħdem
+finding.paused = imwaqqaf għalissa
+finding.stopped = imwaqqaf
+finding.not_installed = mhux installat
+finding.starting_or_stopping = qed jibda jew jieqaf
+finding.sharing_answers = jaħdem, jirrispondi
+finding.stuck = imblukkat għal {seconds} s
+finding.sharing_silent = preżenti, iżda ma jirrispondix
+finding.other_version = mhux l-istess verżjoni bħal din l-ikona
+finding.missing = nieqes
+finding.missing_like_service = nieqes, bħas-servizz
+finding.answers_in = jirrispondi f'{milliseconds} ms
+finding.program_frozen = programm iffriżat, l-ebda risposta
+finding.program_missing = programm nieqes
+finding.drag_frozen = programm iffriżat
+finding.drag_admin_frozen = programm għat-twieqi tal-amministratur iffriżat
+finding.drag_stopped = programm imwaqqaf, jerġa' jibda fi {seconds} s
+finding.drag_admin_stopped = programm għat-twieqi tal-amministratur imwaqqaf, jerġa' jibda fi {seconds} s
+finding.starting = qed jibda
+finding.answers = jirrispondi
+finding.not_in_use = mhux qed jintuża bħalissa
+finding.driver_failed = id-drajver tal-iskrins virtwali ma jaħdimx
+finding.driver_disabled = id-drajver tal-iskrins virtwali mitfi
+finding.reactivating = qed jerġa' jinxtegħel
+finding.reactivation_failed = ma setax jerġa' jinxtegħel
+# {found} screens out of {expected}
+finding.screens_starting = qed jinħolqu, {found} minn {expected}
+finding.screens_missing = {found} biss minn {expected}
+finding.screens_good = {found} minn {expected}, id-drajver jaħdem normali
+finding.taskbars_match = bħal fuq {computer}
+finding.taskbars_size = mhux tal-istess daqs bħal fuq {computer}
+finding.taskbars_edge = mhux fuq l-istess naħa tal-iskrin bħal fuq {computer}
+finding.taskbars_screens = ma tidhirx fuq l-istess skrins bħal fuq {computer}
+finding.taskbars_compensated = {finding} (id-differenza kkumpensata)
+finding.versions_unknown = ikunu magħrufa wara li titqabbad
+finding.compatible = kompatibbli (protokoll {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = mhux kompatibbli (protokoll {other_protocol} fuq {computer}, {this_protocol} fuq dan il-kompjuter)
+finding.no_computer = l-ebda kompjuter imqabbad
+finding.no_program = l-ebda wieħed ma jaħdem
+finding.programs_running = {programs} jaħdmu
+finding.waiting_for_connection = qed jistenna konnessjoni
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, mhux ippruvata ma' {app}
+
+# What to do
+advice.restart_or_reinstall = Erġa' ibda l-Windows. Jekk il-problema tippersisti, erġa' installa {app}.
+advice.restart = Erġa' ibda l-Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Ikklikkja "Kompli" fil-paġna Kompjuters.
+advice.reinstall = Erġa' installa {app}.
+advice.one_minute = Erġa' ċċekkja wara minuta.
+advice.few_seconds = Erġa' ċċekkja wara ftit sekondi.
+advice.pause_then_resume = Jekk il-problema tippersisti, waqqaf il-qsim għalissa, imbagħad kompli.
+advice.sign_in_again = Oħroġ mill-Windows, imbagħad erġa' idħol.
+advice.restarting_one_minute = Jerġa' jibda waħdu. Erġa' ċċekkja wara minuta.
+advice.restarting_few_seconds = Jerġa' jibda waħdu. Erġa' ċċekkja wara ftit sekondi.
+advice.local_keyboard = Sadanittant, daħħal il-PIN jew il-password tal-Windows fuq it-tastiera ta' dan il-kompjuter.
+advice.drag_frozen = Il-kaxkar u poġġi m'għadux jaħdem. Waqqaf il-qsim għalissa, imbagħad kompli.
+advice.drag_coming_back = Il-kaxkar u poġġi jerġa' jaħdem wara ftit sekondi.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Ikklikkja "Erġa' ixgħel" biex terġa' taqsam l-iskrins.
+advice.screens_coming_back = Qed jiġu rrestawrati. Erġa' ċċekkja wara ftit sekondi.
+advice.taskbars = It-twieqi mkabbra jistgħu ma joqogħdux sew. Fil-Windows, issettja t-taskbar bl-istess mod fuq kull kompjuter.
+# "Computers": the text of page.computers
+advice.choose = Agħżel kompjuter fil-paġna Kompjuters.
+advice.check_network = Iċċekkja n-network, u li {computer} mhux rieqed.
+advice.check_computer = Iċċekkja li {computer} huwa mixgħul, fuq l-istess network, u li l-qsim mhux imwaqqaf għalissa fuqu.
+advice.quit_programs = Kunflitti possibbli: agħlaq {programs}.
+advice.windows_untested = Xi funzjonijiet jistgħu jkunu nieqsa jew ma jaħdmux sew.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Il-verżjoni {installed} ta' {app} diġà hija installata. Hija aktar ġdida minn din ({package}), għalhekk ma nbidel xejn.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} ma ġiex ippruvat mal-Windows 10. Xi funzjonijiet jistgħu jkunu nieqsa jew ma jaħdmux sew.\nTinstalla xorta waħda?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = L-installazzjoni mhix kompluta. Erġa' ibda l-Windows, imbagħad erġa' pprova.\nJekk jerġa' jiġri, ara d-dettalji f'{folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = L-ikona ta' {app} tinsab ħdejn l-arloġġ. Installa {app} fuq il-kompjuters l-oħra tiegħek ukoll.
+setup.open_computers = Agħżel kompjuter biex taqsam miegħu
+# Uninstalling: a Yes / No question
+setup.keep = Trid iżżomm is-settings tiegħek u l-lista ta' kompjuters permessi?\nJintużaw jekk terġa' tinstalla {app}.
+setup.leftovers = Xi fajls ma setgħux jitħassru. Erġa' ibda l-Windows, imbagħad ħassar il-folder {folder}

@@ -1,0 +1,627 @@
+# Texts shown by the program, in Hungarian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Magyar
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Mégse
+button.close = Bezárás
+button.retry = Újra
+# After a failed connection: stop trying
+button.give_up = Feladás
+# Pause sharing, then resume it
+button.pause = Szüneteltetés
+button.resume = Folytatás
+button.connect = Csatlakozás
+# Allow a blocked computer again
+button.unblock = Letiltás feloldása
+# Remove the permission given to a computer
+button.forget = Elfelejtés
+button.forget_ask = Elfelejtés…
+button.remove = Eltávolítás a listáról
+# Opens the "Add a computer" window
+button.add_ask = Hozzáadás…
+button.add_to_list = Hozzáadás a listához
+# Position of the other computer relative to this one
+button.left = Balra
+button.right = Jobbra
+button.apply = Alkalmaz
+button.display_settings = Megjelenítési beállítások megnyitása
+# Opens the question asked before installing a version
+button.install_ask = Telepítés…
+button.install = Telepítés
+button.skip_version = A verzió kihagyása
+button.later = Később
+button.search = Keresés most
+button.licenses = Licencek megtekintése
+button.check_again = Újraellenőrzés
+button.copy = Másolás
+button.open_log = Napló megnyitása
+# Turn the disabled display driver back on
+button.reactivate = Újbóli bekapcsolás
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Mappa megnyitása
+# Read this file again after changing it
+button.reload = Újratöltés
+# Opens a menu: edit a translation, add a language…
+button.contribute = Közreműködés…
+# Start a translation: "Add a language" window
+button.create_file = Fájl létrehozása
+# Both computers show the same code
+button.code_matches = A kódok egyeznek
+button.refuse = Elutasítás
+
+# State of a switch, written next to it
+switch.on = Be
+switch.off = Ki
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = kiválasztva
+narrator.more_actions = További műveletek
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Lehetséges ütközések: {programs}
+
+menu.dashboard = Irányítópult megnyitása
+menu.install = A(z) {version} verzió telepítése…
+menu.diagnostics = Diagnosztika
+menu.about = Névjegy
+menu.hide = Az ikon elrejtése
+
+status.starting = indítás…
+status.paused = szüneteltetve
+status.stopped = leállítva
+status.incomplete = hiányos telepítés
+status.changing = egy pillanat…
+status.searching = {computer} keresése…
+status.none = nincs csatlakoztatott számítógép
+status.connecting = csatlakozás: {computer}…
+# Both computers show a code, which the user must compare
+status.code = összehasonlítandó kód: {computer}
+# {time}: 21:44
+status.connected = csatlakoztatva: {computer}, ekkor óta: {time}
+status.connected_without_screens = csatlakoztatva: {computer}, de a képernyők nem oszthatók meg
+status.updating = frissítés a(z) {version} verzióra…
+status.lost = megszakadt a kapcsolat: {computer}, újrapróbálkozás…
+status.test_mode = tesztüzemmód, ekkor óta: {time}
+status.disconnected = {computer}: bontotta a kapcsolatot
+status.waiting_for_other = {computer}: másik számítógépre vár
+# {available}: names of other computers, separated by commas
+status.not_found = {computer}: nem található; elérhető: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} csatlakoztatva ehhez: {other_computer}
+status.accept_update_there = elfogadandó frissítés itt: {computer}
+status.too_old_there = túl régi verzió itt: {computer}
+status.update_needed = frissítés szükséges a csatlakozáshoz: {computer}
+status.too_old_here = túl régi verzió a csatlakozáshoz: {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (névtelen)
+# At the start of a sentence
+computer.other_capitalized = (névtelen)
+computer.unknown = (névtelen)
+computer.this_one = (ez a számítógép)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = A(z) {computer} számítógép már csatlakozik ehhez: {other_computer}. Kattintson másik számítógép kiválasztásához.
+notice.not_found = A(z) {computer} számítógép nem található. Kattintson másik számítógép kiválasztásához.
+notice.version_needed = A(z) {computer} számítógéphez való csatlakozáshoz a(z) {version} verzió szükséges.
+# Follows the previous one
+notice.install = Kattintson a telepítéséhez.
+notice.screens_failed = A képernyők már nem oszthatók meg. A hiba elhárításához indítsa újra a Windowst.
+notice.conflicts = Lehetséges ütközések: {programs}. Kattintson, hogy megtudja, mit tehet.
+
+# Result of an update
+result.installed = A(z) {version} verzió telepítve van.
+result.kept = A frissítés nem sikerült. Megmaradt a(z) {version} verzió.
+result.old_kept = A frissítés nem sikerült. Megmaradt az előző verzió.
+result.failed = A frissítés nem sikerült. Telepítse újra: {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = A(z) {computer} számítógépen lévő verzió túl régi a csatlakozáshoz.
+versions.too_old_here = Az ezen a számítógépen lévő verzió túl régi a(z) {computer} számítógéphez való csatlakozáshoz.
+versions.accept_there = Fogadja el a frissítést a(z) {computer} számítógépen.
+versions.update_from_dashboard = Frissítse a(z) {app} irányítópultján.
+versions.updating = A frissítés folyamatban van.
+versions.install_there = Telepítse ugyanezt a verziót a(z) {computer} számítógépre.
+versions.install_here = Telepítse erre a számítógépre ugyanazt a verziót, mint ami a(z) {computer} számítógépen van.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = A(z) „{file}” nem menthető a(z) {computer} számítógépre. Egy másolat megmaradt ezen a számítógépen. Kattintson a megtekintéséhez. Ok: {reason}.
+files.not_renamed = A(z) „{file}” nem nevezhető át a(z) {computer} számítógépen: {reason}.
+files.not_deleted = A(z) „{file}” nem törölhető a(z) {computer} számítógépről: {reason}.
+files.several_not_done = El nem végzett módosítások a(z) {computer} számítógépen: {count}. Az utolsó, ebben: „{file}”: {reason}.
+reason.modified = közben módosították
+reason.not_writable = a fájl védett vagy már meg van nyitva, vagy megtelt a lemez
+reason.connection_lost = a kapcsolat megszakadt küldés közben
+reason.name_taken = egy másik fájlnak már ez a neve
+reason.folder_not_empty = ez a mappa más fájlokat is tartalmaz
+reason.unknown = ismeretlen ok
+
+# Session over, files left on this computer
+files.one_left = Egy fájl nem lett átmásolva a(z) {computer} számítógépre. Kattintson a megtekintéséhez.
+files.several_left = A(z) {computer} számítógépre át nem másolt fájlok: {count}. Kattintson a megtekintésükhöz.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Teljes meghajtó nem másolható. Jelölje ki a rajta lévő fájlokat.
+copy.protected_folder = A(z) „{path}” mappa védett. Jelölje ki a benne lévő fájlokat.
+copy.too_many_files = A(z) „{path}” túl sok fájlt tartalmaz (legfeljebb 65 536 lehet). Másolja a tartalmát több részletben.
+copy.unknown_reason = A(z) „{path}” nem másolható a(z) {computer} számítógépre: ismeretlen ok.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} és {last}
+conflicts.running = Az egeret és a billentyűzetet megosztó más programok: {programs}.
+conflicts.explanation = Együtt használva zavarhatják egymást: beragadt egér, dupla betűk…\n\nÍgy kerülheti el:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Egér szegélyek nélkül
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: kapcsolja ki ezt a modult a PowerToysban.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: lépjen ki belőle, és távolítsa el a Windows indítási programjai közül.
+conflicts.solved = A probléma megoldódott: nincs több lehetséges ütközés más programmal.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Csatlakozás: {computer}, kód: {code}
+approval.title_done = Csatlakozás: {computer}
+approval.question = Megosztja a képernyőket, az egeret és a billentyűzetet a(z) {computer} számítógéppel?
+approval.instruction = Csak akkor fogadja el, ha a(z) {computer} számítógépen ugyanez a kód látható.
+# Check box
+approval.block = A(z) {computer} számítógép letiltása, ha elutasítom
+# {seconds}: 25
+approval.countdown = Automatikus elutasítás {seconds} mp múlva
+approval.waiting = Várakozás: {computer}…
+approval.accept_there = Fogadja el a kódot a(z) {computer} számítógépen is.
+approval.refused = A(z) {computer} számítógép elutasította a kapcsolatot
+approval.connection_lost = Megszakadt a kapcsolat a(z) {computer} számítógéppel
+approval.try_again = Az újrapróbálkozáshoz nyissa meg a(z) {app} irányítópultját.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Csatlakozás — {app}
+connecting.to_computer = Csatlakozás: {computer}…
+connecting.searching = A számítógép keresése…
+connecting.in_progress = Csatlakozás…
+# {computer}: the one still connected
+connecting.still_connected = A keresés alatt megmarad a kapcsolat a(z) {computer} számítógéppel.
+# Time left
+connecting.time_left = {seconds} mp
+connecting.failed = Nem lehet csatlakozni: {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = A „Feladás” visszacsatlakoztatja a(z) {computer} számítógéphez.
+connecting.stays_connected = Továbbra is csatlakozik a(z) {computer} számítógéphez.
+# "Resume": the text of button.resume
+connecting.paused_here = A(z) {computer} számítógép szüneteltetve van. Előbb kattintson a „Folytatás” gombra a(z) {app} irányítópultján.
+connecting.sharing_paused_there = A megosztás szünetel a(z) {computer} számítógépen.
+connecting.busy = A(z) {computer} számítógép már csatlakozik ehhez: {other_computer}.
+connecting.refused = A(z) {computer} számítógép elutasította a kapcsolatot.
+connecting.connection_lost = A kapcsolat megszakadt.
+connecting.not_accepted_here = A kérést nem fogadták el ezen a számítógépen.
+connecting.waiting_for_other = A(z) {computer} számítógép egy másik számítógépre vár.
+connecting.no_answer = A(z) {computer} számítógép nem válaszol. Ellenőrizze, hogy be van-e kapcsolva, és ugyanazon a hálózaton van-e.
+connecting.settings_not_saved = A beállítások nem menthetők.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Frissítés — {app}
+update.question = Telepíti a(z) {version} verziót?
+update.explanation = A(z) {computer} számítógép biztosítja. A megosztás körülbelül egy percre megszakad. A beállításai megmaradnak.
+update.explanation_website = A hivatalos webhelyről származik. A megosztás körülbelül egy percre megszakad. A beállításai megmaradnak.
+update.no_longer_available = Ez a verzió már nem érhető el.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Számítógép hozzáadása
+add.name = A számítógép neve vagy címe
+add.port = Port (nem kötelező)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Például IRODA vagy 192.168.1.24. A cím és a port a másik számítógépen, a Számítógépek lap tetején látható.
+add.invalid_name = Adjon meg egy érvényes nevet vagy címet, szóköz nélkül.
+add.invalid_port = A portnak 1024 és 65535 között kell lennie, vagy üresen kell maradnia.
+add.will_disconnect = Ha a számítógép válaszol, megszakad a kapcsolat a(z) {computer} számítógéppel.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — a kapcsolat megszakadt
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Legutóbbi
+list.frequent = Gyakori
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = A(z) „{file}” nem érhető el. Lehet, hogy áthelyezték, átnevezték vagy törölték. Eltávolítja a listából?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Irányítópult
+dashboard.action_failed = A művelet nem sikerült. Próbálja újra.
+dashboard.setting_unavailable = A beállítás jelenleg nem érhető el.
+
+page.computers = Számítógépek
+page.layout = Elrendezés
+page.updates = Frissítések
+page.diagnostics = Diagnosztika
+page.options = Beállítások
+page.about = Névjegy
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Hiányos telepítés
+connection.reinstall = Telepítse újra: {app}.
+connection.paused = A megosztás szünetel
+# "Resume": the text of button.resume
+connection.resume = Az újracsatlakozáshoz kattintson a „Folytatás” gombra.
+connection.stopped = A megosztás leállt
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Nyissa meg a Diagnosztika lapot.
+connection.starting = Indítás…
+connection.connected = Csatlakoztatva: {computer}
+connection.without_screens = A képernyők nem oszthatók meg. Nyissa meg a Diagnosztika lapot.
+connection.since = Ekkor óta: {time}.
+connection.none = Nincs csatlakoztatott számítógép
+connection.choose = Válasszon egyet alább.
+connection.check_computer = Ellenőrizze, hogy be van-e kapcsolva, és ugyanazon a hálózaton van-e.
+connection.compare_codes = Csak akkor fogadja el, ha a két kód megegyezik.
+# "Updates": the text of page.updates
+connection.see_updates = Nyissa meg a Frissítések lapot.
+
+# Titles of the parts of the page
+computers.allowed = Engedélyezett számítógépek
+computers.blocked_title = Letiltott számítógépek
+computers.add = Számítógép hozzáadása
+
+computers.this_one = Ez a számítógép
+computers.this_one_named = Ez a számítógép: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Cím: {address}, port: {port}. Írja be őket egy másik számítógépen, ha az nem találja ezt.
+computers.port = Port: {port}. Írja be egy másik számítógépen, ha az nem találja ezt.
+
+# Below the name of a computer
+computers.searching = Keresés…
+# {date}: 28/12/2026
+computers.not_found = Nem található. Engedélyezve: {date}
+computers.paused = Szüneteltetve.
+computers.blocked = Letiltva: {date}
+computers.never_connected = Még sosem csatlakozott.
+computers.never_connected_port = Még sosem csatlakozott (port: {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Csatlakoztatva
+state.available = Elérhető
+state.busy = Csatlakoztatva ehhez: {other_computer}
+state.sharing_paused = A megosztás szünetel a(z) {computer} számítógépen
+computers.state = {state}.
+computers.state_version = {state}, verzió: {version}.
+computers.state_older = {state}, régebbi verzió.
+computers.state_newer = {state}, újabb verzió.
+
+# No computer allowed yet
+computers.first = A képernyők megosztásához telepítse egy másik számítógépre is: {app}
+computers.first_detail = Ezután megjelenik itt lent.
+computers.not_listed = Nincs a listán?
+computers.not_listed_detail = Adja hozzá a neve vagy a címe alapján.
+computers.list_unavailable = A lista jelenleg nem érhető el
+
+# Questions asked before acting
+question.connect = Csatlakozik a(z) {computer} számítógéphez?
+# {other_computer}: the computer connected right now
+question.connect_detail = Ha a(z) {computer} számítógép válaszol, megszakad a kapcsolat ezzel: {other_computer}.
+question.unblock = Feloldja a(z) {computer} számítógép letiltását?
+question.unblock_detail = Újra kérhet majd engedélyt a megosztásra.
+question.pause = Szünetelteti a(z) {computer} számítógépet?
+# "Resume": the text of button.resume
+question.pause_detail = A kapcsolat megszakad, amíg a „Folytatás” gombra nem kattint.
+question.forget = Elfelejti a(z) {computer} számítógépet?
+question.forget_detail = A megosztást újra engedélyezni kell majd.
+question.forget_connected = A kapcsolat megszakad. A megosztást újra engedélyezni kell majd.
+question.pause_sharing = Szünetelteti a megosztást?
+question.pause_sharing_detail = Megszakad a kapcsolat a(z) {computer} számítógéppel.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Képernyők balról jobbra: {screens}
+layout.other_screen = {number} ({computer})
+layout.position = A(z) {computer} számítógép helye
+layout.position_other = Másik számítógép helye
+layout.custom = A Windowsban megadott egyéni hely. Ha oldalt választ, az lép a helyébe.
+layout.unknown = Az aktuális hely megtekintéséhez csatlakozzon.
+layout.centered = Függőlegesen középen.
+layout.apply = Alkalmazza ezt a helyet?
+layout.stays_connected = A kapcsolat nem szakad meg.
+layout.next_connection = A következő csatlakozáskor lép életbe.
+layout.precise = Pontos hely
+layout.precise_detail = Ha feljebb, lejjebb vagy két képernyő közé szeretné helyezni a(z) {computer} számítógépet, használja a Windows beállításait.
+layout.precise_later = Csatlakozás után a Windows beállításaiban érhető el.
+layout.failed = A képernyők nem helyezhetők át.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Verzió: {version}
+updates.installing = A(z) {version} verzió telepítése…
+updates.interruption = A megosztás körülbelül egy percre megszakad.
+updates.available = Elérhető a(z) {version} verzió
+updates.needed = Szükséges a(z) {computer} számítógéphez való csatlakozáshoz.
+updates.current_version = A jelenlegi verzió: {version}.
+updates.newer_there = A(z) {computer} számítógépen újabb verzió van
+updates.outdated_there = A(z) {computer} számítógép nem naprakész
+updates.same_version = A számítógépein ugyanaz a verzió van
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} ezeken: {this_computer} és {computer}.
+updates.install_here = Telepítse ugyanezt a verziót erre a számítógépre.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Ha egy engedélyezett számítógépen újabb verzió van
+updates.automatic = Automatikus telepítés
+updates.automatic_detail = Amikor a számítógép nincs használatban, vagy azonnal, ha a csatlakozáshoz szükséges.
+updates.website_section = Hivatalos webhely
+updates.search = Új verzió keresése
+updates.checking = Keresés…
+updates.up_to_date = A legújabb verziót használja.
+updates.unreachable = A hivatalos webhely nem válaszol. Próbálja újra később.
+updates.downloading = Letöltés: {percent}%
+updates.download_interrupted = A letöltés megszakadt. Próbálja újra.
+updates.unverified = A talált verziót nem sikerült ellenőrizni: nem lesz telepítve.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = A(z) {version} verzióhoz legalább {windows} szükséges.
+updates.weekly = Automatikus keresés minden héten
+updates.weekly_detail = Telepítés előtt mindig megkérdezzük.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Nyelv
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = A Windows nyelve
+options.translations = Fordítások
+options.translations_detail = Javítson ki egy szöveget, vagy adjon hozzá egy nyelvet.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Fordítás szerkesztése: {language}
+options.add_language = Nyelv hozzáadása…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Más nyelv…
+options.report_error = Hiba bejelentése…
+options.send_translation = Fordításom elküldése…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (teszt)
+# {file}: file name, such as pl.txt
+options.trial = Tesztelt fordítás: {file}
+options.trial_count = Lefordított szövegek: {count} / {total}. Hibák: {errors}.
+# After the first ten errors
+options.trial_more = További hibák: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Tesztelhető fordítások
+options.trials_detail = Válasszon egyet a nyelvek listájából.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Nyelv hozzáadása
+new_language.name = A nyelv neve
+new_language.code = Kód
+new_language.help = Írja be a nevet úgy, ahogy az adott nyelven mondják. A kód két vagy három betűből áll, például eo az eszperantó esetében. Egy ország változata: fr-ca.
+new_language.invalid_name = Adja meg a nyelv nevét.
+new_language.invalid_code = Adjon meg egy két vagy három betűs kódot, például eo, vagy egy ország változatát, például fr-ca.
+new_language.exists = Ez a nyelv már szerepel a nyelvek listáján.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = {line}. sor, {name}: {error}
+translation.line = {line}. sor: {error}
+translation.unreadable = a fájl nem olvasható vagy túl nagy
+translation.encoding = mentse a fájlt UTF-8 formátumban
+translation.format = a sor formája legyen „név = szöveg”
+translation.empty = üres szöveg
+translation.duplicate = ez a név feljebb már szerepel
+translation.unknown = ismeretlen név
+translation.braces = a kapcsos zárójelek közötti szavak nem egyeznek az angol szövegével
+translation.too_long = túl hosszú szöveg, legfeljebb {maximum} karakter lehet
+translation.comma = gombon nem lehet vessző
+options.advanced = Speciális beállítások
+options.drag_image = A kép méretének igazítása két eltérő méretezésű képernyő közötti húzáskor
+options.drag_image_detail = Kapcsolja ki, ha a kép nem követi megfelelően az egeret.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Ossza meg az ablakokat, az egeret, a billentyűzetet és a vágólapot a számítógépei között, és húzza át az elemeket egyikről a másikra.\nA verzió dátuma: {date}, protokoll: {number}.
+about.date = {date} {time}
+about.date_unknown = ismeretlen
+about.license = MIT-licenc
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Szabad szoftver, garancia nélkül.
+about.licenses_failed = A licencek nem jeleníthetők meg.
+about.third_party = Külső felek szoftverei
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licenc: {license}.\nKészítette: {authors}
+about.installed = Telepített verzió: {driver}
+about.website = {program} webhelye
+component.sudovda = Virtuális képernyők illesztőprogramja
+component.nefcon = Az illesztőprogram telepítése
+component.lz4 = Az átvitt képek tömörítése
+component.monocypher = A számítógépek közötti adatcsere titkosítása
+component.inno_setup = A program telepítése
+license.mit = MIT
+license.mit_or_cc0 = MIT vagy CC0 (közkincs)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause vagy CC0 (közkincs)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = A SudoVDA hiányzik
+driver.status = {driver} {version}, {status}
+driver.status_unknown = ismeretlen állapot
+driver.error = hiba (kód: {code})
+driver.running = működik
+driver.stopped = leállítva
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Ellenőrzött elemek
+diagnostics.checking = Ellenőrzés…
+diagnostics.reactivating = Újbóli bekapcsolás…
+diagnostics.this_computer_only = Csak erre a számítógépre vonatkozik.
+diagnostics.copied = A diagnosztika másolva.
+diagnostics.copy_failed = Nem sikerült a másolás. Próbálja újra.
+diagnostics.all_good = Minden rendben
+diagnostics.problems = Talált problémák: {count}
+diagnostics.to_check = Ellenőrizendő elemek: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnosztika: {app} {version}, számítógép: {computer}, {date} {time}
+
+# Items checked
+check.service = Windows-szolgáltatás
+check.sharing = Megosztás
+check.keyboard = Billentyűzet a zárolási képernyőn
+check.drag_and_drop = Húzás
+check.screens = Képernyők megosztása
+check.taskbars = Tálca
+check.connection = Kapcsolat
+check.versions = Verziók
+check.other_programs = Más megosztóprogramok
+check.windows = Windows-verzió
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = nincs ellenőrizve
+finding.running = működik
+finding.paused = szünetel
+finding.stopped = leállítva
+finding.not_installed = nincs telepítve
+finding.starting_or_stopping = indítás vagy leállítás folyamatban
+finding.sharing_answers = működik, válaszol
+finding.stuck = {seconds} mp óta lefagyva
+finding.sharing_silent = jelen van, de nem válaszol
+finding.other_version = nem ugyanaz a verzió, mint ezé az ikoné
+finding.missing = hiányzik
+finding.missing_like_service = hiányzik, ahogy a szolgáltatás is
+finding.answers_in = {milliseconds} ms alatt válaszol
+finding.program_frozen = a program lefagyott, nem válaszol
+finding.program_missing = a program hiányzik
+finding.drag_frozen = a program lefagyott
+finding.drag_admin_frozen = a rendszergazdai ablakok programja lefagyott
+finding.drag_stopped = a program leállt, újraindulás {seconds} mp múlva
+finding.drag_admin_stopped = a rendszergazdai ablakok programja leállt, újraindulás {seconds} mp múlva
+finding.starting = indítás folyamatban
+finding.answers = válaszol
+finding.not_in_use = jelenleg nincs használatban
+finding.driver_failed = a virtuális képernyők illesztőprogramja nem működik
+finding.driver_disabled = a virtuális képernyők illesztőprogramja ki van kapcsolva
+finding.reactivating = újbóli bekapcsolás folyamatban
+finding.reactivation_failed = nem sikerült újra bekapcsolni
+# {found} screens out of {expected}
+finding.screens_starting = létrehozás folyamatban, {found} / {expected}
+finding.screens_missing = csak {found} / {expected}
+finding.screens_good = {found} / {expected}, az illesztőprogram rendben működik
+finding.taskbars_match = ugyanolyan, mint itt: {computer}
+finding.taskbars_size = más méretű, mint itt: {computer}
+finding.taskbars_edge = a képernyő másik oldalán van, mint itt: {computer}
+finding.taskbars_screens = nem ugyanazokon a képernyőkön látható, mint itt: {computer}
+finding.taskbars_compensated = {finding} (az eltérés kiegyenlítve)
+finding.versions_unknown = csatlakozás után derül ki
+finding.compatible = kompatibilisek (protokoll: {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = nem kompatibilisek (protokoll: {other_protocol} itt: {computer}, {this_protocol} ezen a számítógépen)
+finding.no_computer = nincs csatlakoztatott számítógép
+finding.no_program = egyik sem fut
+finding.programs_running = fut: {programs}
+finding.waiting_for_connection = várakozás kapcsolatra
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, nincs kipróbálva ezzel: {app}
+
+# What to do
+advice.restart_or_reinstall = Indítsa újra a Windowst. Ha a probléma továbbra is fennáll, telepítse újra: {app}.
+advice.restart = Indítsa újra a Windowst.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Kattintson a „Folytatás” gombra a Számítógépek lapon.
+advice.reinstall = Telepítse újra: {app}.
+advice.one_minute = Ellenőrizze újra egy perc múlva.
+advice.few_seconds = Ellenőrizze újra néhány másodperc múlva.
+advice.pause_then_resume = Ha a probléma továbbra is fennáll, szüneteltesse a megosztást, majd folytassa.
+advice.sign_in_again = Jelentkezzen ki a Windowsból, majd jelentkezzen be újra.
+advice.restarting_one_minute = Magától újraindul. Ellenőrizze újra egy perc múlva.
+advice.restarting_few_seconds = Magától újraindul. Ellenőrizze újra néhány másodperc múlva.
+advice.local_keyboard = Addig is ennek a számítógépnek a billentyűzetén adja meg a Windows PIN-kódját vagy jelszavát.
+advice.drag_frozen = A húzás már nem működik. Szüneteltesse a megosztást, majd folytassa.
+advice.drag_coming_back = A húzás néhány másodperc múlva újra működik.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = A képernyők újbóli megosztásához kattintson az „Újbóli bekapcsolás” gombra.
+advice.screens_coming_back = A visszaállításuk folyamatban van. Ellenőrizze újra néhány másodperc múlva.
+advice.taskbars = Előfordulhat, hogy a teljes méretű ablakok nem illeszkednek pontosan. A Windowsban állítsa be ugyanúgy a tálcát minden számítógépen.
+# "Computers": the text of page.computers
+advice.choose = Válasszon egy számítógépet a Számítógépek lapon.
+advice.check_network = Ellenőrizze a hálózatot, és azt, hogy a(z) {computer} számítógép nincs-e alvó állapotban.
+advice.check_computer = Ellenőrizze, hogy a(z) {computer} számítógép be van-e kapcsolva, ugyanazon a hálózaton van-e, és nem szünetel-e rajta a megosztás.
+advice.quit_programs = Lehetséges ütközések: lépjen ki ezekből: {programs}.
+advice.windows_untested = Egyes funkciók hiányozhatnak, vagy rosszul működhetnek.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = A(z) {app} {installed} verziója már telepítve van. Újabb ennél ({package}), ezért semmi sem változott.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Windows 10 rendszeren még nincs kipróbálva: {app}. Egyes funkciók hiányozhatnak, vagy rosszul működhetnek.\nMégis telepíti?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = A telepítés nem fejeződött be. Indítsa újra a Windowst, majd próbálja újra.\nHa ez ismét előfordul, a részleteket itt találja: {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = A(z) {app} ikonja az óra mellett található. Telepítse a többi számítógépére is: {app}.
+setup.open_computers = Számítógép kiválasztása a megosztáshoz
+# Uninstalling: a Yes / No question
+setup.keep = Megtartja a beállításait és az engedélyezett számítógépek listáját?\nEzekre akkor lesz szükség, ha újratelepíti: {app}.
+setup.leftovers = Néhány fájlt nem sikerült törölni. Indítsa újra a Windowst, majd törölje ezt a mappát: {folder}

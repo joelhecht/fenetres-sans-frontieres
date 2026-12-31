@@ -1,0 +1,627 @@
+# Texts shown by the program, in Estonian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Eesti
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Loobu
+button.close = Sulge
+button.retry = Proovi uuesti
+# After a failed connection: stop trying
+button.give_up = Katkesta
+# Pause sharing, then resume it
+button.pause = Peata ajutiselt
+button.resume = Jätka
+button.connect = Ühenda
+# Allow a blocked computer again
+button.unblock = Tühista blokeering
+# Remove the permission given to a computer
+button.forget = Unusta
+button.forget_ask = Unusta…
+button.remove = Eemalda loendist
+# Opens the "Add a computer" window
+button.add_ask = Lisa…
+button.add_to_list = Lisa loendisse
+# Position of the other computer relative to this one
+button.left = Vasakul
+button.right = Paremal
+button.apply = Rakenda
+button.display_settings = Ava kuvasätted
+# Opens the question asked before installing a version
+button.install_ask = Installi…
+button.install = Installi
+button.skip_version = Jäta see versioon vahele
+button.later = Hiljem
+button.search = Otsi kohe
+button.licenses = Kuva litsentsid
+button.check_again = Kontrolli uuesti
+button.copy = Kopeeri
+button.open_log = Ava logi
+# Turn the disabled display driver back on
+button.reactivate = Lülita uuesti sisse
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Ava kaust
+# Read this file again after changing it
+button.reload = Laadi uuesti
+# Opens a menu: edit a translation, add a language…
+button.contribute = Aita kaasa…
+# Start a translation: "Add a language" window
+button.create_file = Loo fail
+# Both computers show the same code
+button.code_matches = Koodid ühtivad
+button.refuse = Keeldu
+
+# State of a switch, written next to it
+switch.on = Sees
+switch.off = Väljas
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = valitud
+narrator.more_actions = Rohkem toiminguid
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Võimalikud konfliktid: {programs}
+
+menu.dashboard = Ava juhtpaneel
+menu.install = Installi versioon {version}…
+menu.diagnostics = Diagnostika
+menu.about = Teave
+menu.hide = Peida see ikoon
+
+status.starting = käivitumine…
+status.paused = ajutiselt peatatud
+status.stopped = peatatud
+status.incomplete = installimine on poolik
+status.changing = üks hetk…
+status.searching = arvuti {computer} otsimine…
+status.none = ühtegi arvutit pole ühendatud
+status.connecting = ühendumine arvutiga {computer}…
+# Both computers show a code, which the user must compare
+status.code = kood võrdlemiseks arvutiga {computer}
+# {time}: 21:44
+status.connected = ühendatud arvutiga {computer} alates {time}
+status.connected_without_screens = ühendatud arvutiga {computer}, kuid ekraane ei saa jagada
+status.updating = versioonile {version} uuendamine…
+status.lost = ühendus arvutiga {computer} katkes, uus katse…
+status.test_mode = testrežiim alates {time}
+status.disconnected = arvuti {computer} katkestas ühenduse
+status.waiting_for_other = arvuti {computer} ootab teist arvutit
+# {available}: names of other computers, separated by commas
+status.not_found = arvutit {computer} ei leitud; saadaval: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = arvuti {computer} on ühendatud arvutiga {other_computer}
+status.accept_update_there = uuendus tuleb arvutis {computer} vastu võtta
+status.too_old_there = liiga vana versioon arvutis {computer}
+status.update_needed = arvutiga {computer} ühendumiseks on vaja uuendust
+status.too_old_here = liiga vana versioon arvutiga {computer} ühendumiseks
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (nimeta)
+# At the start of a sentence
+computer.other_capitalized = (nimeta)
+computer.unknown = (nimeta)
+computer.this_one = (see arvuti)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Arvuti {computer} on juba ühendatud arvutiga {other_computer}. Klõpsake teise arvuti valimiseks.
+notice.not_found = Arvutit {computer} ei leitud. Klõpsake teise arvuti valimiseks.
+notice.version_needed = Arvutiga {computer} ühendumiseks on vaja versiooni {version}.
+# Follows the previous one
+notice.install = Klõpsake selle installimiseks.
+notice.screens_failed = Ekraane ei saa enam jagada. Probleemi lahendamiseks taaskäivitage Windows.
+notice.conflicts = Võimalikud konfliktid: {programs}. Klõpsake, et näha, mida teha.
+
+# Result of an update
+result.installed = Versioon {version} on installitud.
+result.kept = Uuendamine nurjus. Alles jäi versioon {version}.
+result.old_kept = Uuendamine nurjus. Alles jäi eelmine versioon.
+result.failed = Uuendamine nurjus. Installige {app} uuesti.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Arvuti {computer} versioon on ühendumiseks liiga vana.
+versions.too_old_here = Selle arvuti versioon on arvutiga {computer} ühendumiseks liiga vana.
+versions.accept_there = Võtke uuendus arvutis {computer} vastu.
+versions.update_from_dashboard = Uuendage see rakenduse {app} juhtpaneelilt.
+versions.updating = Uuendamine on pooleli.
+versions.install_there = Installige sama versioon arvutisse {computer}.
+versions.install_here = Installige sellesse arvutisse sama versioon, mis on arvutis {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Faili „{file}“ ei saanud arvutisse {computer} salvestada. Koopia on alles selles arvutis. Klõpsake selle nägemiseks. Põhjus: {reason}.
+files.not_renamed = Faili „{file}“ ei saanud arvutis {computer} ümber nimetada: {reason}.
+files.not_deleted = Faili „{file}“ ei saanud arvutist {computer} kustutada: {reason}.
+files.several_not_done = Tegemata muudatused arvutis {computer}: {count}. Viimane, failis „{file}“: {reason}.
+reason.modified = seda on vahepeal muudetud
+reason.not_writable = fail on kaitstud või juba avatud või on ketas täis
+reason.connection_lost = ühendus katkes saatmise ajal
+reason.name_taken = teisel failil on juba see nimi
+reason.folder_not_empty = see kaust sisaldab teisi faile
+reason.unknown = teadmata põhjus
+
+# Session over, files left on this computer
+files.one_left = Üht faili ei kopeeritud arvutisse {computer}. Klõpsake selle nägemiseks.
+files.several_left = Arvutisse {computer} kopeerimata failid: {count}. Klõpsake nende nägemiseks.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Tervet ketast ei saa kopeerida. Valige selles olevad failid.
+copy.protected_folder = Kaust „{path}“ on kaitstud. Valige selles olevad failid.
+copy.too_many_files = „{path}“ sisaldab liiga palju faile (kuni 65 536). Kopeerige sisu mitmes osas.
+copy.unknown_reason = „{path}“ ei saa arvutisse {computer} kopeerida: teadmata põhjus.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} ja {last}
+conflicts.running = Muud programmid, mis jagavad hiirt ja klaviatuuri: {programs}.
+conflicts.explanation = Koos kasutades võivad need üksteist segada: hiir jääb kinni, tähed korduvad…\n\nSelle vältimiseks:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: lülitage see moodul PowerToysis välja.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: sulgege see ja eemaldage Windowsi käivitusprogrammide hulgast.
+conflicts.solved = Probleem on lahendatud: teise programmiga pole enam võimalikke konflikte.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Ühendus arvutiga {computer}: kood {code}
+approval.title_done = Ühendus arvutiga {computer}
+approval.question = Kas jagada ekraane, hiirt ja klaviatuuri arvutiga {computer}?
+approval.instruction = Nõustuge ainult siis, kui arvuti {computer} näitab sama koodi.
+# Check box
+approval.block = Blokeeri arvuti {computer}, kui keeldun
+# {seconds}: 25
+approval.countdown = Automaatne keeldumine {seconds} s pärast
+approval.waiting = Arvuti {computer} ootamine…
+approval.accept_there = Nõustuge koodiga ka arvutis {computer}.
+approval.refused = Arvuti {computer} keeldus ühendusest
+approval.connection_lost = Ühendus arvutiga {computer} katkes
+approval.try_again = Uuesti proovimiseks avage rakenduse {app} juhtpaneel.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Ühendus — {app}
+connecting.to_computer = Ühendumine arvutiga {computer}…
+connecting.searching = Arvuti otsimine…
+connecting.in_progress = Ühendumine…
+# {computer}: the one still connected
+connecting.still_connected = Otsingu ajal jääb ühendus arvutiga {computer} alles.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Arvutiga {computer} ei saa ühendust
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Katkesta“ ühendab teid uuesti arvutiga {computer}.
+connecting.stays_connected = Ühendus arvutiga {computer} on endiselt olemas.
+# "Resume": the text of button.resume
+connecting.paused_here = Arvuti {computer} on ajutiselt peatatud. Klõpsake kõigepealt rakenduse {app} juhtpaneelil nuppu „Jätka“.
+connecting.sharing_paused_there = Jagamine on arvutis {computer} ajutiselt peatatud.
+connecting.busy = Arvuti {computer} on juba ühendatud arvutiga {other_computer}.
+connecting.refused = Arvuti {computer} keeldus ühendusest.
+connecting.connection_lost = Ühendus katkes.
+connecting.not_accepted_here = Taotlust ei võetud selles arvutis vastu.
+connecting.waiting_for_other = Arvuti {computer} ootab teist arvutit.
+connecting.no_answer = Arvuti {computer} ei vasta. Kontrollige, kas see on sisse lülitatud ja samas võrgus.
+connecting.settings_not_saved = Sätteid ei saa salvestada.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Uuendus — {app}
+update.question = Kas installida versioon {version}?
+update.explanation = Selle pakub arvuti {computer}. Jagamine katkeb umbes minutiks. Teie sätted jäävad alles.
+update.explanation_website = See pärineb ametlikult veebisaidilt. Jagamine katkeb umbes minutiks. Teie sätted jäävad alles.
+update.no_longer_available = See versioon pole enam saadaval.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Arvuti lisamine
+add.name = Arvuti nimi või aadress
+add.port = Port (valikuline)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Näiteks KONTOR või 192.168.1.24. Aadress ja port on näha teises arvutis lehe Arvutid ülaosas.
+add.invalid_name = Sisestage sobiv nimi või aadress, ilma tühikuteta.
+add.invalid_port = Port peab olema vahemikus 1024 kuni 65535 või jääma tühjaks.
+add.will_disconnect = Kui arvuti vastab, katkestatakse teie ühendus arvutiga {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — ühendus katkes
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Viimatised
+list.frequent = Sagedased
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = „{file}“ pole saadaval. See võib olla teisaldatud, ümber nimetatud või kustutatud. Kas eemaldada see loendist?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Juhtpaneel
+dashboard.action_failed = Toiming nurjus. Proovige uuesti.
+dashboard.setting_unavailable = Säte pole praegu saadaval.
+
+page.computers = Arvutid
+page.layout = Paigutus
+page.updates = Uuendused
+page.diagnostics = Diagnostika
+page.options = Valikud
+page.about = Teave
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Installimine on poolik
+connection.reinstall = Installige {app} uuesti.
+connection.paused = Jagamine on ajutiselt peatatud
+# "Resume": the text of button.resume
+connection.resume = Uuesti ühendumiseks klõpsake nuppu „Jätka“.
+connection.stopped = Jagamine on peatatud
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Avage leht Diagnostika.
+connection.starting = Käivitumine…
+connection.connected = Ühendatud arvutiga {computer}
+connection.without_screens = Ekraane ei saa jagada. Avage leht Diagnostika.
+connection.since = Alates {time}.
+connection.none = Ühtegi arvutit pole ühendatud
+connection.choose = Valige arvuti altpoolt.
+connection.check_computer = Kontrollige, kas see on sisse lülitatud ja samas võrgus.
+connection.compare_codes = Nõustuge ainult siis, kui mõlemad koodid on samad.
+# "Updates": the text of page.updates
+connection.see_updates = Avage leht Uuendused.
+
+# Titles of the parts of the page
+computers.allowed = Lubatud arvutid
+computers.blocked_title = Blokeeritud arvutid
+computers.add = Arvuti lisamine
+
+computers.this_one = See arvuti
+computers.this_one_named = See arvuti: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Aadress {address}, port {port}. Sisestage need teises arvutis, kui see siinset ei leia.
+computers.port = Port {port}. Sisestage see teises arvutis, kui see siinset ei leia.
+
+# Below the name of a computer
+computers.searching = Otsimine…
+# {date}: 28/12/2026
+computers.not_found = Ei leitud. Lubatud {date}.
+computers.paused = Ajutiselt peatatud.
+computers.blocked = Blokeeritud {date}.
+computers.never_connected = Pole kunagi ühendatud.
+computers.never_connected_port = Pole kunagi ühendatud (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Ühendatud
+state.available = Saadaval
+state.busy = Ühendatud arvutiga {other_computer}
+state.sharing_paused = Jagamine on arvutis {computer} ajutiselt peatatud
+computers.state = {state}.
+computers.state_version = {state}, versioon {version}.
+computers.state_older = {state}, vanem versioon.
+computers.state_newer = {state}, uuem versioon.
+
+# No computer allowed yet
+computers.first = Ekraanide jagamiseks installige {app} teise arvutisse
+computers.first_detail = Seejärel ilmub see siia alla.
+computers.not_listed = Kas seda pole loendis?
+computers.not_listed_detail = Lisage see nime või aadressi järgi.
+computers.list_unavailable = Loend pole praegu saadaval
+
+# Questions asked before acting
+question.connect = Kas ühenduda arvutiga {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Kui arvuti {computer} vastab, katkestatakse teie ühendus arvutiga {other_computer}.
+question.unblock = Kas tühistada arvuti {computer} blokeering?
+question.unblock_detail = See saab siis uuesti jagamisluba küsida.
+question.pause = Kas peatada arvuti {computer} ajutiselt?
+# "Resume": the text of button.resume
+question.pause_detail = Ühendus on katkestatud, kuni klõpsate nuppu „Jätka“.
+question.forget = Kas unustada arvuti {computer}?
+question.forget_detail = Jagamisluba tuleb siis uuesti anda.
+question.forget_connected = Ühendus katkestatakse. Jagamisluba tuleb siis uuesti anda.
+question.pause_sharing = Kas peatada jagamine ajutiselt?
+question.pause_sharing_detail = Ühendus arvutiga {computer} katkestatakse.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Ekraanid vasakult paremale: {screens}
+layout.other_screen = {number} arvutis {computer}
+layout.position = Arvuti {computer} asukoht
+layout.position_other = Teise arvuti asukoht
+layout.custom = Windowsis määratud kohandatud asukoht. Külje valimine asendab selle.
+layout.unknown = Praeguse asukoha nägemiseks looge ühendus.
+layout.centered = Püstsuunas keskel.
+layout.apply = Kas rakendada see asukoht?
+layout.stays_connected = Ühendus ei katke.
+layout.next_connection = Seda kasutatakse järgmisel ühendumisel.
+layout.precise = Täpne asukoht
+layout.precise_detail = Arvuti {computer} paigutamiseks kõrgemale, madalamale või kahe ekraani vahele kasutage Windowsi sätteid.
+layout.precise_later = Saadaval Windowsi sätetes pärast ühendumist.
+layout.failed = Ekraane ei saa teisaldada.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versioon {version}
+updates.installing = Versiooni {version} installimine…
+updates.interruption = Jagamine katkeb umbes minutiks.
+updates.available = Versioon {version} on saadaval
+updates.needed = Seda on vaja arvutiga {computer} ühendumiseks.
+updates.current_version = Teil on {version}.
+updates.newer_there = Arvutis {computer} on uuem versioon
+updates.outdated_there = Arvuti {computer} pole ajakohane
+updates.same_version = Teie arvutites on sama versioon
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} arvutites {this_computer} ja {computer}.
+updates.install_here = Installige sama versioon sellesse arvutisse.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Kui lubatud arvutis on uuem versioon
+updates.automatic = Installi see automaatselt
+updates.automatic_detail = Kui arvutit ei kasutata või kohe, kui seda on ühendumiseks vaja.
+updates.website_section = Ametlik veebisait
+updates.search = Otsi uut versiooni
+updates.checking = Otsimine…
+updates.up_to_date = Teil on uusim versioon.
+updates.unreachable = Ametlik veebisait ei vasta. Proovige hiljem uuesti.
+updates.downloading = Allalaadimine: {percent}%
+updates.download_interrupted = Allalaadimine katkes. Proovige uuesti.
+updates.unverified = Leitud versiooni ei õnnestunud kontrollida: seda ei installita.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Versioon {version} vajab vähemalt süsteemi {windows}.
+updates.weekly = Otsi automaatselt iga nädal
+updates.weekly_detail = Enne installimist küsitakse alati teie nõusolekut.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Keel
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Windowsi keel
+options.translations = Tõlked
+options.translations_detail = Parandage tekst või lisage keel.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Muuda tõlget: {language}
+options.add_language = Lisa keel…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Muu keel…
+options.report_error = Teata veast…
+options.send_translation = Saada minu tõlge…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Testitav tõlge: {file}
+options.trial_count = Tõlgitud tekstid: {count} / {total}. Vead: {errors}.
+# After the first ten errors
+options.trial_more = Muud vead: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Testitavad tõlked
+options.trials_detail = Valige üks keelte loendist.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Keele lisamine
+new_language.name = Keele nimi
+new_language.code = Kood
+new_language.help = Kirjutage nimi nii, nagu see selles keeles on. Koodis on kaks või kolm tähte, näiteks eo esperanto jaoks. Riigi variandi jaoks: fr-ca.
+new_language.invalid_name = Sisestage keele nimi.
+new_language.invalid_code = Sisestage kahe- või kolmetäheline kood, näiteks eo, või riigi variant, näiteks fr-ca.
+new_language.exists = See keel on juba keelte loendis.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Rida {line}, {name}: {error}
+translation.line = Rida {line}: {error}
+translation.unreadable = faili ei saa lugeda või see on liiga suur
+translation.encoding = salvestage fail UTF-8-vormingus
+translation.format = rida peab olema kujul „nimi = tekst“
+translation.empty = tühi tekst
+translation.duplicate = seda nime on eespool juba kasutatud
+translation.unknown = tundmatu nimi
+translation.braces = looksulgudes sõnad erinevad ingliskeelse teksti omadest
+translation.too_long = liiga pikk tekst, kuni {maximum} märki
+translation.comma = koma pole nupus lubatud
+options.advanced = Täpsemad valikud
+options.drag_image = Kohanda pildi suurust, kui lohistad kahe erineva skaalaga ekraani vahel
+options.drag_image_detail = Lülitage see valik välja, kui pilt ei järgi hiirt korralikult.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Jagage aknaid, hiirt, klaviatuuri ja lõikelauda oma arvutite vahel ning pukseerige ühest teise.\nVersiooni kuupäev: {date}, protokoll {number}.
+about.date = {date} kell {time}
+about.date_unknown = teadmata kuupäev
+about.license = MIT-litsents
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Vaba tarkvara, pakutakse ilma garantiita.
+about.licenses_failed = Litsentse ei saa kuvada.
+about.third_party = Muude tootjate tarkvara
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Litsents: {license}.\nAutorid: {authors}
+about.installed = Installitud versioon: {driver}
+about.website = {program}: veebisait
+component.sudovda = Virtuaalekraanide draiver
+component.nefcon = Draiveri installimine
+component.lz4 = Edastatavate piltide tihendamine
+component.monocypher = Arvutitevahelise andmevahetuse krüptimine
+component.inno_setup = Programmi installimine
+license.mit = MIT
+license.mit_or_cc0 = MIT või CC0 (avalik omand)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause või CC0 (avalik omand)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA puudub
+driver.status = {driver} {version}, {status}
+driver.status_unknown = olek teadmata
+driver.error = tõrge (kood {code})
+driver.running = töötab
+driver.stopped = peatatud
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Kontrollitud üksused
+diagnostics.checking = Kontrollimine…
+diagnostics.reactivating = Uuesti sisselülitamine…
+diagnostics.this_computer_only = Kehtib ainult selle arvuti kohta.
+diagnostics.copied = Diagnostika on kopeeritud.
+diagnostics.copy_failed = Kopeerimine nurjus. Proovige uuesti.
+diagnostics.all_good = Kõik on korras
+diagnostics.problems = Leitud probleemid: {count}
+diagnostics.to_check = Kontrollitavad üksused: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnostika: {app} {version}, arvuti {computer}, {date} kell {time}
+
+# Items checked
+check.service = Windowsi teenus
+check.sharing = Jagamine
+check.keyboard = Klaviatuur lukustuskuval
+check.drag_and_drop = Pukseerimine
+check.screens = Ekraanide jagamine
+check.taskbars = Tegumiriba
+check.connection = Ühendus
+check.versions = Versioonid
+check.other_programs = Muud jagamisprogrammid
+check.windows = Windowsi versioon
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = kontrollimata
+finding.running = töötab
+finding.paused = ajutiselt peatatud
+finding.stopped = peatatud
+finding.not_installed = pole installitud
+finding.starting_or_stopping = käivitumine või peatumine
+finding.sharing_answers = töötab, vastab
+finding.stuck = hangunud juba {seconds} s
+finding.sharing_silent = olemas, kuid ei vasta
+finding.other_version = pole sama versioon mis sellel ikoonil
+finding.missing = puudub
+finding.missing_like_service = puudub, nagu ka teenus
+finding.answers_in = vastab {milliseconds} ms jooksul
+finding.program_frozen = programm on hangunud, ei vasta
+finding.program_missing = programm puudub
+finding.drag_frozen = programm on hangunud
+finding.drag_admin_frozen = administraatoriakende programm on hangunud
+finding.drag_stopped = programm on peatatud, taaskäivitub {seconds} s pärast
+finding.drag_admin_stopped = administraatoriakende programm on peatatud, taaskäivitub {seconds} s pärast
+finding.starting = käivitumine
+finding.answers = vastab
+finding.not_in_use = praegu ei kasutata
+finding.driver_failed = virtuaalekraanide draiver ei tööta
+finding.driver_disabled = virtuaalekraanide draiver on välja lülitatud
+finding.reactivating = uuesti sisselülitamine
+finding.reactivation_failed = uuesti sisselülitamine nurjus
+# {found} screens out of {expected}
+finding.screens_starting = loomine, {found} / {expected}
+finding.screens_missing = ainult {found} / {expected}
+finding.screens_good = {found} / {expected}, draiver töötab normaalselt
+finding.taskbars_match = sama mis arvutis {computer}
+finding.taskbars_size = teise suurusega kui arvutis {computer}
+finding.taskbars_edge = ekraani teises servas kui arvutis {computer}
+finding.taskbars_screens = ei ole nähtav samadel ekraanidel kui arvutis {computer}
+finding.taskbars_compensated = {finding} (erinevus tasandatud)
+finding.versions_unknown = selguvad pärast ühendumist
+finding.compatible = ühilduvad (protokoll {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = ei ühildu (protokoll {other_protocol} arvutis {computer}, {this_protocol} selles arvutis)
+finding.no_computer = ühtegi arvutit pole ühendatud
+finding.no_program = ükski ei tööta
+finding.programs_running = töötavad: {programs}
+finding.waiting_for_connection = ühenduse ootamine
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, pole programmiga {app} proovitud
+
+# What to do
+advice.restart_or_reinstall = Taaskäivitage Windows. Kui probleem püsib, installige {app} uuesti.
+advice.restart = Taaskäivitage Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Klõpsake lehel Arvutid nuppu „Jätka“.
+advice.reinstall = Installige {app} uuesti.
+advice.one_minute = Kontrollige uuesti minuti pärast.
+advice.few_seconds = Kontrollige uuesti mõne sekundi pärast.
+advice.pause_then_resume = Kui probleem püsib, peatage jagamine ajutiselt ja jätkake seda siis.
+advice.sign_in_again = Logige Windowsist välja ja seejärel uuesti sisse.
+advice.restarting_one_minute = See taaskäivitub ise. Kontrollige uuesti minuti pärast.
+advice.restarting_few_seconds = See taaskäivitub ise. Kontrollige uuesti mõne sekundi pärast.
+advice.local_keyboard = Seni sisestage oma Windowsi PIN-kood või parool selle arvuti klaviatuurilt.
+advice.drag_frozen = Pukseerimine enam ei tööta. Peatage jagamine ajutiselt ja jätkake seda siis.
+advice.drag_coming_back = Pukseerimine töötab mõne sekundi pärast uuesti.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Ekraanide uuesti jagamiseks klõpsake nuppu „Lülita uuesti sisse“.
+advice.screens_coming_back = Neid taastatakse. Kontrollige uuesti mõne sekundi pärast.
+advice.taskbars = Maksimeeritud aknad ei pruugi hästi sobituda. Seadistage tegumiriba Windowsis igas arvutis ühtemoodi.
+# "Computers": the text of page.computers
+advice.choose = Valige arvuti lehel Arvutid.
+advice.check_network = Kontrollige võrku ja seda, et arvuti {computer} poleks unerežiimis.
+advice.check_computer = Kontrollige, et arvuti {computer} oleks sisse lülitatud ja samas võrgus ning et jagamine poleks seal ajutiselt peatatud.
+advice.quit_programs = Võimalikud konfliktid: sulgege {programs}.
+advice.windows_untested = Mõned funktsioonid võivad puududa või halvasti töötada.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Programmi {app} versioon {installed} on juba installitud. See on uuem kui käesolev ({package}), midagi ei muudetud.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Programmi {app} pole Windows 10-ga proovitud. Mõned funktsioonid võivad puududa või halvasti töötada.\nKas installida ikkagi?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Installimine ei ole lõpetatud. Taaskäivitage Windows ja proovige uuesti.\nKui see kordub, vaadake üksikasju kaustast {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Programmi {app} ikoon on kella juures. Installige {app} ka oma teistesse arvutitesse.
+setup.open_computers = Vali arvuti, millega jagada
+# Uninstalling: a Yes / No question
+setup.keep = Kas säilitada teie sätted ja lubatud arvutite loend?\nNeid kasutatakse, kui installite {app} uuesti.
+setup.leftovers = Mõnda faili ei saanud kustutada. Taaskäivitage Windows ja kustutage seejärel kaust {folder}

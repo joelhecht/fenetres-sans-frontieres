@@ -1,0 +1,627 @@
+# Texts shown by the program, in Greek: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Ελληνικά
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Άκυρο
+button.close = Κλείσιμο
+button.retry = Νέα προσπάθεια
+# After a failed connection: stop trying
+button.give_up = Εγκατάλειψη
+# Pause sharing, then resume it
+button.pause = Παύση
+button.resume = Συνέχιση
+button.connect = Σύνδεση
+# Allow a blocked computer again
+button.unblock = Κατάργηση αποκλεισμού
+# Remove the permission given to a computer
+button.forget = Διαγραφή άδειας
+button.forget_ask = Διαγραφή άδειας…
+button.remove = Κατάργηση από τη λίστα
+# Opens the "Add a computer" window
+button.add_ask = Προσθήκη…
+button.add_to_list = Προσθήκη στη λίστα
+# Position of the other computer relative to this one
+button.left = Αριστερά
+button.right = Δεξιά
+button.apply = Εφαρμογή
+button.display_settings = Άνοιγμα ρυθμίσεων οθόνης
+# Opens the question asked before installing a version
+button.install_ask = Εγκατάσταση…
+button.install = Εγκατάσταση
+button.skip_version = Παράλειψη αυτής της έκδοσης
+button.later = Αργότερα
+button.search = Έλεγχος τώρα
+button.licenses = Προβολή αδειών χρήσης
+button.check_again = Νέος έλεγχος
+button.copy = Αντιγραφή
+button.open_log = Άνοιγμα αρχείου καταγραφής
+# Turn the disabled display driver back on
+button.reactivate = Επανενεργοποίηση
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Άνοιγμα φακέλου
+# Read this file again after changing it
+button.reload = Επαναφόρτωση
+# Opens a menu: edit a translation, add a language…
+button.contribute = Συνεισφορά…
+# Start a translation: "Add a language" window
+button.create_file = Δημιουργία αρχείου
+# Both computers show the same code
+button.code_matches = Οι κωδικοί είναι ίδιοι
+button.refuse = Απόρριψη
+
+# State of a switch, written next to it
+switch.on = Ενεργό
+switch.off = Ανενεργό
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = επιλεγμένο
+narrator.more_actions = Περισσότερες ενέργειες
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Πιθανές διενέξεις με {programs}
+
+menu.dashboard = Άνοιγμα πίνακα εργαλείων
+menu.install = Εγκατάσταση της έκδοσης {version}…
+menu.diagnostics = Διαγνωστικά
+menu.about = Πληροφορίες
+menu.hide = Απόκρυψη αυτού του εικονιδίου
+
+status.starting = εκκίνηση…
+status.paused = σε παύση
+status.stopped = διακόπηκε
+status.incomplete = ελλιπής εγκατάσταση
+status.changing = μια στιγμή…
+status.searching = αναζήτηση για {computer}…
+status.none = κανένας συνδεδεμένος υπολογιστής
+status.connecting = σύνδεση με {computer}…
+# Both computers show a code, which the user must compare
+status.code = κωδικός για σύγκριση με {computer}
+# {time}: 21:44
+status.connected = συνδεδεμένος με {computer} από τις {time}
+status.connected_without_screens = συνδεδεμένος με {computer}, αλλά δεν είναι δυνατή η κοινή χρήση οθονών
+status.updating = ενημέρωση στην έκδοση {version}…
+status.lost = η σύνδεση με {computer} χάθηκε, νέα προσπάθεια…
+status.test_mode = δοκιμαστική λειτουργία από τις {time}
+status.disconnected = {computer}: αποσυνδέθηκε
+status.waiting_for_other = {computer}: περιμένει άλλον υπολογιστή
+# {available}: names of other computers, separated by commas
+status.not_found = {computer}: δεν βρέθηκε· διαθέσιμοι: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer}: συνδεδεμένος με {other_computer}
+status.accept_update_there = αποδεχτείτε την ενημέρωση σε {computer}
+status.too_old_there = πολύ παλιά έκδοση σε {computer}
+status.update_needed = απαιτείται ενημέρωση για σύνδεση με {computer}
+status.too_old_here = πολύ παλιά έκδοση για σύνδεση με {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = PC χωρίς όνομα
+# At the start of a sentence
+computer.other_capitalized = PC χωρίς όνομα
+computer.unknown = PC χωρίς όνομα
+computer.this_one = αυτόν τον υπολογιστή
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Ο υπολογιστής {computer} είναι ήδη συνδεδεμένος με {other_computer}. Κάντε κλικ για να επιλέξετε άλλον υπολογιστή.
+notice.not_found = Ο υπολογιστής {computer} δεν βρέθηκε. Κάντε κλικ για να επιλέξετε άλλον υπολογιστή.
+notice.version_needed = Για σύνδεση με {computer} απαιτείται η έκδοση {version}.
+# Follows the previous one
+notice.install = Κάντε κλικ για να την εγκαταστήσετε.
+notice.screens_failed = Δεν είναι πλέον δυνατή η κοινή χρήση οθονών. Κάντε επανεκκίνηση των Windows για να διορθωθεί το πρόβλημα.
+notice.conflicts = Πιθανές διενέξεις με {programs}. Κάντε κλικ για να δείτε τι πρέπει να κάνετε.
+
+# Result of an update
+result.installed = Η έκδοση {version} εγκαταστάθηκε.
+result.kept = Η ενημέρωση απέτυχε. Διατηρήθηκε η έκδοση {version}.
+result.old_kept = Η ενημέρωση απέτυχε. Διατηρήθηκε η προηγούμενη έκδοση.
+result.failed = Η ενημέρωση απέτυχε. Εγκαταστήστε ξανά το {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Ο υπολογιστής {computer} έχει πολύ παλιά έκδοση για να συνδεθεί.
+versions.too_old_here = Αυτός ο υπολογιστής έχει πολύ παλιά έκδοση για να συνδεθεί με {computer}.
+versions.accept_there = Αποδεχτείτε την ενημέρωση στον υπολογιστή {computer}.
+versions.update_from_dashboard = Ενημερώστε τον από τον πίνακα εργαλείων του {app}.
+versions.updating = Η ενημέρωση βρίσκεται σε εξέλιξη.
+versions.install_there = Εγκαταστήστε την ίδια έκδοση στον υπολογιστή {computer}.
+versions.install_here = Εγκαταστήστε σε αυτόν τον υπολογιστή την ίδια έκδοση με τον υπολογιστή {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Το «{file}» δεν αποθηκεύτηκε στον υπολογιστή {computer}. Ένα αντίγραφο διατηρήθηκε σε αυτόν τον υπολογιστή. Κάντε κλικ για να το δείτε. Αιτία: {reason}.
+files.not_renamed = Το «{file}» δεν μετονομάστηκε στον υπολογιστή {computer}: {reason}.
+files.not_deleted = Το «{file}» δεν διαγράφηκε από τον υπολογιστή {computer}: {reason}.
+files.several_not_done = Αλλαγές που δεν έγιναν στον υπολογιστή {computer}: {count}. Η τελευταία, στο «{file}»: {reason}.
+reason.modified = άλλαξε στο μεταξύ
+reason.not_writable = το αρχείο προστατεύεται ή είναι ήδη ανοιχτό ή ο δίσκος είναι γεμάτος
+reason.connection_lost = η σύνδεση διακόπηκε κατά την αποστολή
+reason.name_taken = ένα άλλο αρχείο έχει ήδη αυτό το όνομα
+reason.folder_not_empty = αυτός ο φάκελος περιέχει άλλα αρχεία
+reason.unknown = άγνωστη αιτία
+
+# Session over, files left on this computer
+files.one_left = Ένα αρχείο δεν αντιγράφηκε στον υπολογιστή {computer}. Κάντε κλικ για να το δείτε.
+files.several_left = Αρχεία που δεν αντιγράφηκαν στον υπολογιστή {computer}: {count}. Κάντε κλικ για να τα δείτε.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Δεν είναι δυνατή η αντιγραφή ολόκληρης μονάδας δίσκου. Επιλέξτε τα αρχεία που περιέχει.
+copy.protected_folder = Ο φάκελος «{path}» προστατεύεται. Επιλέξτε τα αρχεία που περιέχει.
+copy.too_many_files = Το «{path}» περιέχει πάρα πολλά αρχεία (έως 65.536). Αντιγράψτε το σε περισσότερα βήματα.
+copy.unknown_reason = Το «{path}» δεν μπορεί να αντιγραφεί στον υπολογιστή {computer}: άγνωστη αιτία.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} και {last}
+conflicts.running = Άλλα προγράμματα κοινής χρήσης ποντικιού και πληκτρολογίου: {programs}.
+conflicts.explanation = Όταν χρησιμοποιούνται μαζί, μπορεί να δημιουργούν προβλήματα μεταξύ τους: κολλημένο ποντίκι, διπλά γράμματα…\n\nΓια να το αποφύγετε:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: απενεργοποιήστε αυτή τη λειτουργική μονάδα στο PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: κλείστε το και καταργήστε το από την εκκίνηση των Windows.
+conflicts.solved = Το πρόβλημα λύθηκε: δεν υπάρχουν πλέον πιθανές διενέξεις με άλλο πρόγραμμα.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Σύνδεση με {computer}: κωδικός {code}
+approval.title_done = Σύνδεση με {computer}
+approval.question = Κοινή χρήση οθονών, ποντικιού και πληκτρολογίου με {computer};
+approval.instruction = Αποδεχτείτε μόνο αν ο υπολογιστής {computer} εμφανίζει τον ίδιο κωδικό.
+# Check box
+approval.block = Αποκλεισμός του υπολογιστή {computer} αν απορρίψω
+# {seconds}: 25
+approval.countdown = Αυτόματη απόρριψη σε {seconds} δ.
+approval.waiting = Αναμονή για {computer}…
+approval.accept_there = Αποδεχτείτε τον κωδικό και στον υπολογιστή {computer}.
+approval.refused = Ο υπολογιστής {computer} απέρριψε τη σύνδεση
+approval.connection_lost = Η σύνδεση με {computer} διακόπηκε
+approval.try_again = Για να προσπαθήσετε ξανά, ανοίξτε τον πίνακα εργαλείων του {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Σύνδεση — {app}
+connecting.to_computer = Σύνδεση με {computer}…
+connecting.searching = Αναζήτηση του υπολογιστή…
+connecting.in_progress = Σύνδεση σε εξέλιξη…
+# {computer}: the one still connected
+connecting.still_connected = Παραμένετε συνδεδεμένοι με {computer} κατά την αναζήτηση.
+# Time left
+connecting.time_left = {seconds} δ.
+connecting.failed = Δεν είναι δυνατή η σύνδεση με {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = Η «Εγκατάλειψη» σάς συνδέει ξανά με {computer}.
+connecting.stays_connected = Είστε ακόμα συνδεδεμένοι με {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = Ο υπολογιστής {computer} είναι σε παύση. Κάντε πρώτα κλικ στο «Συνέχιση» στον πίνακα εργαλείων του {app}.
+connecting.sharing_paused_there = Η κοινή χρήση είναι σε παύση στον υπολογιστή {computer}.
+connecting.busy = Ο υπολογιστής {computer} είναι ήδη συνδεδεμένος με {other_computer}.
+connecting.refused = Ο υπολογιστής {computer} απέρριψε τη σύνδεση.
+connecting.connection_lost = Η σύνδεση διακόπηκε.
+connecting.not_accepted_here = Το αίτημα δεν έγινε δεκτό σε αυτόν τον υπολογιστή.
+connecting.waiting_for_other = Ο υπολογιστής {computer} περιμένει άλλον υπολογιστή.
+connecting.no_answer = Ο υπολογιστής {computer} δεν ανταποκρίνεται. Ελέγξτε ότι είναι ενεργοποιημένος και στο ίδιο δίκτυο.
+connecting.settings_not_saved = Δεν είναι δυνατή η αποθήκευση των ρυθμίσεων.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Ενημέρωση — {app}
+update.question = Εγκατάσταση της έκδοσης {version};
+update.explanation = Παρέχεται από τον υπολογιστή {computer}. Η κοινή χρήση θα διακοπεί για περίπου ένα λεπτό. Οι ρυθμίσεις σας θα διατηρηθούν.
+update.explanation_website = Προέρχεται από τον επίσημο ιστότοπο. Η κοινή χρήση θα διακοπεί για περίπου ένα λεπτό. Οι ρυθμίσεις σας θα διατηρηθούν.
+update.no_longer_available = Αυτή η έκδοση δεν είναι πλέον διαθέσιμη.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Προσθήκη υπολογιστή
+add.name = Όνομα ή διεύθυνση του υπολογιστή
+add.port = Θύρα (προαιρετικά)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Για παράδειγμα, GRAFEIO ή 192.168.1.24. Η διεύθυνση και η θύρα του εμφανίζονται στο επάνω μέρος της σελίδας «Υπολογιστές» του.
+add.invalid_name = Πληκτρολογήστε ένα έγκυρο όνομα ή διεύθυνση, χωρίς κενά.
+add.invalid_port = Η θύρα πρέπει να είναι από 1024 έως 65535 ή να μείνει κενή.
+add.will_disconnect = Αν ο υπολογιστής ανταποκριθεί, θα αποσυνδεθείτε από {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — η σύνδεση χάθηκε
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Πρόσφατα
+list.frequent = Συχνά
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = Το «{file}» δεν είναι διαθέσιμο. Ίσως έχει μετακινηθεί, μετονομαστεί ή διαγραφεί. Να καταργηθεί από τη λίστα;
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Πίνακας εργαλείων
+dashboard.action_failed = Η ενέργεια απέτυχε. Προσπαθήστε ξανά.
+dashboard.setting_unavailable = Η ρύθμιση δεν είναι διαθέσιμη αυτή τη στιγμή.
+
+page.computers = Υπολογιστές
+page.layout = Διάταξη
+page.updates = Ενημερώσεις
+page.diagnostics = Διαγνωστικά
+page.options = Επιλογές
+page.about = Πληροφορίες
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Ελλιπής εγκατάσταση
+connection.reinstall = Εγκαταστήστε ξανά το {app}.
+connection.paused = Κοινή χρήση σε παύση
+# "Resume": the text of button.resume
+connection.resume = Κάντε κλικ στο «Συνέχιση» για να συνδεθείτε ξανά.
+connection.stopped = Η κοινή χρήση διακόπηκε
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Ανοίξτε τη σελίδα «Διαγνωστικά».
+connection.starting = Εκκίνηση…
+connection.connected = Συνδεδεμένος με {computer}
+connection.without_screens = Δεν είναι δυνατή η κοινή χρήση οθονών. Ανοίξτε τη σελίδα «Διαγνωστικά».
+connection.since = Από τις {time}.
+connection.none = Κανένας συνδεδεμένος υπολογιστής
+connection.choose = Επιλέξτε έναν παρακάτω.
+connection.check_computer = Ελέγξτε ότι είναι ενεργοποιημένος και στο ίδιο δίκτυο.
+connection.compare_codes = Αποδεχτείτε μόνο αν οι δύο κωδικοί είναι ίδιοι.
+# "Updates": the text of page.updates
+connection.see_updates = Ανοίξτε τη σελίδα «Ενημερώσεις».
+
+# Titles of the parts of the page
+computers.allowed = Επιτρεπόμενοι υπολογιστές
+computers.blocked_title = Αποκλεισμένοι υπολογιστές
+computers.add = Προσθήκη υπολογιστή
+
+computers.this_one = Αυτός ο υπολογιστής
+computers.this_one_named = Αυτός ο υπολογιστής: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Διεύθυνση {address}, θύρα {port}. Πληκτρολογήστε τις σε άλλον υπολογιστή, αν δεν βρίσκει αυτόν.
+computers.port = Θύρα {port}. Πληκτρολογήστε την σε άλλον υπολογιστή, αν δεν βρίσκει αυτόν.
+
+# Below the name of a computer
+computers.searching = Αναζήτηση…
+# {date}: 28/12/2026
+computers.not_found = Δεν βρέθηκε. Επιτρέπεται από {date}.
+computers.paused = Σε παύση.
+computers.blocked = Αποκλεισμένος από {date}.
+computers.never_connected = Δεν έχει συνδεθεί ποτέ.
+computers.never_connected_port = Δεν έχει συνδεθεί ποτέ (θύρα {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Συνδεδεμένος
+state.available = Διαθέσιμος
+state.busy = Συνδεδεμένος με {other_computer}
+state.sharing_paused = Η κοινή χρήση είναι σε παύση στον υπολογιστή {computer}
+computers.state = {state}.
+computers.state_version = {state}, έκδοση {version}.
+computers.state_older = {state}, παλαιότερη έκδοση.
+computers.state_newer = {state}, νεότερη έκδοση.
+
+# No computer allowed yet
+computers.first = Εγκαταστήστε το {app} σε άλλον υπολογιστή για να μπορείτε να κάνετε κοινή χρήση οθονών
+computers.first_detail = Στη συνέχεια θα εμφανιστεί παρακάτω.
+computers.not_listed = Δεν είναι στη λίστα;
+computers.not_listed_detail = Προσθέστε τον με το όνομα ή τη διεύθυνσή του.
+computers.list_unavailable = Η λίστα δεν είναι διαθέσιμη αυτή τη στιγμή
+
+# Questions asked before acting
+question.connect = Σύνδεση με {computer};
+# {other_computer}: the computer connected right now
+question.connect_detail = Αν ο υπολογιστής {computer} ανταποκριθεί, θα αποσυνδεθείτε από {other_computer}.
+question.unblock = Κατάργηση αποκλεισμού του υπολογιστή {computer};
+question.unblock_detail = Θα μπορεί να ζητήσει ξανά άδεια κοινής χρήσης.
+question.pause = Παύση του υπολογιστή {computer};
+# "Resume": the text of button.resume
+question.pause_detail = Θα είναι αποσυνδεδεμένος μέχρι να κάνετε κλικ στο «Συνέχιση».
+question.forget = Διαγραφή της άδειας του υπολογιστή {computer};
+question.forget_detail = Η άδεια κοινής χρήσης θα πρέπει να δοθεί ξανά.
+question.forget_connected = Θα αποσυνδεθεί. Η άδεια κοινής χρήσης θα πρέπει να δοθεί ξανά.
+question.pause_sharing = Παύση της κοινής χρήσης;
+question.pause_sharing_detail = Ο υπολογιστής {computer} θα αποσυνδεθεί.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Οθόνες, από αριστερά προς τα δεξιά: {screens}
+layout.other_screen = {number} του υπολογιστή {computer}
+layout.position = Θέση του υπολογιστή {computer}
+layout.position_other = Θέση άλλου υπολογιστή
+layout.custom = Προσαρμοσμένη θέση, ορισμένη στα Windows. Η επιλογή πλευράς θα την αντικαταστήσει.
+layout.unknown = Συνδεθείτε για να δείτε την τρέχουσα θέση του.
+layout.centered = Κεντραρισμένος κατακόρυφα.
+layout.apply = Εφαρμογή αυτής της θέσης;
+layout.stays_connected = Η σύνδεση δεν θα διακοπεί.
+layout.next_connection = Θα χρησιμοποιηθεί στην επόμενη σύνδεση.
+layout.precise = Ακριβής θέση
+layout.precise_detail = Για να τοποθετήσετε τον υπολογιστή {computer} ψηλότερα, χαμηλότερα ή ανάμεσα σε δύο οθόνες, χρησιμοποιήστε τις ρυθμίσεις των Windows.
+layout.precise_later = Διαθέσιμη στις ρυθμίσεις των Windows μετά τη σύνδεση.
+layout.failed = Δεν είναι δυνατή η μετακίνηση των οθονών.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Έκδοση {version}
+updates.installing = Εγκατάσταση της έκδοσης {version}…
+updates.interruption = Η κοινή χρήση διακόπτεται για περίπου ένα λεπτό.
+updates.available = Η έκδοση {version} είναι διαθέσιμη
+updates.needed = Απαιτείται για σύνδεση με {computer}.
+updates.current_version = Έχετε την {version}.
+updates.newer_there = Ο υπολογιστής {computer} έχει νεότερη έκδοση
+updates.outdated_there = Ο υπολογιστής {computer} δεν είναι ενημερωμένος
+updates.same_version = Οι υπολογιστές σας έχουν την ίδια έκδοση
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} σε {this_computer} και {computer}.
+updates.install_here = Εγκαταστήστε την ίδια έκδοση σε αυτόν τον υπολογιστή.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Όταν ένας επιτρεπόμενος υπολογιστής έχει νεότερη έκδοση
+updates.automatic = Αυτόματη εγκατάσταση
+updates.automatic_detail = Όταν ο υπολογιστής είναι αδρανής ή αμέσως, αν απαιτείται για τη σύνδεση.
+updates.website_section = Επίσημος ιστότοπος
+updates.search = Έλεγχος για νέα έκδοση
+updates.checking = Αναζήτηση…
+updates.up_to_date = Έχετε την πιο πρόσφατη έκδοση.
+updates.unreachable = Ο επίσημος ιστότοπος δεν αποκρίνεται. Δοκιμάστε ξανά αργότερα.
+updates.downloading = Λήψη: {percent}%
+updates.download_interrupted = Η λήψη διακόπηκε. Δοκιμάστε ξανά.
+updates.unverified = Δεν ήταν δυνατή η επαλήθευση της έκδοσης που βρέθηκε: δεν θα εγκατασταθεί.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Η έκδοση {version} απαιτεί τουλάχιστον {windows}.
+updates.weekly = Αυτόματος έλεγχος κάθε εβδομάδα
+updates.weekly_detail = Θα ερωτάστε πάντα πριν από κάθε εγκατάσταση.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Γλώσσα
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Γλώσσα των Windows
+options.translations = Μεταφράσεις
+options.translations_detail = Διορθώστε ένα κείμενο ή προσθέστε μια γλώσσα.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Επεξεργασία μετάφρασης: {language}
+options.add_language = Προσθήκη γλώσσας…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Άλλη γλώσσα…
+options.report_error = Αναφορά σφάλματος…
+options.send_translation = Αποστολή της μετάφρασής μου…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (δοκιμή)
+# {file}: file name, such as pl.txt
+options.trial = Μετάφραση υπό δοκιμή: {file}
+options.trial_count = Μεταφρασμένα κείμενα: {count} από {total}. Σφάλματα: {errors}.
+# After the first ten errors
+options.trial_more = Άλλα σφάλματα: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Μεταφράσεις για δοκιμή
+options.trials_detail = Επιλέξτε μία από τη λίστα γλωσσών.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Προσθήκη γλώσσας
+new_language.name = Όνομα της γλώσσας
+new_language.code = Κωδικός
+new_language.help = Γράψτε το όνομα όπως λέγεται σε αυτή τη γλώσσα. Ο κωδικός έχει δύο ή τρία γράμματα, όπως eo για την εσπεράντο. Για την παραλλαγή μιας χώρας: fr-ca.
+new_language.invalid_name = Εισαγάγετε το όνομα της γλώσσας.
+new_language.invalid_code = Εισαγάγετε κωδικό με δύο ή τρία γράμματα, όπως eo, ή την παραλλαγή μιας χώρας, όπως fr-ca.
+new_language.exists = Αυτή η γλώσσα υπάρχει ήδη στη λίστα γλωσσών.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Γραμμή {line}, {name}: {error}
+translation.line = Γραμμή {line}: {error}
+translation.unreadable = το αρχείο δεν διαβάζεται ή είναι πολύ μεγάλο
+translation.encoding = αποθηκεύστε το αρχείο σε μορφή UTF-8
+translation.format = η γραμμή πρέπει να έχει τη μορφή «όνομα = κείμενο»
+translation.empty = κενό κείμενο
+translation.duplicate = αυτό το όνομα χρησιμοποιείται ήδη παραπάνω
+translation.unknown = άγνωστο όνομα
+translation.braces = οι λέξεις σε άγκιστρα δεν είναι ίδιες με του αγγλικού κειμένου
+translation.too_long = πολύ μεγάλο κείμενο, έως {maximum} χαρακτήρες
+translation.comma = δεν επιτρέπεται κόμμα σε κουμπί
+options.advanced = Σύνθετες επιλογές
+options.drag_image = Προσαρμογή του μεγέθους της εικόνας κατά τη μεταφορά μεταξύ δύο οθονών με διαφορετική κλιμάκωση
+options.drag_image_detail = Απενεργοποιήστε αυτή την επιλογή αν η εικόνα δεν ακολουθεί σωστά το ποντίκι.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Κοινή χρήση παραθύρων, ποντικιού, πληκτρολογίου και προχείρου μεταξύ των υπολογιστών σας, με μεταφορά και απόθεση από τον έναν στον άλλον.\nΈκδοση: {date}, πρωτόκολλο {number}.
+about.date = {date} στις {time}
+about.date_unknown = άγνωστη ημερομηνία
+about.license = Άδεια χρήσης MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Ελεύθερο λογισμικό, παρέχεται χωρίς εγγύηση.
+about.licenses_failed = Δεν είναι δυνατή η εμφάνιση των αδειών χρήσης.
+about.third_party = Λογισμικό τρίτων
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Άδεια χρήσης {license}.\nΔημιουργία: {authors}
+about.installed = Εγκατεστημένη έκδοση: {driver}
+about.website = Ιστότοπος του {program}
+component.sudovda = Πρόγραμμα οδήγησης εικονικών οθονών
+component.nefcon = Εγκατάσταση του προγράμματος οδήγησης
+component.lz4 = Συμπίεση των εικόνων που μεταδίδονται
+component.monocypher = Κρυπτογράφηση της επικοινωνίας μεταξύ υπολογιστών
+component.inno_setup = Εγκατάσταση του προγράμματος
+license.mit = MIT
+license.mit_or_cc0 = MIT ή CC0 (κοινό κτήμα)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause ή CC0 (κοινό κτήμα)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = Το SudoVDA λείπει
+driver.status = {driver} {version}, {status}
+driver.status_unknown = άγνωστη κατάσταση
+driver.error = σφάλμα (κωδικός {code})
+driver.running = λειτουργεί
+driver.stopped = διακόπηκε
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Σημεία που ελέγχθηκαν
+diagnostics.checking = Έλεγχος σε εξέλιξη…
+diagnostics.reactivating = Επανενεργοποίηση…
+diagnostics.this_computer_only = Αφορά μόνο αυτόν τον υπολογιστή.
+diagnostics.copied = Τα διαγνωστικά αντιγράφηκαν.
+diagnostics.copy_failed = Η αντιγραφή απέτυχε. Προσπαθήστε ξανά.
+diagnostics.all_good = Όλα είναι εντάξει
+diagnostics.problems = Προβλήματα που βρέθηκαν: {count}
+diagnostics.to_check = Σημεία προς έλεγχο: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Διαγνωστικά του {app} {version}, υπολογιστής {computer}, {date} στις {time}
+
+# Items checked
+check.service = Υπηρεσία των Windows
+check.sharing = Κοινή χρήση
+check.keyboard = Πληκτρολόγιο στην οθόνη κλειδώματος
+check.drag_and_drop = Μεταφορά και απόθεση
+check.screens = Κοινή χρήση οθονών
+check.taskbars = Γραμμή εργασιών
+check.connection = Σύνδεση
+check.versions = Εκδόσεις
+check.other_programs = Άλλα προγράμματα κοινής χρήσης
+check.windows = Έκδοση των Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = δεν ελέγχθηκε
+finding.running = λειτουργεί
+finding.paused = σε παύση
+finding.stopped = διακόπηκε
+finding.not_installed = δεν έχει εγκατασταθεί
+finding.starting_or_stopping = εκκίνηση ή διακοπή σε εξέλιξη
+finding.sharing_answers = λειτουργεί, ανταποκρίνεται
+finding.stuck = έχει κολλήσει εδώ και {seconds} δ.
+finding.sharing_silent = υπάρχει, αλλά δεν ανταποκρίνεται
+finding.other_version = διαφορετική έκδοση από αυτό το εικονίδιο
+finding.missing = λείπει
+finding.missing_like_service = λείπει, όπως και η υπηρεσία
+finding.answers_in = ανταποκρίνεται σε {milliseconds} ms
+finding.program_frozen = το πρόγραμμα έχει κολλήσει και δεν ανταποκρίνεται
+finding.program_missing = το πρόγραμμα λείπει
+finding.drag_frozen = το πρόγραμμα έχει κολλήσει
+finding.drag_admin_frozen = το πρόγραμμα για παράθυρα διαχειριστή έχει κολλήσει
+finding.drag_stopped = το πρόγραμμα διακόπηκε, επανεκκίνηση σε {seconds} δ.
+finding.drag_admin_stopped = το πρόγραμμα για παράθυρα διαχειριστή διακόπηκε, επανεκκίνηση σε {seconds} δ.
+finding.starting = εκκίνηση
+finding.answers = ανταποκρίνεται
+finding.not_in_use = δεν χρησιμοποιείται αυτή τη στιγμή
+finding.driver_failed = το πρόγραμμα οδήγησης εικονικών οθονών δεν λειτουργεί
+finding.driver_disabled = το πρόγραμμα οδήγησης εικονικών οθονών είναι απενεργοποιημένο
+finding.reactivating = επανενεργοποίηση σε εξέλιξη
+finding.reactivation_failed = η επανενεργοποίηση απέτυχε
+# {found} screens out of {expected}
+finding.screens_starting = δημιουργία σε εξέλιξη, {found} από {expected}
+finding.screens_missing = μόνο {found} από {expected}
+finding.screens_good = {found} από {expected}, το πρόγραμμα οδήγησης λειτουργεί κανονικά
+finding.taskbars_match = ίδια με τον υπολογιστή {computer}
+finding.taskbars_size = διαφορετικό μέγεθος από τον υπολογιστή {computer}
+finding.taskbars_edge = σε διαφορετική πλευρά της οθόνης από τον υπολογιστή {computer}
+finding.taskbars_screens = δεν εμφανίζεται στις ίδιες οθόνες με τον υπολογιστή {computer}
+finding.taskbars_compensated = {finding} (η διαφορά αντισταθμίζεται)
+finding.versions_unknown = γνωστές μετά τη σύνδεση
+finding.compatible = συμβατές (πρωτόκολλο {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = μη συμβατές (πρωτόκολλο {other_protocol} σε {computer}, {this_protocol} σε αυτόν τον υπολογιστή)
+finding.no_computer = κανένας συνδεδεμένος υπολογιστής
+finding.no_program = κανένα δεν λειτουργεί
+finding.programs_running = σε λειτουργία: {programs}
+finding.waiting_for_connection = αναμονή για σύνδεση
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, δεν έχει δοκιμαστεί με το {app}
+
+# What to do
+advice.restart_or_reinstall = Κάντε επανεκκίνηση των Windows. Αν το πρόβλημα παραμένει, εγκαταστήστε ξανά το {app}.
+advice.restart = Κάντε επανεκκίνηση των Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Κάντε κλικ στο «Συνέχιση» στη σελίδα «Υπολογιστές».
+advice.reinstall = Εγκαταστήστε ξανά το {app}.
+advice.one_minute = Ελέγξτε ξανά σε ένα λεπτό.
+advice.few_seconds = Ελέγξτε ξανά σε λίγα δευτερόλεπτα.
+advice.pause_then_resume = Αν το πρόβλημα παραμένει, κάντε παύση της κοινής χρήσης και μετά συνεχίστε την.
+advice.sign_in_again = Αποσυνδεθείτε από τα Windows και μετά συνδεθείτε ξανά.
+advice.restarting_one_minute = Επανεκκινείται αυτόματα. Ελέγξτε ξανά σε ένα λεπτό.
+advice.restarting_few_seconds = Επανεκκινείται αυτόματα. Ελέγξτε ξανά σε λίγα δευτερόλεπτα.
+advice.local_keyboard = Στο μεταξύ, πληκτρολογήστε το PIN ή τον κωδικό πρόσβασης των Windows στο πληκτρολόγιο αυτού του υπολογιστή.
+advice.drag_frozen = Η μεταφορά και απόθεση δεν λειτουργεί πλέον. Κάντε παύση της κοινής χρήσης και μετά συνεχίστε την.
+advice.drag_coming_back = Η μεταφορά και απόθεση θα είναι ξανά διαθέσιμη σε λίγα δευτερόλεπτα.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Κάντε κλικ στο «Επανενεργοποίηση» για να μοιραστείτε ξανά τις οθόνες.
+advice.screens_coming_back = Αποκαθίστανται. Ελέγξτε ξανά σε λίγα δευτερόλεπτα.
+advice.taskbars = Τα μεγιστοποιημένα παράθυρα μπορεί να μην ταιριάζουν σωστά. Στα Windows, ρυθμίστε τη γραμμή εργασιών με τον ίδιο τρόπο σε κάθε υπολογιστή.
+# "Computers": the text of page.computers
+advice.choose = Επιλέξτε έναν υπολογιστή στη σελίδα «Υπολογιστές».
+advice.check_network = Ελέγξτε το δίκτυο και ότι ο υπολογιστής {computer} δεν είναι σε αναστολή λειτουργίας.
+advice.check_computer = Ελέγξτε ότι ο υπολογιστής {computer} είναι ενεργοποιημένος, στο ίδιο δίκτυο, και ότι η κοινή χρήση δεν είναι σε παύση εκεί.
+advice.quit_programs = Πιθανές διενέξεις: κλείστε τα {programs}.
+advice.windows_untested = Ορισμένες λειτουργίες μπορεί να λείπουν ή να μη λειτουργούν σωστά.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Η έκδοση {installed} του {app} είναι ήδη εγκατεστημένη. Είναι νεότερη από αυτήν ({package}) και δεν άλλαξε τίποτα.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Το {app} δεν έχει δοκιμαστεί με τα Windows 10. Ορισμένες λειτουργίες μπορεί να λείπουν ή να μη λειτουργούν σωστά.\nΝα εγκατασταθεί παρ' όλα αυτά;
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Η εγκατάσταση δεν ολοκληρώθηκε. Κάντε επανεκκίνηση των Windows και δοκιμάστε ξανά.\nΑν συμβεί ξανά, δείτε τις λεπτομέρειες στο {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Το εικονίδιο του {app} βρίσκεται δίπλα στο ρολόι. Εγκαταστήστε το {app} και στους άλλους υπολογιστές σας.
+setup.open_computers = Επιλογή υπολογιστή για κοινή χρήση
+# Uninstalling: a Yes / No question
+setup.keep = Να διατηρηθούν οι ρυθμίσεις σας και η λίστα των επιτρεπόμενων υπολογιστών;\nΘα χρησιμοποιηθούν αν εγκαταστήσετε ξανά το {app}.
+setup.leftovers = Ορισμένα αρχεία δεν ήταν δυνατό να διαγραφούν. Κάντε επανεκκίνηση των Windows και διαγράψτε τον φάκελο {folder}

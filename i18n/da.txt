@@ -1,0 +1,627 @@
+# Texts shown by the program, in Danish: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Dansk
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Annuller
+button.close = Luk
+button.retry = Prøv igen
+# After a failed connection: stop trying
+button.give_up = Opgiv
+# Pause sharing, then resume it
+button.pause = Sæt på pause
+button.resume = Genoptag
+button.connect = Opret forbindelse
+# Allow a blocked computer again
+button.unblock = Fjern blokering
+# Remove the permission given to a computer
+button.forget = Glem
+button.forget_ask = Glem…
+button.remove = Fjern fra listen
+# Opens the "Add a computer" window
+button.add_ask = Tilføj…
+button.add_to_list = Tilføj til listen
+# Position of the other computer relative to this one
+button.left = Til venstre
+button.right = Til højre
+button.apply = Anvend
+button.display_settings = Åbn skærmindstillinger
+# Opens the question asked before installing a version
+button.install_ask = Installer…
+button.install = Installer
+button.skip_version = Spring denne version over
+button.later = Senere
+button.search = Søg nu
+button.licenses = Vis licenser
+button.check_again = Kontrollér igen
+button.copy = Kopiér
+button.open_log = Åbn logfilen
+# Turn the disabled display driver back on
+button.reactivate = Slå til igen
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Åbn mappen
+# Read this file again after changing it
+button.reload = Genindlæs
+# Opens a menu: edit a translation, add a language…
+button.contribute = Bidrag…
+# Start a translation: "Add a language" window
+button.create_file = Opret filen
+# Both computers show the same code
+button.code_matches = Koderne er ens
+button.refuse = Afvis
+
+# State of a switch, written next to it
+switch.on = Til
+switch.off = Fra
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = valgt
+narrator.more_actions = Flere handlinger
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Mulige konflikter med {programs}
+
+menu.dashboard = Åbn oversigten
+menu.install = Installer version {version}…
+menu.diagnostics = Diagnosticering
+menu.about = Om
+menu.hide = Skjul dette ikon
+
+status.starting = starter…
+status.paused = på pause
+status.stopped = stoppet
+status.incomplete = ufuldstændig installation
+status.changing = et øjeblik…
+status.searching = søger efter {computer}…
+status.none = ingen computer tilsluttet
+status.connecting = opretter forbindelse til {computer}…
+# Both computers show a code, which the user must compare
+status.code = kode, der skal sammenlignes med {computer}
+# {time}: 21:44
+status.connected = forbundet til {computer} siden {time}
+status.connected_without_screens = forbundet til {computer}, men skærme kan ikke deles
+status.updating = opdaterer til version {version}…
+status.lost = forbindelsen til {computer} er afbrudt, prøver igen…
+status.test_mode = testtilstand siden {time}
+status.disconnected = {computer} har afbrudt forbindelsen
+status.waiting_for_other = {computer} venter på en anden computer
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} blev ikke fundet; tilgængelige: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} er forbundet til {other_computer}
+status.accept_update_there = opdatering skal accepteres på {computer}
+status.too_old_there = for gammel version på {computer}
+status.update_needed = opdatering kræves for at få forbindelse til {computer}
+status.too_old_here = for gammel version til at få forbindelse til {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = en anden computer
+# At the start of a sentence
+computer.other_capitalized = En anden computer
+computer.unknown = en ukendt computer
+computer.this_one = denne computer
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} er allerede forbundet til {other_computer}. Klik for at vælge en anden computer.
+notice.not_found = {computer} blev ikke fundet. Klik for at vælge en anden computer.
+notice.version_needed = Version {version} kræves for at få forbindelse til {computer}.
+# Follows the previous one
+notice.install = Klik for at installere den.
+notice.screens_failed = Skærme kan ikke længere deles. Genstart Windows for at løse problemet.
+notice.conflicts = Mulige konflikter med {programs}. Klik for at se, hvad du kan gøre.
+
+# Result of an update
+result.installed = Version {version} er installeret.
+result.kept = Opdateringen mislykkedes. Version {version} er bevaret.
+result.old_kept = Opdateringen mislykkedes. Den tidligere version er bevaret.
+result.failed = Opdateringen mislykkedes. Geninstaller {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Versionen på {computer} er for gammel til at oprette forbindelse.
+versions.too_old_here = Versionen på denne computer er for gammel til at oprette forbindelse til {computer}.
+versions.accept_there = Accepter opdateringen på {computer}.
+versions.update_from_dashboard = Opdater den fra oversigten i {app}.
+versions.updating = Opdateringen er i gang.
+versions.install_there = Installer den samme version på {computer}.
+versions.install_here = Installer den samme version på denne computer som på {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = "{file}" kunne ikke gemmes på {computer}. En kopi er bevaret på denne computer. Klik for at se den. Årsag: {reason}.
+files.not_renamed = "{file}" kunne ikke omdøbes på {computer}: {reason}.
+files.not_deleted = "{file}" kunne ikke slettes fra {computer}: {reason}.
+files.several_not_done = Ændringer, der ikke blev udført på {computer}: {count}. Den seneste, i "{file}": {reason}.
+reason.modified = filen er blevet ændret i mellemtiden
+reason.not_writable = filen er beskyttet eller allerede åben, eller disken er fuld
+reason.connection_lost = forbindelsen blev afbrudt under afsendelsen
+reason.name_taken = en anden fil har allerede dette navn
+reason.folder_not_empty = denne mappe indeholder andre filer
+reason.unknown = ukendt årsag
+
+# Session over, files left on this computer
+files.one_left = Én fil blev ikke kopieret til {computer}. Klik for at se den.
+files.several_left = Filer, der ikke blev kopieret til {computer}: {count}. Klik for at se dem.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Et helt drev kan ikke kopieres. Markér filerne i det.
+copy.protected_folder = Mappen "{path}" er beskyttet. Markér filerne i den.
+copy.too_many_files = "{path}" indeholder for mange filer (højst 65.536). Kopiér indholdet ad flere omgange.
+copy.unknown_reason = "{path}" kan ikke kopieres til {computer}: ukendt årsag.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} og {last}
+conflicts.running = Andre programmer, der deler mus og tastatur: {programs}.
+conflicts.explanation = Når de bruges sammen, kan de forstyrre hinanden: musen sidder fast, dobbelte bogstaver…\n\nSådan undgår du det:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: slå dette modul fra i PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: afslut programmet, og fjern det fra start af Windows.
+conflicts.solved = Problemet er løst: ingen mulige konflikter med et andet program længere.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Forbindelse til {computer}: kode {code}
+approval.title_done = Forbindelse til {computer}
+approval.question = Vil du dele skærme, mus og tastatur med {computer}?
+approval.instruction = Accepter kun, hvis {computer} viser den samme kode.
+# Check box
+approval.block = Bloker {computer}, hvis jeg afviser
+# {seconds}: 25
+approval.countdown = Afvises automatisk om {seconds} s
+approval.waiting = Venter på {computer}…
+approval.accept_there = Accepter også koden på {computer}.
+approval.refused = {computer} afviste forbindelsen
+approval.connection_lost = Forbindelsen til {computer} blev afbrudt
+approval.try_again = Åbn oversigten i {app} for at prøve igen.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Forbindelse — {app}
+connecting.to_computer = Opretter forbindelse til {computer}…
+connecting.searching = Søger efter computeren…
+connecting.in_progress = Opretter forbindelse…
+# {computer}: the one still connected
+connecting.still_connected = Du er fortsat forbundet til {computer} under søgningen.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Der kan ikke oprettes forbindelse til {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = "Opgiv" forbinder dig til {computer} igen.
+connecting.stays_connected = Du er stadig forbundet til {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} er på pause. Klik først på "Genoptag" i oversigten i {app}.
+connecting.sharing_paused_there = Deling er på pause på {computer}.
+connecting.busy = {computer} er allerede forbundet til {other_computer}.
+connecting.refused = {computer} afviste forbindelsen.
+connecting.connection_lost = Forbindelsen blev afbrudt.
+connecting.not_accepted_here = Anmodningen blev ikke accepteret på denne computer.
+connecting.waiting_for_other = {computer} venter på en anden computer.
+connecting.no_answer = {computer} svarer ikke. Kontrollér, at den er tændt og på det samme netværk.
+connecting.settings_not_saved = Indstillingerne kan ikke gemmes.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Opdatering — {app}
+update.question = Vil du installere version {version}?
+update.explanation = Den leveres af {computer}. Delingen afbrydes i cirka et minut. Dine indstillinger bevares.
+update.explanation_website = Den kommer fra det officielle websted. Delingen afbrydes i cirka et minut. Dine indstillinger bevares.
+update.no_longer_available = Denne version er ikke længere tilgængelig.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Tilføj en computer
+add.name = Computerens navn eller adresse
+add.port = Port (valgfri)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = For eksempel KONTOR eller 192.168.1.24. Adressen og porten vises øverst på siden Computere på den pågældende computer.
+add.invalid_name = Angiv et gyldigt navn eller en gyldig adresse uden mellemrum.
+add.invalid_port = Porten skal være mellem 1024 og 65535 eller være tom.
+add.will_disconnect = Hvis computeren svarer, afbrydes din forbindelse til {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — forbindelsen er afbrudt
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Seneste
+list.frequent = Ofte brugte
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = "{file}" er ikke tilgængelig. Filen er muligvis flyttet, omdøbt eller slettet. Vil du fjerne den fra listen?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Oversigt
+dashboard.action_failed = Handlingen mislykkedes. Prøv igen.
+dashboard.setting_unavailable = Indstillingen er ikke tilgængelig i øjeblikket.
+
+page.computers = Computere
+page.layout = Placering
+page.updates = Opdateringer
+page.diagnostics = Diagnosticering
+page.options = Indstillinger
+page.about = Om
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Ufuldstændig installation
+connection.reinstall = Geninstaller {app}.
+connection.paused = Deling er på pause
+# "Resume": the text of button.resume
+connection.resume = Klik på "Genoptag" for at oprette forbindelse igen.
+connection.stopped = Deling er stoppet
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Åbn siden Diagnosticering.
+connection.starting = Starter…
+connection.connected = Forbundet til {computer}
+connection.without_screens = Skærme kan ikke deles. Åbn siden Diagnosticering.
+connection.since = Siden {time}.
+connection.none = Ingen computer tilsluttet
+connection.choose = Vælg en nedenfor.
+connection.check_computer = Kontrollér, at den er tændt og på det samme netværk.
+connection.compare_codes = Accepter kun, hvis begge koder er ens.
+# "Updates": the text of page.updates
+connection.see_updates = Åbn siden Opdateringer.
+
+# Titles of the parts of the page
+computers.allowed = Tilladte computere
+computers.blocked_title = Blokerede computere
+computers.add = Tilføj en computer
+
+computers.this_one = Denne computer
+computers.this_one_named = Denne computer: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adresse {address}, port {port}. Angiv dem på en anden computer, hvis den ikke finder denne.
+computers.port = Port {port}. Angiv den på en anden computer, hvis den ikke finder denne.
+
+# Below the name of a computer
+computers.searching = Søger…
+# {date}: 28/12/2026
+computers.not_found = Ikke fundet. Tilladt den {date}.
+computers.paused = På pause.
+computers.blocked = Blokeret den {date}.
+computers.never_connected = Aldrig forbundet.
+computers.never_connected_port = Aldrig forbundet (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Forbundet
+state.available = Tilgængelig
+state.busy = Forbundet til {other_computer}
+state.sharing_paused = Deling er på pause på {computer}
+computers.state = {state}.
+computers.state_version = {state}, version {version}.
+computers.state_older = {state}, ældre version.
+computers.state_newer = {state}, nyere version.
+
+# No computer allowed yet
+computers.first = Installer {app} på en anden computer for at kunne dele skærme
+computers.first_detail = Den vises derefter nedenfor.
+computers.not_listed = Er den ikke på listen?
+computers.not_listed_detail = Tilføj den med navn eller adresse.
+computers.list_unavailable = Listen er ikke tilgængelig i øjeblikket
+
+# Questions asked before acting
+question.connect = Vil du oprette forbindelse til {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Hvis {computer} svarer, afbrydes din forbindelse til {other_computer}.
+question.unblock = Vil du fjerne blokeringen af {computer}?
+question.unblock_detail = Den kan derefter bede om tilladelse til at dele igen.
+question.pause = Vil du sætte {computer} på pause?
+# "Resume": the text of button.resume
+question.pause_detail = Forbindelsen er afbrudt, indtil du klikker på "Genoptag".
+question.forget = Vil du glemme {computer}?
+question.forget_detail = Tilladelsen til at dele skal så gives igen.
+question.forget_connected = Forbindelsen afbrydes. Tilladelsen til at dele skal så gives igen.
+question.pause_sharing = Vil du sætte delingen på pause?
+question.pause_sharing_detail = Forbindelsen til {computer} afbrydes.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Skærme, fra venstre til højre: {screens}
+layout.other_screen = {number} på {computer}
+layout.position = Placering af {computer}
+layout.position_other = Placering af en anden computer
+layout.custom = Brugerdefineret placering, angivet i Windows. Den erstattes, hvis du vælger en side.
+layout.unknown = Opret forbindelse for at se den aktuelle placering.
+layout.centered = Centreret lodret.
+layout.apply = Vil du anvende denne placering?
+layout.stays_connected = Forbindelsen afbrydes ikke.
+layout.next_connection = Den bruges ved den næste forbindelse.
+layout.precise = Præcis placering
+layout.precise_detail = Brug indstillingerne i Windows til at placere {computer} højere oppe, længere nede eller mellem to skærme.
+layout.precise_later = Findes i indstillingerne i Windows, når der er forbindelse.
+layout.failed = Skærmene kan ikke flyttes.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Version {version}
+updates.installing = Installerer version {version}…
+updates.interruption = Delingen afbrydes i cirka et minut.
+updates.available = Version {version} er tilgængelig
+updates.needed = Den kræves for at få forbindelse til {computer}.
+updates.current_version = Du har {version}.
+updates.newer_there = {computer} har en nyere version
+updates.outdated_there = {computer} er ikke opdateret
+updates.same_version = Dine computere har den samme version
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} på {this_computer} og {computer}.
+updates.install_here = Installer den samme version på denne computer.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Når en tilladt computer har en nyere version
+updates.automatic = Installer den automatisk
+updates.automatic_detail = Når computeren ikke er i brug, eller med det samme, hvis den kræves for at få forbindelse.
+updates.website_section = Officielt websted
+updates.search = Søg efter en ny version
+updates.checking = Søger…
+updates.up_to_date = Du har den nyeste version.
+updates.unreachable = Det officielle websted svarer ikke. Prøv igen senere.
+updates.downloading = Henter: {percent} %
+updates.download_interrupted = Overførslen blev afbrudt. Prøv igen.
+updates.unverified = Den fundne version kunne ikke kontrolleres: den bliver ikke installeret.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Version {version} kræver mindst {windows}.
+updates.weekly = Søg automatisk hver uge
+updates.weekly_detail = Du bliver altid spurgt, før noget installeres.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Sprog
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Sproget i Windows
+options.translations = Oversættelser
+options.translations_detail = Ret en tekst, eller tilføj et sprog.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Rediger oversættelsen: {language}
+options.add_language = Tilføj et sprog…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Andet sprog…
+options.report_error = Rapportér en fejl…
+options.send_translation = Send min oversættelse…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Oversættelse, der testes: {file}
+options.trial_count = Oversatte tekster: {count} af {total}. Fejl: {errors}.
+# After the first ten errors
+options.trial_more = Flere fejl: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Oversættelser, der kan testes
+options.trials_detail = Vælg en på listen over sprog.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Tilføj et sprog
+new_language.name = Sprogets navn
+new_language.code = Kode
+new_language.help = Skriv navnet, som det hedder på det sprog. Koden har to eller tre bogstaver, for eksempel eo for esperanto. For et lands variant: fr-ca.
+new_language.invalid_name = Angiv sprogets navn.
+new_language.invalid_code = Angiv en kode på to eller tre bogstaver, for eksempel eo, eller et lands variant, for eksempel fr-ca.
+new_language.exists = Sproget er allerede på listen over sprog.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Linje {line}, {name}: {error}
+translation.line = Linje {line}: {error}
+translation.unreadable = filen kan ikke læses eller er for stor
+translation.encoding = gem filen i UTF-8-format
+translation.format = linjen skal have formen "navn = tekst"
+translation.empty = tom tekst
+translation.duplicate = dette navn er allerede brugt ovenfor
+translation.unknown = ukendt navn
+translation.braces = ordene i krøllede parenteser er ikke dem fra den engelske tekst
+translation.too_long = teksten er for lang, højst {maximum} tegn
+translation.comma = komma er ikke tilladt i en knap
+options.advanced = Avancerede indstillinger
+options.drag_image = Tilpas billedets størrelse, når du trækker mellem to skærme med forskellig skalering
+options.drag_image_detail = Slå denne indstilling fra, hvis billedet ikke følger musen ordentligt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Del vinduer, mus, tastatur og udklipsholder mellem dine computere, og træk og slip fra den ene til den anden.\nVersion fra {date}, protokol {number}.
+about.date = {date} kl. {time}
+about.date_unknown = ukendt dato
+about.license = MIT-licens
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Fri software, leveres uden garanti.
+about.licenses_failed = Licenserne kan ikke vises.
+about.third_party = Software fra tredjepart
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licens: {license}.\nSkrevet af {authors}
+about.installed = Installeret version: {driver}
+about.website = Websted for {program}
+component.sudovda = Driver til virtuelle skærme
+component.nefcon = Installation af driveren
+component.lz4 = Komprimering af overførte billeder
+component.monocypher = Kryptering af udvekslinger mellem computere
+component.inno_setup = Installation af programmet
+license.mit = MIT
+license.mit_or_cc0 = MIT eller CC0 (offentligt domæne)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause eller CC0 (offentligt domæne)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA mangler
+driver.status = {driver} {version}, {status}
+driver.status_unknown = ukendt status
+driver.error = fejl (kode {code})
+driver.running = kører
+driver.stopped = stoppet
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Kontrollerede punkter
+diagnostics.checking = Kontrollerer…
+diagnostics.reactivating = Slår til igen…
+diagnostics.this_computer_only = Gælder kun denne computer.
+diagnostics.copied = Diagnosticeringen er kopieret.
+diagnostics.copy_failed = Der kan ikke kopieres. Prøv igen.
+diagnostics.all_good = Alt er i orden
+diagnostics.problems = Fundne problemer: {count}
+diagnostics.to_check = Punkter, der skal kontrolleres: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnosticering af {app} {version}, computer {computer}, den {date} kl. {time}
+
+# Items checked
+check.service = Windows-tjeneste
+check.sharing = Deling
+check.keyboard = Tastatur på låseskærmen
+check.drag_and_drop = Træk og slip
+check.screens = Skærmdeling
+check.taskbars = Proceslinje
+check.connection = Forbindelse
+check.versions = Versioner
+check.other_programs = Andre delingsprogrammer
+check.windows = Windows-version
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = ikke kontrolleret
+finding.running = kører
+finding.paused = på pause
+finding.stopped = stoppet
+finding.not_installed = ikke installeret
+finding.starting_or_stopping = starter eller stopper
+finding.sharing_answers = kører, svarer
+finding.stuck = har hængt i {seconds} s
+finding.sharing_silent = findes, men svarer ikke
+finding.other_version = ikke samme version som dette ikon
+finding.missing = mangler
+finding.missing_like_service = mangler, ligesom tjenesten
+finding.answers_in = svarer på {milliseconds} ms
+finding.program_frozen = programmet hænger, intet svar
+finding.program_missing = programmet mangler
+finding.drag_frozen = programmet hænger
+finding.drag_admin_frozen = programmet til administratorvinduer hænger
+finding.drag_stopped = programmet er stoppet, genstarter om {seconds} s
+finding.drag_admin_stopped = programmet til administratorvinduer er stoppet, genstarter om {seconds} s
+finding.starting = starter
+finding.answers = svarer
+finding.not_in_use = ikke i brug i øjeblikket
+finding.driver_failed = driveren til virtuelle skærme virker ikke
+finding.driver_disabled = driveren til virtuelle skærme er slået fra
+finding.reactivating = slås til igen
+finding.reactivation_failed = kunne ikke slås til igen
+# {found} screens out of {expected}
+finding.screens_starting = oprettes, {found} af {expected}
+finding.screens_missing = kun {found} af {expected}
+finding.screens_good = {found} af {expected}, driveren virker normalt
+finding.taskbars_match = som på {computer}
+finding.taskbars_size = ikke samme størrelse som på {computer}
+finding.taskbars_edge = ikke i samme side af skærmen som på {computer}
+finding.taskbars_screens = vises ikke på de samme skærme som på {computer}
+finding.taskbars_compensated = {finding} (forskellen udlignes)
+finding.versions_unknown = kendes, når der er forbindelse
+finding.compatible = kompatible (protokol {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = ikke kompatible (protokol {other_protocol} på {computer}, {this_protocol} på denne computer)
+finding.no_computer = ingen computer tilsluttet
+finding.no_program = ingen kører
+finding.programs_running = {programs} kører
+finding.waiting_for_connection = venter på en forbindelse
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, ikke afprøvet med {app}
+
+# What to do
+advice.restart_or_reinstall = Genstart Windows. Geninstaller {app}, hvis problemet fortsætter.
+advice.restart = Genstart Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Klik på "Genoptag" på siden Computere.
+advice.reinstall = Geninstaller {app}.
+advice.one_minute = Kontrollér igen om et minut.
+advice.few_seconds = Kontrollér igen om nogle sekunder.
+advice.pause_then_resume = Hvis problemet fortsætter, skal du sætte delingen på pause og derefter genoptage den.
+advice.sign_in_again = Log af Windows, og log derefter på igen.
+advice.restarting_one_minute = Den genstarter af sig selv. Kontrollér igen om et minut.
+advice.restarting_few_seconds = Den genstarter af sig selv. Kontrollér igen om nogle sekunder.
+advice.local_keyboard = Indtil da kan du angive din pinkode eller adgangskode til Windows på denne computers tastatur.
+advice.drag_frozen = Træk og slip virker ikke længere. Sæt delingen på pause, og genoptag den derefter.
+advice.drag_coming_back = Træk og slip virker igen om nogle sekunder.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Klik på "Slå til igen" for at dele skærme igen.
+advice.screens_coming_back = De er ved at blive gendannet. Kontrollér igen om nogle sekunder.
+advice.taskbars = Maksimerede vinduer passer måske ikke helt. Indstil proceslinjen i Windows på samme måde på hver computer.
+# "Computers": the text of page.computers
+advice.choose = Vælg en computer på siden Computere.
+advice.check_network = Kontrollér netværket, og at {computer} ikke er i slumretilstand.
+advice.check_computer = Kontrollér, at {computer} er tændt, er på det samme netværk, og at deling ikke er på pause på den.
+advice.quit_programs = Mulige konflikter: afslut {programs}.
+advice.windows_untested = Nogle funktioner kan mangle eller fungere dårligt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Version {installed} af {app} er allerede installeret. Den er nyere end denne ({package}), så intet er ændret.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} er ikke afprøvet med Windows 10. Nogle funktioner kan mangle eller fungere dårligt.\nVil du installere alligevel?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Installationen er ikke fuldført. Genstart Windows, og prøv igen.\nHvis det sker igen, findes detaljerne i {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Ikonet for {app} er ved uret. Installer også {app} på dine andre computere.
+setup.open_computers = Vælg en computer at dele med
+# Uninstalling: a Yes / No question
+setup.keep = Vil du beholde dine indstillinger og listen over tilladte computere?\nDe bruges, hvis du geninstallerer {app}.
+setup.leftovers = Nogle filer kunne ikke slettes. Genstart Windows, og slet derefter mappen {folder}

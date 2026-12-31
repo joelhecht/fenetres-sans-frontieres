@@ -1,0 +1,627 @@
+# Texts shown by the program, in Lithuanian: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Lietuvių
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Atšaukti
+button.close = Uždaryti
+button.retry = Bandyti dar kartą
+# After a failed connection: stop trying
+button.give_up = Nutraukti
+# Pause sharing, then resume it
+button.pause = Pristabdyti
+button.resume = Tęsti
+button.connect = Prisijungti
+# Allow a blocked computer again
+button.unblock = Atblokuoti
+# Remove the permission given to a computer
+button.forget = Pamiršti
+button.forget_ask = Pamiršti…
+button.remove = Pašalinti iš sąrašo
+# Opens the "Add a computer" window
+button.add_ask = Įtraukti…
+button.add_to_list = Įtraukti į sąrašą
+# Position of the other computer relative to this one
+button.left = Kairėje
+button.right = Dešinėje
+button.apply = Taikyti
+button.display_settings = Atidaryti ekrano parametrus
+# Opens the question asked before installing a version
+button.install_ask = Įdiegti…
+button.install = Įdiegti
+button.skip_version = Praleisti šią versiją
+button.later = Vėliau
+button.search = Ieškoti dabar
+button.licenses = Peržiūrėti licencijas
+button.check_again = Tikrinti dar kartą
+button.copy = Kopijuoti
+button.open_log = Atidaryti žurnalą
+# Turn the disabled display driver back on
+button.reactivate = Vėl įjungti
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Atidaryti aplanką
+# Read this file again after changing it
+button.reload = Įkelti iš naujo
+# Opens a menu: edit a translation, add a language…
+button.contribute = Prisidėti…
+# Start a translation: "Add a language" window
+button.create_file = Kurti failą
+# Both computers show the same code
+button.code_matches = Kodai sutampa
+button.refuse = Atmesti
+
+# State of a switch, written next to it
+switch.on = Įjungta
+switch.off = Išjungta
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = pasirinkta
+narrator.more_actions = Daugiau veiksmų
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Galimi konfliktai: {programs}
+
+menu.dashboard = Atidaryti valdymo skydą
+menu.install = Įdiegti {version} versiją…
+menu.diagnostics = Diagnostika
+menu.about = Apie
+menu.hide = Slėpti šią piktogramą
+
+status.starting = paleidžiama…
+status.paused = pristabdyta
+status.stopped = sustabdyta
+status.incomplete = neišsamus diegimas
+status.changing = minutėlę…
+status.searching = ieškoma kompiuterio {computer}…
+status.none = nėra prijungto kompiuterio
+status.connecting = jungiamasi prie kompiuterio {computer}…
+# Both computers show a code, which the user must compare
+status.code = kodas, kurį reikia palyginti su kompiuteriu {computer}
+# {time}: 21:44
+status.connected = prisijungta prie kompiuterio {computer} nuo {time}
+status.connected_without_screens = prisijungta prie kompiuterio {computer}, bet ekranų bendrinti negalima
+status.updating = naujinama į {version} versiją…
+status.lost = ryšys su kompiuteriu {computer} nutrūko, bandoma dar kartą…
+status.test_mode = bandomasis režimas nuo {time}
+status.disconnected = kompiuteris {computer} atsijungė
+status.waiting_for_other = kompiuteris {computer} laukia kito kompiuterio
+# {available}: names of other computers, separated by commas
+status.not_found = kompiuteris {computer} nerastas; galimi: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = kompiuteris {computer} prijungtas prie kompiuterio {other_computer}
+status.accept_update_there = naujinimą reikia priimti kompiuteryje {computer}
+status.too_old_there = per sena versija kompiuteryje {computer}
+status.update_needed = norint prisijungti prie kompiuterio {computer}, reikia naujinimo
+status.too_old_here = per sena versija, kad būtų galima prisijungti prie kompiuterio {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = (be pavadinimo)
+# At the start of a sentence
+computer.other_capitalized = (be pavadinimo)
+computer.unknown = (be pavadinimo)
+computer.this_one = (šis kompiuteris)
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Kompiuteris {computer} jau prijungtas prie kompiuterio {other_computer}. Spustelėkite, kad pasirinktumėte kitą kompiuterį.
+notice.not_found = Kompiuteris {computer} nerastas. Spustelėkite, kad pasirinktumėte kitą kompiuterį.
+notice.version_needed = Norint prisijungti prie kompiuterio {computer}, reikia {version} versijos.
+# Follows the previous one
+notice.install = Spustelėkite, kad ją įdiegtumėte.
+notice.screens_failed = Ekranų bendrinti nebegalima. Kad išspręstumėte problemą, paleiskite „Windows“ iš naujo.
+notice.conflicts = Galimi konfliktai: {programs}. Spustelėkite, kad sužinotumėte, ką daryti.
+
+# Result of an update
+result.installed = {version} versija įdiegta.
+result.kept = Atnaujinti nepavyko. Palikta {version} versija.
+result.old_kept = Atnaujinti nepavyko. Palikta ankstesnė versija.
+result.failed = Atnaujinti nepavyko. Įdiekite {app} iš naujo.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Kompiuterio {computer} versija per sena, kad būtų galima prisijungti.
+versions.too_old_here = Šio kompiuterio versija per sena, kad būtų galima prisijungti prie kompiuterio {computer}.
+versions.accept_there = Priimkite naujinimą kompiuteryje {computer}.
+versions.update_from_dashboard = Atnaujinkite ją programos {app} valdymo skyde.
+versions.updating = Naujinama.
+versions.install_there = Įdiekite tą pačią versiją kompiuteryje {computer}.
+versions.install_here = Šiame kompiuteryje įdiekite tą pačią versiją kaip kompiuteryje {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Failo „{file}“ nepavyko įrašyti kompiuteryje {computer}. Kopija palikta šiame kompiuteryje. Spustelėkite, kad ją pamatytumėte. Priežastis: {reason}.
+files.not_renamed = Failo „{file}“ nepavyko pervardyti kompiuteryje {computer}: {reason}.
+files.not_deleted = Failo „{file}“ nepavyko panaikinti iš kompiuterio {computer}: {reason}.
+files.several_not_done = Neatlikti keitimai kompiuteryje {computer}: {count}. Paskutinis, faile „{file}“: {reason}.
+reason.modified = per tą laiką jis buvo pakeistas
+reason.not_writable = failas apsaugotas arba jau atidarytas, arba diskas pilnas
+reason.connection_lost = siunčiant nutrūko ryšys
+reason.name_taken = kitas failas jau turi šį pavadinimą
+reason.folder_not_empty = šiame aplanke yra kitų failų
+reason.unknown = nežinoma priežastis
+
+# Session over, files left on this computer
+files.one_left = Vienas failas nenukopijuotas į kompiuterį {computer}. Spustelėkite, kad jį pamatytumėte.
+files.several_left = Į kompiuterį {computer} nenukopijuoti failai: {count}. Spustelėkite, kad juos pamatytumėte.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Viso disko nukopijuoti negalima. Pasirinkite jame esančius failus.
+copy.protected_folder = Aplankas „{path}“ apsaugotas. Pasirinkite jame esančius failus.
+copy.too_many_files = Aplanke „{path}“ per daug failų (daugiausia 65 536). Kopijuokite turinį dalimis.
+copy.unknown_reason = „{path}“ negalima nukopijuoti į kompiuterį {computer}: nežinoma priežastis.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} ir {last}
+conflicts.running = Kitos programos, bendrinančios pelę ir klaviatūrą: {programs}.
+conflicts.explanation = Naudojamos kartu jos gali trukdyti viena kitai: stringa pelė, dvigubėja raidės…\n\nKaip to išvengti:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: išjunkite šį modulį programoje „PowerToys“.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: uždarykite ją ir pašalinkite iš „Windows“ paleisties programų.
+conflicts.solved = Problema išspręsta: galimų konfliktų su kita programa nebėra.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Ryšys su kompiuteriu {computer}: kodas {code}
+approval.title_done = Ryšys su kompiuteriu {computer}
+approval.question = Bendrinti ekranus, pelę ir klaviatūrą su kompiuteriu {computer}?
+approval.instruction = Priimkite tik tada, jei kompiuteryje {computer} rodomas tas pats kodas.
+# Check box
+approval.block = Blokuoti kompiuterį {computer}, jei atmesiu
+# {seconds}: 25
+approval.countdown = Automatiškai bus atmesta po {seconds} s
+approval.waiting = Laukiama kompiuterio {computer}…
+approval.accept_there = Priimkite kodą ir kompiuteryje {computer}.
+approval.refused = Kompiuteris {computer} atmetė ryšį
+approval.connection_lost = Ryšys su kompiuteriu {computer} nutrūko
+approval.try_again = Norėdami bandyti dar kartą, atidarykite programos {app} valdymo skydą.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Ryšys — {app}
+connecting.to_computer = Jungiamasi prie kompiuterio {computer}…
+connecting.searching = Ieškoma kompiuterio…
+connecting.in_progress = Jungiamasi…
+# {computer}: the one still connected
+connecting.still_connected = Ieškant ryšys su kompiuteriu {computer} išlieka.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Nepavyksta prisijungti prie kompiuterio {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = „Nutraukti“ vėl prijungia prie kompiuterio {computer}.
+connecting.stays_connected = Ryšys su kompiuteriu {computer} tebeveikia.
+# "Resume": the text of button.resume
+connecting.paused_here = Kompiuteris {computer} pristabdytas. Pirmiausia spustelėkite „Tęsti“ programos {app} valdymo skyde.
+connecting.sharing_paused_there = Bendrinimas kompiuteryje {computer} pristabdytas.
+connecting.busy = Kompiuteris {computer} jau prijungtas prie kompiuterio {other_computer}.
+connecting.refused = Kompiuteris {computer} atmetė ryšį.
+connecting.connection_lost = Ryšys nutrūko.
+connecting.not_accepted_here = Užklausa šiame kompiuteryje nepriimta.
+connecting.waiting_for_other = Kompiuteris {computer} laukia kito kompiuterio.
+connecting.no_answer = Kompiuteris {computer} neatsako. Patikrinkite, ar jis įjungtas ir tame pačiame tinkle.
+connecting.settings_not_saved = Nepavyksta įrašyti parametrų.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Naujinimas — {app}
+update.question = Įdiegti {version} versiją?
+update.explanation = Ją teikia kompiuteris {computer}. Bendrinimas nutrūks maždaug minutei. Jūsų parametrai bus išsaugoti.
+update.explanation_website = Ji yra iš oficialios svetainės. Bendrinimas nutrūks maždaug minutei. Jūsų parametrai bus išsaugoti.
+update.no_longer_available = Ši versija nebepasiekiama.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Kompiuterio įtraukimas
+add.name = Kompiuterio pavadinimas arba adresas
+add.port = Prievadas (nebūtina)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Pavyzdžiui, BIURAS arba 192.168.1.24. Adresas ir prievadas rodomi kitame kompiuteryje, puslapio Kompiuteriai viršuje.
+add.invalid_name = Įveskite tinkamą pavadinimą arba adresą be tarpų.
+add.invalid_port = Prievadas turi būti nuo 1024 iki 65535 arba likti tuščias.
+add.will_disconnect = Jei kompiuteris atsakys, ryšys su kompiuteriu {computer} bus nutrauktas.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — ryšys nutrūko
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Naujausi
+list.frequent = Dažni
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = „{file}“ nepasiekiamas. Galbūt jis perkeltas, pervardytas arba panaikintas. Pašalinti jį iš sąrašo?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Valdymo skydas
+dashboard.action_failed = Veiksmas nepavyko. Bandykite dar kartą.
+dashboard.setting_unavailable = Parametras šiuo metu nepasiekiamas.
+
+page.computers = Kompiuteriai
+page.layout = Išdėstymas
+page.updates = Naujinimai
+page.diagnostics = Diagnostika
+page.options = Parinktys
+page.about = Apie
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Neišsamus diegimas
+connection.reinstall = Įdiekite {app} iš naujo.
+connection.paused = Bendrinimas pristabdytas
+# "Resume": the text of button.resume
+connection.resume = Kad vėl prisijungtumėte, spustelėkite „Tęsti“.
+connection.stopped = Bendrinimas sustabdytas
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Atidarykite puslapį Diagnostika.
+connection.starting = Paleidžiama…
+connection.connected = Prisijungta prie kompiuterio {computer}
+connection.without_screens = Ekranų bendrinti negalima. Atidarykite puslapį Diagnostika.
+connection.since = Nuo {time}.
+connection.none = Nėra prijungto kompiuterio
+connection.choose = Pasirinkite kompiuterį toliau.
+connection.check_computer = Patikrinkite, ar jis įjungtas ir tame pačiame tinkle.
+connection.compare_codes = Priimkite tik tada, jei abu kodai vienodi.
+# "Updates": the text of page.updates
+connection.see_updates = Atidarykite puslapį Naujinimai.
+
+# Titles of the parts of the page
+computers.allowed = Leidžiami kompiuteriai
+computers.blocked_title = Užblokuoti kompiuteriai
+computers.add = Kompiuterio įtraukimas
+
+computers.this_one = Šis kompiuteris
+computers.this_one_named = Šis kompiuteris: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adresas {address}, prievadas {port}. Įveskite juos kitame kompiuteryje, jei jis neranda šio.
+computers.port = Prievadas {port}. Įveskite jį kitame kompiuteryje, jei jis neranda šio.
+
+# Below the name of a computer
+computers.searching = Ieškoma…
+# {date}: 28/12/2026
+computers.not_found = Nerastas. Leidžiamas nuo {date}.
+computers.paused = Pristabdytas.
+computers.blocked = Užblokuotas {date}.
+computers.never_connected = Niekada neprijungtas.
+computers.never_connected_port = Niekada neprijungtas (prievadas {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Prijungtas
+state.available = Pasiekiamas
+state.busy = Prijungtas prie kompiuterio {other_computer}
+state.sharing_paused = Bendrinimas kompiuteryje {computer} pristabdytas
+computers.state = {state}.
+computers.state_version = {state}, {version} versija.
+computers.state_older = {state}, senesnė versija.
+computers.state_newer = {state}, naujesnė versija.
+
+# No computer allowed yet
+computers.first = Kad galėtumėte bendrinti ekranus, įdiekite {app} kitame kompiuteryje
+computers.first_detail = Tada jis atsiras toliau.
+computers.not_listed = Nėra sąraše?
+computers.not_listed_detail = Įtraukite jį pagal pavadinimą arba adresą.
+computers.list_unavailable = Sąrašas šiuo metu nepasiekiamas
+
+# Questions asked before acting
+question.connect = Prisijungti prie kompiuterio {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Jei kompiuteris {computer} atsakys, ryšys su kompiuteriu {other_computer} bus nutrauktas.
+question.unblock = Atblokuoti kompiuterį {computer}?
+question.unblock_detail = Jis vėl galės prašyti leidimo bendrinti.
+question.pause = Pristabdyti kompiuterį {computer}?
+# "Resume": the text of button.resume
+question.pause_detail = Ryšys bus nutrauktas, kol spustelėsite „Tęsti“.
+question.forget = Pamiršti kompiuterį {computer}?
+question.forget_detail = Leidimą bendrinti reikės suteikti iš naujo.
+question.forget_connected = Ryšys bus nutrauktas. Leidimą bendrinti reikės suteikti iš naujo.
+question.pause_sharing = Pristabdyti bendrinimą?
+question.pause_sharing_detail = Ryšys su kompiuteriu {computer} bus nutrauktas.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Ekranai iš kairės į dešinę: {screens}
+layout.other_screen = {number} kompiuteryje {computer}
+layout.position = Kompiuterio {computer} padėtis
+layout.position_other = Kito kompiuterio padėtis
+layout.custom = Pasirinktinė padėtis, nustatyta sistemoje „Windows“. Pasirinkus pusę, ji bus pakeista.
+layout.unknown = Prisijunkite, kad pamatytumėte dabartinę padėtį.
+layout.centered = Vertikaliai centre.
+layout.apply = Taikyti šią padėtį?
+layout.stays_connected = Ryšys nenutrūks.
+layout.next_connection = Bus naudojama kitą kartą prisijungus.
+layout.precise = Tiksli padėtis
+layout.precise_detail = Kad kompiuterį {computer} padėtumėte aukščiau, žemiau arba tarp dviejų ekranų, naudokite „Windows“ parametrus.
+layout.precise_later = Pasiekiama „Windows“ parametruose prisijungus.
+layout.failed = Ekranų perkelti nepavyksta.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = {version} versija
+updates.installing = Diegiama {version} versija…
+updates.interruption = Bendrinimas nutrūksta maždaug minutei.
+updates.available = Galima įdiegti {version} versiją
+updates.needed = Jos reikia norint prisijungti prie kompiuterio {computer}.
+updates.current_version = Turite {version} versiją.
+updates.newer_there = Kompiuteryje {computer} yra naujesnė versija
+updates.outdated_there = Kompiuteris {computer} neatnaujintas
+updates.same_version = Jūsų kompiuterių versija ta pati
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} kompiuteriuose {this_computer} ir {computer}.
+updates.install_here = Įdiekite tą pačią versiją šiame kompiuteryje.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Kai leidžiamame kompiuteryje yra naujesnė versija
+updates.automatic = Įdiegti ją automatiškai
+updates.automatic_detail = Kai kompiuteris nenaudojamas arba iš karto, jei jos reikia norint prisijungti.
+updates.website_section = Oficiali svetainė
+updates.search = Ieškoti naujos versijos
+updates.checking = Ieškoma…
+updates.up_to_date = Turite naujausią versiją.
+updates.unreachable = Oficiali svetainė neatsako. Bandykite vėliau.
+updates.downloading = Atsisiunčiama: {percent} %
+updates.download_interrupted = Atsisiuntimas nutrūko. Bandykite dar kartą.
+updates.unverified = Rastos versijos nepavyko patikrinti: ji nebus įdiegta.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = {version} versijai reikia bent „{windows}“.
+updates.weekly = Automatiškai ieškoti kas savaitę
+updates.weekly_detail = Prieš diegiant visada bus klausiama.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Kalba
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = „Windows“ kalba
+options.translations = Vertimai
+options.translations_detail = Pataisykite tekstą arba įtraukite kalbą.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Redaguoti vertimą: {language}
+options.add_language = Įtraukti kalbą…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Kita kalba…
+options.report_error = Pranešti apie klaidą…
+options.send_translation = Siųsti mano vertimą…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (bandymas)
+# {file}: file name, such as pl.txt
+options.trial = Bandomas vertimas: {file}
+options.trial_count = Išversti tekstai: {count} iš {total}. Klaidos: {errors}.
+# After the first ten errors
+options.trial_more = Kitos klaidos: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Vertimai, kuriuos galima išbandyti
+options.trials_detail = Pasirinkite vieną kalbų sąraše.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Kalbos įtraukimas
+new_language.name = Kalbos pavadinimas
+new_language.code = Kodas
+new_language.help = Parašykite pavadinimą taip, kaip jis sakomas ta kalba. Kodą sudaro dvi arba trys raidės, pavyzdžiui, eo – esperanto. Šalies variantui: fr-ca.
+new_language.invalid_name = Įveskite kalbos pavadinimą.
+new_language.invalid_code = Įveskite dviejų arba trijų raidžių kodą, pavyzdžiui, eo, arba šalies variantą, pavyzdžiui, fr-ca.
+new_language.exists = Ši kalba jau yra kalbų sąraše.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = {line} eilutė, {name}: {error}
+translation.line = {line} eilutė: {error}
+translation.unreadable = failo negalima perskaityti arba jis per didelis
+translation.encoding = įrašykite failą UTF-8 formatu
+translation.format = eilutė turi būti tokia: „pavadinimas = tekstas“
+translation.empty = tuščias tekstas
+translation.duplicate = šis pavadinimas jau panaudotas anksčiau
+translation.unknown = nežinomas pavadinimas
+translation.braces = riestiniuose skliaustuose esantys žodžiai skiriasi nuo angliško teksto žodžių
+translation.too_long = per ilgas tekstas, daugiausia {maximum} simb.
+translation.comma = mygtuke negali būti kablelio
+options.advanced = Išplėstinės parinktys
+options.drag_image = Pritaikyti vaizdo dydį velkant tarp dviejų skirtingo mastelio ekranų
+options.drag_image_detail = Išjunkite šią parinktį, jei vaizdas netinkamai seka pelę.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Bendrinkite langus, pelę, klaviatūrą ir iškarpinę savo kompiuteriuose ir vilkite iš vieno į kitą.\nVersijos data: {date}, protokolas {number}.
+about.date = {date} {time}
+about.date_unknown = nežinoma
+about.license = MIT licencija
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Laisvoji programinė įranga, teikiama be garantijos.
+about.licenses_failed = Licencijų parodyti nepavyksta.
+about.third_party = Trečiųjų šalių programinė įranga
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licencija: {license}.\nAutoriai: {authors}
+about.installed = Įdiegta versija: {driver}
+about.website = Programos {program} svetainė
+component.sudovda = Virtualiųjų ekranų tvarkyklė
+component.nefcon = Tvarkyklės diegimas
+component.lz4 = Perduodamų vaizdų glaudinimas
+component.monocypher = Kompiuterių tarpusavio ryšio šifravimas
+component.inno_setup = Programos diegimas
+license.mit = MIT
+license.mit_or_cc0 = MIT arba CC0 (viešoji nuosavybė)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause arba CC0 (viešoji nuosavybė)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = Trūksta SudoVDA
+driver.status = {driver} {version}, {status}
+driver.status_unknown = būsena nežinoma
+driver.error = klaida (kodas {code})
+driver.running = veikia
+driver.stopped = sustabdyta
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Patikrinti elementai
+diagnostics.checking = Tikrinama…
+diagnostics.reactivating = Vėl įjungiama…
+diagnostics.this_computer_only = Taikoma tik šiam kompiuteriui.
+diagnostics.copied = Diagnostika nukopijuota.
+diagnostics.copy_failed = Nukopijuoti nepavyko. Bandykite dar kartą.
+diagnostics.all_good = Viskas gerai
+diagnostics.problems = Rastos problemos: {count}
+diagnostics.to_check = Tikrintini elementai: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Programos {app} {version} diagnostika, kompiuteris {computer}, {date} {time}
+
+# Items checked
+check.service = „Windows“ tarnyba
+check.sharing = Bendrinimas
+check.keyboard = Klaviatūra užrakinimo ekrane
+check.drag_and_drop = Vilkimas
+check.screens = Ekranų bendrinimas
+check.taskbars = Užduočių juosta
+check.connection = Ryšys
+check.versions = Versijos
+check.other_programs = Kitos bendrinimo programos
+check.windows = „Windows“ versija
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = nepatikrinta
+finding.running = veikia
+finding.paused = pristabdyta
+finding.stopped = sustabdyta
+finding.not_installed = neįdiegta
+finding.starting_or_stopping = paleidžiama arba stabdoma
+finding.sharing_answers = veikia, atsako
+finding.stuck = užstrigo prieš {seconds} s
+finding.sharing_silent = yra, bet neatsako
+finding.other_version = ne ta pati versija kaip šios piktogramos
+finding.missing = trūksta
+finding.missing_like_service = trūksta, kaip ir tarnybos
+finding.answers_in = atsako per {milliseconds} ms
+finding.program_frozen = programa užstrigo, neatsako
+finding.program_missing = programos trūksta
+finding.drag_frozen = programa užstrigo
+finding.drag_admin_frozen = administratoriaus langų programa užstrigo
+finding.drag_stopped = programa sustabdyta, bus paleista iš naujo po {seconds} s
+finding.drag_admin_stopped = administratoriaus langų programa sustabdyta, bus paleista iš naujo po {seconds} s
+finding.starting = paleidžiama
+finding.answers = atsako
+finding.not_in_use = šiuo metu nenaudojama
+finding.driver_failed = virtualiųjų ekranų tvarkyklė neveikia
+finding.driver_disabled = virtualiųjų ekranų tvarkyklė išjungta
+finding.reactivating = vėl įjungiama
+finding.reactivation_failed = vėl įjungti nepavyko
+# {found} screens out of {expected}
+finding.screens_starting = kuriama, {found} iš {expected}
+finding.screens_missing = tik {found} iš {expected}
+finding.screens_good = {found} iš {expected}, tvarkyklė veikia normaliai
+finding.taskbars_match = tokia pati kaip kompiuteryje {computer}
+finding.taskbars_size = kitokio dydžio nei kompiuteryje {computer}
+finding.taskbars_edge = kitoje ekrano pusėje nei kompiuteryje {computer}
+finding.taskbars_screens = rodoma ne tuose pačiuose ekranuose kaip kompiuteryje {computer}
+finding.taskbars_compensated = {finding} (skirtumas kompensuotas)
+finding.versions_unknown = paaiškės prisijungus
+finding.compatible = suderinamos (protokolas {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = nesuderinamos (protokolas {other_protocol} kompiuteryje {computer}, {this_protocol} šiame kompiuteryje)
+finding.no_computer = nėra prijungto kompiuterio
+finding.no_program = nė viena neveikia
+finding.programs_running = veikia: {programs}
+finding.waiting_for_connection = laukiama ryšio
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, su {app} neišbandyta
+
+# What to do
+advice.restart_or_reinstall = Paleiskite „Windows“ iš naujo. Jei problema išlieka, įdiekite {app} iš naujo.
+advice.restart = Paleiskite „Windows“ iš naujo.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Spustelėkite „Tęsti“ puslapyje Kompiuteriai.
+advice.reinstall = Įdiekite {app} iš naujo.
+advice.one_minute = Patikrinkite dar kartą po minutės.
+advice.few_seconds = Patikrinkite dar kartą po kelių sekundžių.
+advice.pause_then_resume = Jei problema išlieka, pristabdykite bendrinimą ir vėl jį tęskite.
+advice.sign_in_again = Atsijunkite nuo „Windows“ ir vėl prisijunkite.
+advice.restarting_one_minute = Pasileidžia iš naujo savaime. Patikrinkite dar kartą po minutės.
+advice.restarting_few_seconds = Pasileidžia iš naujo savaime. Patikrinkite dar kartą po kelių sekundžių.
+advice.local_keyboard = Kol kas įveskite „Windows“ PIN kodą arba slaptažodį šio kompiuterio klaviatūra.
+advice.drag_frozen = Vilkimas nebeveikia. Pristabdykite bendrinimą ir vėl jį tęskite.
+advice.drag_coming_back = Vilkimas vėl veiks po kelių sekundžių.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Kad vėl bendrintumėte ekranus, spustelėkite „Vėl įjungti“.
+advice.screens_coming_back = Jie atkuriami. Patikrinkite dar kartą po kelių sekundžių.
+advice.taskbars = Išskleisti langai gali netiksliai tilpti. Sistemoje „Windows“ užduočių juostą kiekviename kompiuteryje nustatykite vienodai.
+# "Computers": the text of page.computers
+advice.choose = Pasirinkite kompiuterį puslapyje Kompiuteriai.
+advice.check_network = Patikrinkite tinklą ir ar kompiuteris {computer} neveikia miego režimu.
+advice.check_computer = Patikrinkite, ar kompiuteris {computer} įjungtas, tame pačiame tinkle ir ar bendrinimas jame nepristabdytas.
+advice.quit_programs = Galimi konfliktai: uždarykite {programs}.
+advice.windows_untested = Kai kurių funkcijų gali nebūti arba jos gali veikti netinkamai.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = {app} versija {installed} jau įdiegta. Ji naujesnė už šią ({package}), todėl niekas nepakeista.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Programa {app} neišbandyta su „Windows 10“. Kai kurių funkcijų gali nebūti arba jos gali veikti netinkamai.\nVis tiek įdiegti?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Diegimas nebaigtas. Paleiskite „Windows“ iš naujo ir bandykite dar kartą.\nJei tai pasikartos, išsamią informaciją rasite čia: {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = {app} piktograma yra šalia laikrodžio. Įdiekite {app} ir kituose savo kompiuteriuose.
+setup.open_computers = Pasirinkti kompiuterį, su kuriuo bendrinti
+# Uninstalling: a Yes / No question
+setup.keep = Ar palikti nustatymus ir leidžiamų kompiuterių sąrašą?\nJie bus naudojami, jei įdiegsite {app} iš naujo.
+setup.leftovers = Kai kurių failų nepavyko ištrinti. Paleiskite „Windows“ iš naujo ir ištrinkite aplanką {folder}

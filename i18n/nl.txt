@@ -1,0 +1,627 @@
+# Texts shown by the program, in Dutch: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Nederlands
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Annuleren
+button.close = Sluiten
+button.retry = Opnieuw proberen
+# After a failed connection: stop trying
+button.give_up = Opgeven
+# Pause sharing, then resume it
+button.pause = Pauzeren
+button.resume = Hervatten
+button.connect = Verbinden
+# Allow a blocked computer again
+button.unblock = Blokkering opheffen
+# Remove the permission given to a computer
+button.forget = Vergeten
+button.forget_ask = Vergeten…
+button.remove = Uit de lijst verwijderen
+# Opens the "Add a computer" window
+button.add_ask = Toevoegen…
+button.add_to_list = Aan de lijst toevoegen
+# Position of the other computer relative to this one
+button.left = Links
+button.right = Rechts
+button.apply = Toepassen
+button.display_settings = Beeldscherminstellingen openen
+# Opens the question asked before installing a version
+button.install_ask = Installeren…
+button.install = Installeren
+button.skip_version = Deze versie overslaan
+button.later = Later
+button.search = Nu zoeken
+button.licenses = Licenties bekijken
+button.check_again = Opnieuw controleren
+button.copy = Kopiëren
+button.open_log = Logboek openen
+# Turn the disabled display driver back on
+button.reactivate = Weer inschakelen
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Map openen
+# Read this file again after changing it
+button.reload = Opnieuw laden
+# Opens a menu: edit a translation, add a language…
+button.contribute = Bijdragen…
+# Start a translation: "Add a language" window
+button.create_file = Bestand maken
+# Both computers show the same code
+button.code_matches = De codes komen overeen
+button.refuse = Weigeren
+
+# State of a switch, written next to it
+switch.on = Aan
+switch.off = Uit
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = geselecteerd
+narrator.more_actions = Meer acties
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Mogelijke conflicten met {programs}
+
+menu.dashboard = Dashboard openen
+menu.install = Versie {version} installeren…
+menu.diagnostics = Diagnose
+menu.about = Info
+menu.hide = Dit pictogram verbergen
+
+status.starting = wordt gestart…
+status.paused = gepauzeerd
+status.stopped = gestopt
+status.incomplete = onvolledige installatie
+status.changing = een ogenblik…
+status.searching = {computer} wordt gezocht…
+status.none = geen computer verbonden
+status.connecting = verbinden met {computer}…
+# Both computers show a code, which the user must compare
+status.code = code om te vergelijken met {computer}
+# {time}: 21:44
+status.connected = verbonden met {computer} sinds {time}
+status.connected_without_screens = verbonden met {computer}, maar schermen kunnen niet worden gedeeld
+status.updating = bijwerken naar versie {version}…
+status.lost = verbinding met {computer} verbroken, nieuwe poging…
+status.test_mode = testmodus sinds {time}
+status.disconnected = {computer} heeft de verbinding verbroken
+status.waiting_for_other = {computer} wacht op een andere computer
+# {available}: names of other computers, separated by commas
+status.not_found = {computer} niet gevonden; beschikbaar: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = {computer} is verbonden met {other_computer}
+status.accept_update_there = update moet worden geaccepteerd op {computer}
+status.too_old_there = versie te oud op {computer}
+status.update_needed = update nodig om te verbinden met {computer}
+status.too_old_here = versie te oud om te verbinden met {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = een andere computer
+# At the start of a sentence
+computer.other_capitalized = Een andere computer
+computer.unknown = een onbekende computer
+computer.this_one = deze computer
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = {computer} is al verbonden met {other_computer}. Klik om een andere computer te kiezen.
+notice.not_found = {computer} is niet gevonden. Klik om een andere computer te kiezen.
+notice.version_needed = Versie {version} is nodig om te verbinden met {computer}.
+# Follows the previous one
+notice.install = Klik om die te installeren.
+notice.screens_failed = Schermen kunnen niet meer worden gedeeld. Start Windows opnieuw op om het probleem op te lossen.
+notice.conflicts = Mogelijke conflicten met {programs}. Klik om te zien wat je kunt doen.
+
+# Result of an update
+result.installed = Versie {version} is geïnstalleerd.
+result.kept = De update is mislukt. Versie {version} is behouden.
+result.old_kept = De update is mislukt. De vorige versie is behouden.
+result.failed = De update is mislukt. Installeer {app} opnieuw.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = De versie op {computer} is te oud om te verbinden.
+versions.too_old_here = De versie op deze computer is te oud om te verbinden met {computer}.
+versions.accept_there = Accepteer de update op {computer}.
+versions.update_from_dashboard = Werk deze bij via het dashboard van {app}.
+versions.updating = De update wordt uitgevoerd.
+versions.install_there = Installeer dezelfde versie op {computer}.
+versions.install_here = Installeer op deze computer dezelfde versie als op {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = "{file}" kan niet worden opgeslagen op {computer}. Er is een kopie bewaard op deze computer. Klik om die te bekijken. Reden: {reason}.
+files.not_renamed = De naam van "{file}" kan niet worden gewijzigd op {computer}: {reason}.
+files.not_deleted = "{file}" kan niet worden verwijderd van {computer}: {reason}.
+files.several_not_done = Niet uitgevoerde wijzigingen op {computer}: {count}. De laatste, in "{file}": {reason}.
+reason.modified = het is intussen gewijzigd
+reason.not_writable = bestand beveiligd of al geopend, of schijf vol
+reason.connection_lost = de verbinding is verbroken tijdens het verzenden
+reason.name_taken = een ander bestand heeft deze naam al
+reason.folder_not_empty = deze map bevat andere bestanden
+reason.unknown = onbekende reden
+
+# Session over, files left on this computer
+files.one_left = Eén bestand is niet naar {computer} gekopieerd. Klik om het te bekijken.
+files.several_left = Bestanden niet naar {computer} gekopieerd: {count}. Klik om ze te bekijken.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Een volledig station kan niet worden gekopieerd. Selecteer de bestanden erin.
+copy.protected_folder = De map "{path}" is beveiligd. Selecteer de bestanden erin.
+copy.too_many_files = "{path}" bevat te veel bestanden (maximaal 65.536). Kopieer de inhoud in meerdere keren.
+copy.unknown_reason = "{path}" kan niet naar {computer} worden gekopieerd: onbekende reden.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} en {last}
+conflicts.running = Andere programma's die muis en toetsenbord delen: {programs}.
+conflicts.explanation = Als je ze samen gebruikt, kunnen ze elkaar storen: vastgelopen muis, dubbele letters…\n\nZo voorkom je dat:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: schakel deze module uit in PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: sluit het af en verwijder het uit de opstartprogramma's van Windows.
+conflicts.solved = Het probleem is opgelost: geen mogelijke conflicten meer met een ander programma.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Verbinding met {computer}: code {code}
+approval.title_done = Verbinding met {computer}
+approval.question = Schermen, muis en toetsenbord delen met {computer}?
+approval.instruction = Accepteer alleen als {computer} dezelfde code toont.
+# Check box
+approval.block = {computer} blokkeren als ik weiger
+# {seconds}: 25
+approval.countdown = Automatisch geweigerd over {seconds} s
+approval.waiting = Wachten op {computer}…
+approval.accept_there = Accepteer de code ook op {computer}.
+approval.refused = {computer} heeft de verbinding geweigerd
+approval.connection_lost = De verbinding met {computer} is verbroken
+approval.try_again = Open het dashboard van {app} om het opnieuw te proberen.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Verbinding — {app}
+connecting.to_computer = Verbinden met {computer}…
+connecting.searching = Computer zoeken…
+connecting.in_progress = Verbinden…
+# {computer}: the one still connected
+connecting.still_connected = Je blijft verbonden met {computer} tijdens het zoeken.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Kan niet verbinden met {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = "Opgeven" verbindt je weer met {computer}.
+connecting.stays_connected = Je bent nog steeds verbonden met {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = {computer} is gepauzeerd. Klik eerst op "Hervatten" in het dashboard van {app}.
+connecting.sharing_paused_there = Het delen is gepauzeerd op {computer}.
+connecting.busy = {computer} is al verbonden met {other_computer}.
+connecting.refused = {computer} heeft de verbinding geweigerd.
+connecting.connection_lost = De verbinding is verbroken.
+connecting.not_accepted_here = Het verzoek is niet geaccepteerd op deze computer.
+connecting.waiting_for_other = {computer} wacht op een andere computer.
+connecting.no_answer = {computer} reageert niet. Controleer of deze aanstaat en op hetzelfde netwerk zit.
+connecting.settings_not_saved = De instellingen kunnen niet worden opgeslagen.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Update — {app}
+update.question = Versie {version} installeren?
+update.explanation = Deze wordt geleverd door {computer}. Het delen wordt ongeveer een minuut onderbroken. Je instellingen blijven behouden.
+update.explanation_website = Deze komt van de officiële website. Het delen wordt ongeveer een minuut onderbroken. Je instellingen blijven behouden.
+update.no_longer_available = Deze versie is niet meer beschikbaar.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Computer toevoegen
+add.name = Naam of adres van de computer
+add.port = Poort (optioneel)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Bijvoorbeeld KANTOOR of 192.168.1.24. Het adres en de poort staan daar bovenaan de pagina Computers.
+add.invalid_name = Voer een geldige naam of een geldig adres in, zonder spaties.
+add.invalid_port = De poort moet tussen 1024 en 65535 liggen of leeg blijven.
+add.will_disconnect = Als de computer reageert, wordt je verbinding met {computer} verbroken.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — verbinding verbroken
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Recent
+list.frequent = Veelgebruikt
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = '{file}' is niet beschikbaar. Het is mogelijk verplaatst, hernoemd of verwijderd. Uit de lijst verwijderen?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Dashboard
+dashboard.action_failed = De actie is mislukt. Probeer het opnieuw.
+dashboard.setting_unavailable = Instelling momenteel niet beschikbaar.
+
+page.computers = Computers
+page.layout = Indeling
+page.updates = Updates
+page.diagnostics = Diagnose
+page.options = Opties
+page.about = Info
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Onvolledige installatie
+connection.reinstall = Installeer {app} opnieuw.
+connection.paused = Delen gepauzeerd
+# "Resume": the text of button.resume
+connection.resume = Klik op "Hervatten" om weer verbinding te maken.
+connection.stopped = Delen gestopt
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Open de pagina Diagnose.
+connection.starting = Wordt gestart…
+connection.connected = Verbonden met {computer}
+connection.without_screens = Schermen kunnen niet worden gedeeld. Open de pagina Diagnose.
+connection.since = Sinds {time}.
+connection.none = Geen computer verbonden
+connection.choose = Kies er hieronder een.
+connection.check_computer = Controleer of deze aanstaat en op hetzelfde netwerk zit.
+connection.compare_codes = Accepteer alleen als beide codes gelijk zijn.
+# "Updates": the text of page.updates
+connection.see_updates = Open de pagina Updates.
+
+# Titles of the parts of the page
+computers.allowed = Toegestane computers
+computers.blocked_title = Geblokkeerde computers
+computers.add = Computer toevoegen
+
+computers.this_one = Deze computer
+computers.this_one_named = Deze computer: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Adres {address}, poort {port}. Voer ze in op een andere computer als die deze niet vindt.
+computers.port = Poort {port}. Voer deze in op een andere computer als die deze niet vindt.
+
+# Below the name of a computer
+computers.searching = Zoeken…
+# {date}: 28/12/2026
+computers.not_found = Niet gevonden. Toegestaan op {date}.
+computers.paused = Gepauzeerd.
+computers.blocked = Geblokkeerd op {date}.
+computers.never_connected = Nooit verbonden.
+computers.never_connected_port = Nooit verbonden (poort {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Verbonden
+state.available = Beschikbaar
+state.busy = Verbonden met {other_computer}
+state.sharing_paused = Het delen is gepauzeerd op {computer}
+computers.state = {state}.
+computers.state_version = {state}, versie {version}.
+computers.state_older = {state}, oudere versie.
+computers.state_newer = {state}, nieuwere versie.
+
+# No computer allowed yet
+computers.first = Installeer {app} op een andere computer om schermen te kunnen delen
+computers.first_detail = Die verschijnt daarna hieronder.
+computers.not_listed = Niet in de lijst?
+computers.not_listed_detail = Voeg de computer toe met de naam of het adres.
+computers.list_unavailable = Lijst momenteel niet beschikbaar
+
+# Questions asked before acting
+question.connect = Verbinden met {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Als {computer} reageert, wordt je verbinding met {other_computer} verbroken.
+question.unblock = Blokkering van {computer} opheffen?
+question.unblock_detail = Deze computer kan dan weer toestemming vragen om te delen.
+question.pause = {computer} pauzeren?
+# "Resume": the text of button.resume
+question.pause_detail = De verbinding blijft verbroken tot je op "Hervatten" klikt.
+question.forget = {computer} vergeten?
+question.forget_detail = De toestemming om te delen moet dan opnieuw worden gegeven.
+question.forget_connected = De verbinding wordt verbroken. De toestemming om te delen moet dan opnieuw worden gegeven.
+question.pause_sharing = Delen pauzeren?
+question.pause_sharing_detail = De verbinding met {computer} wordt verbroken.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Schermen, van links naar rechts: {screens}
+layout.other_screen = {number} van {computer}
+layout.position = Positie van {computer}
+layout.position_other = Positie van een andere computer
+layout.custom = Aangepaste positie, ingesteld in Windows. Als je een kant kiest, wordt die vervangen.
+layout.unknown = Maak verbinding om de huidige positie te zien.
+layout.centered = Verticaal gecentreerd.
+layout.apply = Deze positie toepassen?
+layout.stays_connected = De verbinding wordt niet onderbroken.
+layout.next_connection = Wordt gebruikt bij de volgende verbinding.
+layout.precise = Exacte positie
+layout.precise_detail = Gebruik de Windows-instellingen om {computer} hoger, lager of tussen twee schermen te plaatsen.
+layout.precise_later = Beschikbaar in de Windows-instellingen zodra er verbinding is.
+layout.failed = De schermen kunnen niet worden verplaatst.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Versie {version}
+updates.installing = Versie {version} wordt geïnstalleerd…
+updates.interruption = Het delen wordt ongeveer een minuut onderbroken.
+updates.available = Versie {version} is beschikbaar
+updates.needed = Deze is nodig om te verbinden met {computer}.
+updates.current_version = Je hebt {version}.
+updates.newer_there = {computer} heeft een nieuwere versie
+updates.outdated_there = {computer} is niet bijgewerkt
+updates.same_version = Je computers hebben dezelfde versie
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} op {this_computer} en {computer}.
+updates.install_here = Installeer dezelfde versie op deze computer.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Als een toegestane computer een nieuwere versie heeft
+updates.automatic = Automatisch installeren
+updates.automatic_detail = Als de computer niet wordt gebruikt, of meteen als de versie nodig is om te verbinden.
+updates.website_section = Officiële website
+updates.search = Zoeken naar een nieuwe versie
+updates.checking = Bezig met zoeken…
+updates.up_to_date = Je hebt de nieuwste versie.
+updates.unreachable = De officiële website reageert niet. Probeer het later opnieuw.
+updates.downloading = Downloaden: {percent}%
+updates.download_interrupted = Het downloaden is onderbroken. Probeer het opnieuw.
+updates.unverified = De gevonden versie kon niet worden gecontroleerd: ze wordt niet geïnstalleerd.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Versie {version} vereist minimaal {windows}.
+updates.weekly = Elke week automatisch zoeken
+updates.weekly_detail = Voor elke installatie wordt altijd eerst je toestemming gevraagd.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Taal
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Taal van Windows
+options.translations = Vertalingen
+options.translations_detail = Verbeter een tekst of voeg een taal toe.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Vertaling bewerken: {language}
+options.add_language = Taal toevoegen…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Andere taal…
+options.report_error = Fout melden…
+options.send_translation = Mijn vertaling versturen…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (test)
+# {file}: file name, such as pl.txt
+options.trial = Vertaling in test: {file}
+options.trial_count = Vertaalde teksten: {count} van {total}. Fouten: {errors}.
+# After the first ten errors
+options.trial_more = Meer fouten: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Vertalingen om te testen
+options.trials_detail = Kies er een in de lijst met talen.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Taal toevoegen
+new_language.name = Naam van de taal
+new_language.code = Code
+new_language.help = Schrijf de naam zoals die in die taal luidt. De code heeft twee of drie letters, zoals eo voor Esperanto. Voor de variant van een land: fr-ca.
+new_language.invalid_name = Voer de naam van de taal in.
+new_language.invalid_code = Voer een code van twee of drie letters in, zoals eo, of de variant van een land, zoals fr-ca.
+new_language.exists = Deze taal staat al in de lijst met talen.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Regel {line}, {name}: {error}
+translation.line = Regel {line}: {error}
+translation.unreadable = het bestand kan niet worden gelezen of is te groot
+translation.encoding = sla het bestand op in UTF-8-indeling
+translation.format = de regel moet de vorm "naam = tekst" hebben
+translation.empty = lege tekst
+translation.duplicate = deze naam wordt hierboven al gebruikt
+translation.unknown = onbekende naam
+translation.braces = de woorden tussen accolades zijn niet die van de Engelse tekst
+translation.too_long = tekst te lang, maximaal {maximum} tekens
+translation.comma = geen komma toegestaan in een knop
+options.advanced = Geavanceerde opties
+options.drag_image = De grootte van de afbeelding aanpassen bij het slepen tussen twee schermen met verschillende schaal
+options.drag_image_detail = Schakel deze optie uit als de afbeelding de muis niet goed volgt.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Deel vensters, muis, toetsenbord en klembord tussen je computers, en sleep van de ene naar de andere.\nVersie van {date}, protocol {number}.
+about.date = {date} om {time}
+about.date_unknown = onbekende datum
+about.license = MIT-licentie
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Vrije software, geleverd zonder garantie.
+about.licenses_failed = De licenties kunnen niet worden weergegeven.
+about.third_party = Software van derden
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Licentie: {license}.\nGeschreven door {authors}
+about.installed = Geïnstalleerde versie: {driver}
+about.website = Website van {program}
+component.sudovda = Stuurprogramma voor virtuele schermen
+component.nefcon = Installatie van het stuurprogramma
+component.lz4 = Compressie van verzonden beelden
+component.monocypher = Versleuteling van de uitwisseling tussen computers
+component.inno_setup = Installatie van het programma
+license.mit = MIT
+license.mit_or_cc0 = MIT of CC0 (publiek domein)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause of CC0 (publiek domein)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA ontbreekt
+driver.status = {driver} {version}, {status}
+driver.status_unknown = onbekende status
+driver.error = fout (code {code})
+driver.running = actief
+driver.stopped = gestopt
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Gecontroleerde punten
+diagnostics.checking = Bezig met controleren…
+diagnostics.reactivating = Bezig met weer inschakelen…
+diagnostics.this_computer_only = Geldt alleen voor deze computer.
+diagnostics.copied = Diagnose gekopieerd.
+diagnostics.copy_failed = Kopiëren is niet gelukt. Probeer het opnieuw.
+diagnostics.all_good = Alles is in orde
+diagnostics.problems = Gevonden problemen: {count}
+diagnostics.to_check = Te controleren punten: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnose van {app} {version}, computer {computer}, op {date} om {time}
+
+# Items checked
+check.service = Windows-service
+check.sharing = Delen
+check.keyboard = Toetsenbord op het vergrendelingsscherm
+check.drag_and_drop = Slepen en neerzetten
+check.screens = Schermen delen
+check.taskbars = Taakbalk
+check.connection = Verbinding
+check.versions = Versies
+check.other_programs = Andere programma's om te delen
+check.windows = Windows-versie
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = niet gecontroleerd
+finding.running = actief
+finding.paused = gepauzeerd
+finding.stopped = gestopt
+finding.not_installed = niet geïnstalleerd
+finding.starting_or_stopping = wordt gestart of gestopt
+finding.sharing_answers = actief, reageert
+finding.stuck = al {seconds} s vastgelopen
+finding.sharing_silent = aanwezig, maar reageert niet
+finding.other_version = niet dezelfde versie als dit pictogram
+finding.missing = ontbreekt
+finding.missing_like_service = ontbreekt, net als de service
+finding.answers_in = reageert in {milliseconds} ms
+finding.program_frozen = programma vastgelopen, geen reactie
+finding.program_missing = programma ontbreekt
+finding.drag_frozen = programma vastgelopen
+finding.drag_admin_frozen = programma voor beheerdersvensters vastgelopen
+finding.drag_stopped = programma gestopt, start opnieuw over {seconds} s
+finding.drag_admin_stopped = programma voor beheerdersvensters gestopt, start opnieuw over {seconds} s
+finding.starting = wordt gestart
+finding.answers = reageert
+finding.not_in_use = momenteel niet in gebruik
+finding.driver_failed = stuurprogramma voor virtuele schermen werkt niet
+finding.driver_disabled = stuurprogramma voor virtuele schermen uitgeschakeld
+finding.reactivating = wordt weer ingeschakeld
+finding.reactivation_failed = kon niet weer worden ingeschakeld
+# {found} screens out of {expected}
+finding.screens_starting = worden gemaakt, {found} van {expected}
+finding.screens_missing = slechts {found} van {expected}
+finding.screens_good = {found} van {expected}, stuurprogramma werkt normaal
+finding.taskbars_match = zoals op {computer}
+finding.taskbars_size = niet even groot als op {computer}
+finding.taskbars_edge = niet aan dezelfde kant van het scherm als op {computer}
+finding.taskbars_screens = niet zichtbaar op dezelfde schermen als op {computer}
+finding.taskbars_compensated = {finding} (verschil gecompenseerd)
+finding.versions_unknown = bekend zodra er verbinding is
+finding.compatible = compatibel (protocol {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = niet compatibel (protocol {other_protocol} op {computer}, {this_protocol} op deze computer)
+finding.no_computer = geen computer verbonden
+finding.no_program = geen actief
+finding.programs_running = {programs} actief
+finding.waiting_for_connection = wacht op een verbinding
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, niet getest met {app}
+
+# What to do
+advice.restart_or_reinstall = Start Windows opnieuw op. Als het probleem blijft bestaan, installeer {app} dan opnieuw.
+advice.restart = Start Windows opnieuw op.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Klik op "Hervatten" op de pagina Computers.
+advice.reinstall = Installeer {app} opnieuw.
+advice.one_minute = Controleer over een minuut opnieuw.
+advice.few_seconds = Controleer over enkele seconden opnieuw.
+advice.pause_then_resume = Als het probleem blijft bestaan, pauzeer het delen en hervat het daarna.
+advice.sign_in_again = Meld je af bij Windows en meld je daarna weer aan.
+advice.restarting_one_minute = Het start vanzelf opnieuw. Controleer over een minuut opnieuw.
+advice.restarting_few_seconds = Het start vanzelf opnieuw. Controleer over enkele seconden opnieuw.
+advice.local_keyboard = Voer intussen je pincode of wachtwoord van Windows in met het toetsenbord van deze computer.
+advice.drag_frozen = Slepen en neerzetten werkt niet meer. Pauzeer het delen en hervat het daarna.
+advice.drag_coming_back = Slepen en neerzetten werkt over enkele seconden weer.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Klik op "Weer inschakelen" om schermen weer te delen.
+advice.screens_coming_back = Ze worden hersteld. Controleer over enkele seconden opnieuw.
+advice.taskbars = Gemaximaliseerde vensters passen mogelijk niet goed. Stel de taakbalk in Windows op elke computer hetzelfde in.
+# "Computers": the text of page.computers
+advice.choose = Kies een computer op de pagina Computers.
+advice.check_network = Controleer het netwerk en of {computer} niet in de slaapstand staat.
+advice.check_computer = Controleer of {computer} aanstaat, op hetzelfde netwerk zit en of het delen daar niet is gepauzeerd.
+advice.quit_programs = Mogelijke conflicten: sluit {programs} af.
+advice.windows_untested = Sommige functies kunnen ontbreken of niet goed werken.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Versie {installed} van {app} is al geïnstalleerd. Deze is nieuwer dan de versie die u installeert ({package}), dus er is niets gewijzigd.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = {app} is niet getest met Windows 10. Sommige functies kunnen ontbreken of niet goed werken.\nToch installeren?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = De installatie is niet voltooid. Start Windows opnieuw op en probeer het nog eens.\nAls dit opnieuw gebeurt, vindt u de details in {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Het pictogram van {app} staat naast de klok. Installeer {app} ook op uw andere computers.
+setup.open_computers = Een computer kiezen om mee te delen
+# Uninstalling: a Yes / No question
+setup.keep = Wilt u uw instellingen en de lijst met toegestane computers bewaren?\nZe worden gebruikt als u {app} opnieuw installeert.
+setup.leftovers = Sommige bestanden konden niet worden verwijderd. Start Windows opnieuw op en verwijder daarna de map {folder}

@@ -1,0 +1,627 @@
+# Texts shown by the program, in Irish: one line per text, "name = text".
+# First version, not yet reviewed by a native speaker: corrections are welcome.
+#
+# To fix a text, change what follows the equals sign. Leave the names as they are.
+#
+# - Words in braces, such as {computer}, are filled in by the program: move them within the sentence, but do not
+#   translate them.
+# - {app} is the name of the program. It is the same in every language.
+# - \n starts a new line.
+# - ?? at the start of a text: still to be done. Remove this mark once the text is translated, or if it is fine as it is.
+# - A line starting with # is a comment: it explains the text that follows.
+# - button.…: 60 characters at most, no comma. status.…: 90 at most, no capital at the start, no full stop at the end.
+
+# Name of the language, in that language
+language = Gaeilge
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Buttons and menu entries
+# ---------------------------------------------------------------------------------------------------------------------
+
+button.cancel = Cealaigh
+button.close = Dún
+button.retry = Triail arís
+# After a failed connection: stop trying
+button.give_up = Éirigh as
+# Pause sharing, then resume it
+button.pause = Cuir ar sos
+button.resume = Lean ar aghaidh
+button.connect = Ceangail
+# Allow a blocked computer again
+button.unblock = Díbhlocáil
+# Remove the permission given to a computer
+button.forget = Déan dearmad de
+button.forget_ask = Déan dearmad de…
+button.remove = Bain den liosta
+# Opens the "Add a computer" window
+button.add_ask = Cuir leis…
+button.add_to_list = Cuir leis an liosta
+# Position of the other computer relative to this one
+button.left = Ar chlé
+button.right = Ar dheis
+button.apply = Cuir i bhfeidhm
+button.display_settings = Oscail na socruithe taispeána
+# Opens the question asked before installing a version
+button.install_ask = Suiteáil…
+button.install = Suiteáil
+button.skip_version = Ná bac leis an leagan seo
+button.later = Níos déanaí
+button.search = Seiceáil anois
+button.licenses = Féach ar na ceadúnais
+button.check_again = Seiceáil arís
+button.copy = Cóipeáil
+button.open_log = Oscail an loga
+# Turn the disabled display driver back on
+button.reactivate = Cuir ar siúl arís
+# Folder where a translator puts their file, in File Explorer
+button.open_folder = Oscail an fillteán
+# Read this file again after changing it
+button.reload = Athlódáil
+# Opens a menu: edit a translation, add a language…
+button.contribute = Cuidigh leis…
+# Start a translation: "Add a language" window
+button.create_file = Cruthaigh an comhad
+# Both computers show the same code
+button.code_matches = Tá na cóid mar a chéile
+button.refuse = Diúltaigh
+
+# State of a switch, written next to it
+switch.on = Air
+switch.off = As
+
+# Read by Windows Narrator after the name of a button
+narrator.selected = roghnaithe
+narrator.more_actions = Tuilleadh gníomhartha
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Icon near the clock
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Shown when the mouse is over the icon, and at the top of its menu. {status}: one of the "status.…" texts
+icon.status = {app}: {status}
+# {programs}: Synergy, Barrier…
+icon.conflicts = Coinbhleachtaí féideartha le {programs}
+
+menu.dashboard = Oscail an deais
+menu.install = Suiteáil leagan {version}…
+menu.diagnostics = Diagnóisic
+menu.about = Maidir leis
+menu.hide = Folaigh an deilbhín seo
+
+status.starting = ag tosú…
+status.paused = ar sos
+status.stopped = stoptha
+status.incomplete = suiteáil neamhiomlán
+status.changing = nóiméad amháin…
+status.searching = ag lorg {computer}…
+status.none = níl aon ríomhaire ceangailte
+status.connecting = ag ceangal le {computer}…
+# Both computers show a code, which the user must compare
+status.code = cód le cur i gcomparáid le {computer}
+# {time}: 21:44
+status.connected = ceangailte le {computer} ó {time}
+status.connected_without_screens = ceangailte le {computer}, ach ní féidir scáileáin a chomhroinnt
+status.updating = ag nuashonrú go leagan {version}…
+status.lost = cailleadh an ceangal le {computer}, ag triail arís…
+status.test_mode = mód tástála ó {time}
+status.disconnected = {computer} dícheangailte
+status.waiting_for_other = tá {computer} ag fanacht le ríomhaire eile
+# {available}: names of other computers, separated by commas
+status.not_found = níor aimsíodh {computer}; ar fáil: {available}
+# {computer} is already connected to {other_computer}, a third computer
+status.busy = tá {computer} ceangailte le {other_computer}
+status.accept_update_there = nuashonrú le glacadh ar {computer}
+status.too_old_there = leagan róshean ar {computer}
+status.update_needed = tá nuashonrú de dhíth chun ceangal le {computer}
+status.too_old_here = leagan róshean chun ceangal le {computer}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# What a computer is called when its name is not known
+# ---------------------------------------------------------------------------------------------------------------------
+
+# If the endings of words change with their place in the sentence, choose words that never change, such as "PC without a
+# name": these texts take the place of {computer} everywhere.
+# In the middle of a sentence, in place of {computer}
+computer.other = ríomhaire eile
+# At the start of a sentence
+computer.other_capitalized = Ríomhaire eile
+computer.unknown = ríomhaire anaithnid
+computer.this_one = an ríomhaire seo
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Notifications: 255 characters at most
+# ---------------------------------------------------------------------------------------------------------------------
+
+notice.busy = Tá {computer} ceangailte cheana le {other_computer}. Cliceáil chun ríomhaire eile a roghnú.
+notice.not_found = Níor aimsíodh {computer}. Cliceáil chun ríomhaire eile a roghnú.
+notice.version_needed = Tá leagan {version} de dhíth chun ceangal le {computer}.
+# Follows the previous one
+notice.install = Cliceáil chun é a shuiteáil.
+notice.screens_failed = Ní féidir scáileáin a chomhroinnt a thuilleadh. Atosaigh Windows chun an fhadhb a réiteach.
+notice.conflicts = Coinbhleachtaí féideartha le {programs}. Cliceáil chun a fháil amach cad ba cheart a dhéanamh.
+
+# Result of an update
+result.installed = Tá leagan {version} suiteáilte.
+result.kept = Theip ar an nuashonrú. Coinníodh leagan {version}.
+result.old_kept = Theip ar an nuashonrú. Coinníodh an leagan roimhe seo.
+result.failed = Theip ar an nuashonrú. Athshuiteáil {app}.
+
+# Different versions on the two computers: what is wrong, then what to do
+versions.too_old_there = Tá an leagan ar {computer} róshean chun ceangal.
+versions.too_old_here = Tá an leagan ar an ríomhaire seo róshean chun ceangal le {computer}.
+versions.accept_there = Glac leis an nuashonrú ar {computer}.
+versions.update_from_dashboard = Nuashonraigh é ó dheais {app}.
+versions.updating = Tá an nuashonrú ar siúl.
+versions.install_there = Suiteáil an leagan céanna ar {computer}.
+versions.install_here = Suiteáil ar an ríomhaire seo an leagan céanna atá ar {computer}.
+
+# File dropped on a computer, changed afterwards, which could not be sent back to the other one. {reason}: one of the
+# "reason.…" texts. {file}: summer.txt
+files.not_saved = Níorbh fhéidir “{file}” a shábháil ar {computer}. Coinníodh cóip ar an ríomhaire seo. Cliceáil chun í a fheiceáil. Cúis: {reason}.
+files.not_renamed = Níorbh fhéidir “{file}” a athainmniú ar {computer}: {reason}.
+files.not_deleted = Níorbh fhéidir “{file}” a scriosadh de {computer}: {reason}.
+files.several_not_done = Athruithe nach ndearnadh ar {computer}: {count}. An ceann deireanach, in “{file}”: {reason}.
+reason.modified = athraíodh é idir an dá linn
+reason.not_writable = comhad cosanta nó oscailte cheana, nó diosca lán
+reason.connection_lost = cailleadh an ceangal le linn an tseolta
+reason.name_taken = tá an t-ainm seo ar chomhad eile cheana
+reason.folder_not_empty = tá comhaid eile san fhillteán seo
+reason.unknown = cúis anaithnid
+
+# Session over, files left on this computer
+files.one_left = Níor cóipeáladh comhad amháin go {computer}. Cliceáil chun é a fheiceáil.
+files.several_left = Comhaid nár cóipeáladh go {computer}: {count}. Cliceáil chun iad a fheiceáil.
+
+# Copy refused. {path}: C:\Windows
+copy.whole_drive = Ní féidir tiomántán iomlán a chóipeáil. Roghnaigh na comhaid atá ann.
+copy.protected_folder = Tá an fillteán “{path}” cosanta. Roghnaigh na comhaid atá ann.
+copy.too_many_files = Tá an iomarca comhad in “{path}” (65,536 ar a mhéad). Cóipeáil é i roinnt céimeanna.
+copy.unknown_reason = Ní féidir “{path}” a chóipeáil go {computer}: cúis anaithnid.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Other programs that share the mouse and keyboard (Synergy, Barrier…)
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Several names in a row. {start}: all but the last, separated by commas
+conflicts.list = {start} agus {last}
+conflicts.running = Cláir eile a chomhroinneann an luch agus an méarchlár: {programs}.
+conflicts.explanation = Má úsáidtear le chéile iad, is féidir leo cur isteach ar a chéile: luch greamaithe, litreacha dúbailte…\n\nChun é sin a sheachaint:
+# A module of PowerToys, a Microsoft program. Use the name PowerToys gives it in your language ("Maus ohne Grenzen" in
+# German), or leave Mouse Without Borders
+conflicts.powertoys_module = Mouse Without Borders
+# What to do: one line per running program. First, the line for the PowerToys module
+conflicts.powertoys = {program}: múch an modúl seo in PowerToys.
+# All the other programs: Synergy, Barrier, Mouse Without Borders installed without PowerToys…
+conflicts.quit = {program}: dún é, agus bain de thosú Windows é.
+conflicts.solved = Tá an fhadhb réitithe: níl aon choinbhleacht fhéideartha le clár eile a thuilleadh.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Request from a computer that is not allowed yet
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title. {code}: 123 456
+approval.title = Ceangal le {computer}: cód {code}
+approval.title_done = Ceangal le {computer}
+approval.question = Scáileáin, luch agus méarchlár a chomhroinnt le {computer}?
+approval.instruction = Ná glac leis ach má thaispeánann {computer} an cód céanna.
+# Check box
+approval.block = Blocáil {computer} má dhiúltaím
+# {seconds}: 25
+approval.countdown = Diúltófar go huathoibríoch i gceann {seconds} s
+approval.waiting = Ag fanacht le {computer}…
+approval.accept_there = Glac leis an gcód ar {computer} freisin.
+approval.refused = Dhiúltaigh {computer} don cheangal
+approval.connection_lost = Cailleadh an ceangal le {computer}
+approval.try_again = Chun triail a bhaint as arís, oscail deais {app}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Connecting to a chosen computer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Window title
+connecting.title = Ceangal — {app}
+connecting.to_computer = Ag ceangal le {computer}…
+connecting.searching = Ag lorg an ríomhaire…
+connecting.in_progress = Ag ceangal…
+# {computer}: the one still connected
+connecting.still_connected = Fanfaidh tú ceangailte le {computer} le linn an chuardaigh.
+# Time left
+connecting.time_left = {seconds} s
+connecting.failed = Ní féidir ceangal le {computer}
+# "Give up": the text of button.give_up
+connecting.give_up_reconnects = Le “Éirigh as”, athcheanglófar le {computer} thú.
+connecting.stays_connected = Tá tú fós ceangailte le {computer}.
+# "Resume": the text of button.resume
+connecting.paused_here = Tá {computer} ar sos. Cliceáil “Lean ar aghaidh” i ndeais {app} ar dtús.
+connecting.sharing_paused_there = Tá an chomhroinnt ar sos ar {computer}.
+connecting.busy = Tá {computer} ceangailte cheana le {other_computer}.
+connecting.refused = Dhiúltaigh {computer} don cheangal.
+connecting.connection_lost = Cailleadh an ceangal.
+connecting.not_accepted_here = Níor glacadh leis an iarratas ar an ríomhaire seo.
+connecting.waiting_for_other = Tá {computer} ag fanacht le ríomhaire eile.
+connecting.no_answer = Níl {computer} ag freagairt. Seiceáil go bhfuil sé ar siúl agus ar an líonra céanna.
+connecting.settings_not_saved = Ní féidir na socruithe a shábháil.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Question asked before an update
+# ---------------------------------------------------------------------------------------------------------------------
+
+update.title = Nuashonrú — {app}
+update.question = Leagan {version} a shuiteáil?
+update.explanation = Is é {computer} a chuireann ar fáil é. Cuirfear isteach ar an gcomhroinnt ar feadh thart ar nóiméad. Coinneofar do shocruithe.
+update.explanation_website = Ón suíomh gréasáin oifigiúil a thagann sé. Cuirfear isteach ar an gcomhroinnt ar feadh thart ar nóiméad. Coinneofar do shocruithe.
+update.no_longer_available = Níl an leagan seo ar fáil a thuilleadh.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "Add a computer" window
+# ---------------------------------------------------------------------------------------------------------------------
+
+add.title = Cuir ríomhaire leis
+add.name = Ainm nó seoladh an ríomhaire
+add.port = Port (roghnach)
+# "Computers": the text of page.computers. OFFICE: a sample name
+add.help = Mar shampla, OIFIG nó 192.168.1.24. Taispeántar a sheoladh agus a phort ag barr a leathanaigh Ríomhairí.
+add.invalid_name = Cuir isteach ainm nó seoladh bailí, gan spásanna.
+add.invalid_port = Caithfidh an port a bheith idir 1024 agus 65535, nó fágtha folamh.
+add.will_disconnect = Má fhreagraíonn an ríomhaire, dícheanglófar ó {computer} thú.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Title of the window that represents, here, a window of another computer. {title}: the original title
+# ---------------------------------------------------------------------------------------------------------------------
+
+mirror.connection_lost = {title} — ceangal caillte
+# Right-click on the taskbar button of that window: headings above the recent files, and above the most used files
+list.recent = Le déanaí
+list.frequent = Minic
+# A recent file was chosen, but it no longer exists. {file}: its name
+list.missing = Níl “{file}” ar fáil. Seans gur bogadh, gur athainmníodh nó gur scriosadh é. Bain den liosta é?
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------------------------------------------------
+
+dashboard.title = {app} — Deais
+dashboard.action_failed = Theip ar an ngníomh. Triail arís.
+dashboard.setting_unavailable = Níl an socrú ar fáil faoi láthair.
+
+page.computers = Ríomhairí
+page.layout = Leagan amach
+page.updates = Nuashonruithe
+page.diagnostics = Diagnóisic
+page.options = Roghanna
+page.about = Maidir leis
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Computers page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# At the top of the page: the current connection
+connection.incomplete = Suiteáil neamhiomlán
+connection.reinstall = Athshuiteáil {app}.
+connection.paused = Comhroinnt ar sos
+# "Resume": the text of button.resume
+connection.resume = Cliceáil “Lean ar aghaidh” chun athcheangal.
+connection.stopped = Comhroinnt stoptha
+# "Diagnostics": the text of page.diagnostics
+connection.see_diagnostics = Oscail an leathanach Diagnóisic.
+connection.starting = Ag tosú…
+connection.connected = Ceangailte le {computer}
+connection.without_screens = Ní féidir scáileáin a chomhroinnt. Oscail an leathanach Diagnóisic.
+connection.since = Ó {time}.
+connection.none = Níl aon ríomhaire ceangailte
+connection.choose = Roghnaigh ceann thíos.
+connection.check_computer = Seiceáil go bhfuil sé ar siúl agus ar an líonra céanna.
+connection.compare_codes = Ná glac leis ach má tá an dá chód mar a chéile.
+# "Updates": the text of page.updates
+connection.see_updates = Oscail an leathanach Nuashonruithe.
+
+# Titles of the parts of the page
+computers.allowed = Ríomhairí ceadaithe
+computers.blocked_title = Ríomhairí blocáilte
+computers.add = Cuir ríomhaire leis
+
+computers.this_one = An ríomhaire seo
+computers.this_one_named = An ríomhaire seo: {computer}
+# {address}: 192.168.1.24. {port}: 47811
+computers.address = Seoladh {address}, port {port}. Cuir isteach iad ar ríomhaire eile mura n-aimsíonn sé an ceann seo.
+computers.port = Port {port}. Cuir isteach é ar ríomhaire eile mura n-aimsíonn sé an ceann seo.
+
+# Below the name of a computer
+computers.searching = Ag cuardach…
+# {date}: 28/12/2026
+computers.not_found = Níor aimsíodh é. Ceadaithe ar {date}.
+computers.paused = Ar sos.
+computers.blocked = Blocáilte ar {date}.
+computers.never_connected = Níor ceanglaíodh riamh.
+computers.never_connected_port = Níor ceanglaíodh riamh (port {port}).
+# The next four take the place of {state} in one of those that follow
+state.connected = Ceangailte
+state.available = Ar fáil
+state.busy = Ceangailte le {other_computer}
+state.sharing_paused = Tá an chomhroinnt ar sos ar {computer}
+computers.state = {state}.
+computers.state_version = {state}, leagan {version}.
+computers.state_older = {state}, leagan níos sine.
+computers.state_newer = {state}, leagan níos nuaí.
+
+# No computer allowed yet
+computers.first = Suiteáil {app} ar ríomhaire eile chun scáileáin a chomhroinnt
+computers.first_detail = Taispeánfar thíos ansin é.
+computers.not_listed = Nach bhfuil sé ar an liosta?
+computers.not_listed_detail = Cuir leis é de réir ainm nó seolta.
+computers.list_unavailable = Níl an liosta ar fáil faoi láthair
+
+# Questions asked before acting
+question.connect = Ceangal le {computer}?
+# {other_computer}: the computer connected right now
+question.connect_detail = Má fhreagraíonn {computer}, dícheanglófar ó {other_computer} thú.
+question.unblock = {computer} a dhíbhlocáil?
+question.unblock_detail = Beidh sé in ann cead comhroinnte a iarraidh arís.
+question.pause = {computer} a chur ar sos?
+# "Resume": the text of button.resume
+question.pause_detail = Beidh sé dícheangailte go dtí go gcliceálann tú “Lean ar aghaidh”.
+question.forget = Dearmad a dhéanamh de {computer}?
+question.forget_detail = Beidh ort cead comhroinnte a thabhairt arís.
+question.forget_connected = Dícheanglófar é. Beidh ort cead comhroinnte a thabhairt arís.
+question.pause_sharing = An chomhroinnt a chur ar sos?
+question.pause_sharing_detail = Dícheanglófar {computer}.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Layout page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# Picture of the screens, read by Narrator. {screens}: 1, 2 of OFFICE, 3
+layout.description = Scáileáin, ó chlé go deas: {screens}
+layout.other_screen = {number} de {computer}
+layout.position = Suíomh {computer}
+layout.position_other = Suíomh ríomhaire eile
+layout.custom = Suíomh saincheaptha, socraithe in Windows. Má roghnaíonn tú taobh, glacfaidh sé a áit.
+layout.unknown = Ceangail chun an suíomh reatha a fheiceáil.
+layout.centered = Láraithe go hingearach.
+layout.apply = An suíomh seo a chur i bhfeidhm?
+layout.stays_connected = Ní bhrisfear an ceangal.
+layout.next_connection = Úsáidfear é don chéad cheangal eile.
+layout.precise = Suíomh beacht
+layout.precise_detail = Chun {computer} a chur níos airde, níos ísle nó idir dhá scáileán, úsáid socruithe Windows.
+layout.precise_later = Ar fáil i socruithe Windows tar éis ceangail.
+layout.failed = Ní féidir na scáileáin a bhogadh.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Updates page
+# ---------------------------------------------------------------------------------------------------------------------
+
+updates.version = Leagan {version}
+updates.installing = Leagan {version} á shuiteáil…
+updates.interruption = Cuirtear isteach ar an gcomhroinnt ar feadh thart ar nóiméad.
+updates.available = Tá leagan {version} ar fáil
+updates.needed = Tá sé de dhíth chun ceangal le {computer}.
+updates.current_version = Tá {version} agat.
+updates.newer_there = Tá leagan níos nuaí ar {computer}
+updates.outdated_there = Níl {computer} cothrom le dáta
+updates.same_version = Tá an leagan céanna ar do ríomhairí
+# {this_computer} and {computer}: names of the two computers
+updates.same_version_detail = {version} ar {this_computer} agus {computer}.
+updates.install_here = Suiteáil an leagan céanna ar an ríomhaire seo.
+
+# Title of the part that contains the next switch
+updates.allowed_section = Nuair atá leagan níos nuaí ar ríomhaire ceadaithe
+updates.automatic = Suiteáil go huathoibríoch é
+updates.automatic_detail = Nuair nach bhfuil an ríomhaire in úsáid, nó láithreach má tá sé de dhíth chun ceangal.
+updates.website_section = Suíomh gréasáin oifigiúil
+updates.search = Seiceáil an bhfuil leagan nua ann
+updates.checking = Ag seiceáil…
+updates.up_to_date = Tá an leagan is déanaí agat.
+updates.unreachable = Níl an suíomh gréasáin oifigiúil ag freagairt. Triail arís níos déanaí.
+updates.downloading = Á íoslódáil: {percent}%
+updates.download_interrupted = Cuireadh isteach ar an íoslódáil. Triail arís.
+updates.unverified = Níorbh fhéidir an leagan a aimsíodh a fhíorú: ní shuiteálfar é.
+# {windows}: Windows 11 24H2
+updates.windows_too_old = Teastaíonn {windows} ar a laghad ó leagan {version}.
+updates.weekly = Seiceáil go huathoibríoch gach seachtain
+updates.weekly_detail = Iarrfar do chead i gcónaí sula suiteálfar aon rud.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Options page
+# ---------------------------------------------------------------------------------------------------------------------
+
+options.language = Teanga
+# First entry of the list of languages: use the same one as Windows
+options.windows_language = Teanga Windows
+options.translations = Aistriúcháin
+options.translations_detail = Ceartaigh téacs nó cuir teanga leis.
+# Entries of this menu. {language}: the language now used, such as Polski
+options.edit_translation = Cuir an t-aistriúchán in eagar: {language}
+options.add_language = Cuir teanga leis…
+# Last entry of the list of languages to add: a language that isn't there
+options.other_language = Teanga eile…
+options.report_error = Tuairiscigh earráid…
+options.send_translation = Seol m'aistriúchán…
+# Translation being tested by a translator, in the list of languages: "Polski (test)"
+options.trial_language = {language} (tástáil)
+# {file}: file name, such as pl.txt
+options.trial = Aistriúchán á thástáil: {file}
+options.trial_count = Téacsanna aistrithe: {count} as {total}. Earráidí: {errors}.
+# After the first ten errors
+options.trial_more = Tuilleadh earráidí: {count}.
+# At least one file is in the folder, but none is selected
+options.trials = Aistriúcháin le tástáil
+options.trials_detail = Roghnaigh ceann ar liosta na dteangacha.
+# "Add a language" window. Leave eo and fr-ca as they are.
+new_language.title = Cuir teanga leis
+new_language.name = Ainm na teanga
+new_language.code = Cód
+new_language.help = Scríobh an t-ainm mar a deirtear sa teanga sin é. Bíonn dhá nó trí litir sa chód, mar shampla eo don Esperanto. Do leagan tíre: fr-ca.
+new_language.invalid_name = Cuir isteach ainm na teanga.
+new_language.invalid_code = Cuir isteach cód dhá nó trí litir, mar shampla eo, nó leagan tíre, mar shampla fr-ca.
+new_language.exists = Tá an teanga seo ar liosta na dteangacha cheana.
+# Errors in a translation being tested. {name}: name of the text, such as button.cancel. {error}: one of the texts below.
+translation.line_name = Líne {line}, {name}: {error}
+translation.line = Líne {line}: {error}
+translation.unreadable = ní féidir an comhad a léamh nó tá sé rómhór
+translation.encoding = sábháil an comhad i bhformáid UTF-8
+translation.format = caithfidh an líne a bheith mar “ainm = téacs”
+translation.empty = téacs folamh
+translation.duplicate = úsáideadh an t-ainm seo cheana thuas
+translation.unknown = ainm anaithnid
+translation.braces = ní hionann na focail idir lúibíní slabhracha agus focail an téacs Béarla
+translation.too_long = téacs rófhada, {maximum} carachtar ar a mhéad
+translation.comma = ní cheadaítear camóg i gcnaipe
+options.advanced = Ardroghanna
+options.drag_image = Coigeartaigh méid na híomhá agus í á tarraingt idir dhá scáileán a bhfuil scálú difriúil acu
+options.drag_image_detail = Múch an rogha seo mura leanann an íomhá an luch i gceart.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, About page
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {date}: the text of about.date. {number}: protocol number, 65
+about.description = Comhroinn fuinneoga, luch, méarchlár agus gearrthaisce idir do ríomhairí, agus tarraing agus scaoil ó cheann go ceann eile.\nLeagan: {date}, prótacal {number}.
+about.date = {date} ag {time}
+about.date_unknown = dáta anaithnid
+about.license = Ceadúnas MIT
+# {copyright}: Copyright © 2026 …
+about.license_detail = {copyright}. Saorbhogearra, curtha ar fáil gan bharánta.
+about.licenses_failed = Ní féidir na ceadúnais a thaispeáint.
+about.third_party = Bogearraí tríú páirtí
+# {role}: one of the "component.…" texts. {license}: MIT, BSD 2-Clause…
+about.third_party_detail = {role}. Ceadúnas {license}.\nScríofa ag {authors}
+about.installed = Leagan suiteáilte: {driver}
+about.website = Suíomh gréasáin {program}
+component.sudovda = Tiománaí scáileán fíorúil
+component.nefcon = Suiteáil an tiománaí
+component.lz4 = Comhbhrú na n-íomhánna a sheoltar
+component.monocypher = Criptiú na cumarsáide idir ríomhairí
+component.inno_setup = Suiteáil an chláir
+license.mit = MIT
+license.mit_or_cc0 = MIT nó CC0 (fearann poiblí)
+license.bsd = BSD 2-Clause
+license.bsd_or_cc0 = BSD 2-Clause nó CC0 (fearann poiblí)
+license.inno_setup = Inno Setup
+
+# Virtual display driver: its name, version and status
+driver.missing = SudoVDA ar iarraidh
+driver.status = {driver} {version}, {status}
+driver.status_unknown = stádas anaithnid
+driver.error = earráid (cód {code})
+driver.running = ag rith
+driver.stopped = stoptha
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Dashboard, Diagnostics page
+# ---------------------------------------------------------------------------------------------------------------------
+
+diagnostics.checks = Nithe a seiceáladh
+diagnostics.checking = Ag seiceáil…
+diagnostics.reactivating = Á chur ar siúl arís…
+diagnostics.this_computer_only = Baineann sé leis an ríomhaire seo amháin.
+diagnostics.copied = Cóipeáladh an diagnóisic.
+diagnostics.copy_failed = Ní féidir cóipeáil. Triail arís.
+diagnostics.all_good = Tá gach rud i gceart
+diagnostics.problems = Fadhbanna a aimsíodh: {count}
+diagnostics.to_check = Nithe le seiceáil: {count}
+# One line of the copied text. {check}: one of the "check.…" texts. {finding}: one of the "finding.…" texts
+diagnostics.line = {check}: {finding}
+# First line of the copied text
+diagnostics.header = Diagnóisic {app} {version}, ríomhaire {computer}, {date} ag {time}
+
+# Items checked
+check.service = Seirbhís Windows
+check.sharing = Comhroinnt
+check.keyboard = Méarchlár ar an scáileán glasála
+check.drag_and_drop = Tarraing agus scaoil
+check.screens = Comhroinnt scáileán
+check.taskbars = Tascbharra
+check.connection = Ceangal
+check.versions = Leaganacha
+check.other_programs = Cláir chomhroinnte eile
+check.windows = Leagan Windows
+
+# What was found, written after the name of the item and a colon
+finding.not_checked = gan seiceáil
+finding.running = ag rith
+finding.paused = ar sos
+finding.stopped = stoptha
+finding.not_installed = gan suiteáil
+finding.starting_or_stopping = ag tosú nó ag stopadh
+finding.sharing_answers = ag rith, ag freagairt
+finding.stuck = greamaithe le {seconds} s
+finding.sharing_silent = ann, ach gan freagairt
+finding.other_version = ní hionann an leagan agus leagan an deilbhín seo
+finding.missing = ar iarraidh
+finding.missing_like_service = ar iarraidh, cosúil leis an tseirbhís
+finding.answers_in = freagraíonn sé i {milliseconds} ms
+finding.program_frozen = clár reoite, gan freagra
+finding.program_missing = clár ar iarraidh
+finding.drag_frozen = clár reoite
+finding.drag_admin_frozen = clár d'fhuinneoga riarthóra reoite
+finding.drag_stopped = clár stoptha, ag atosú i gceann {seconds} s
+finding.drag_admin_stopped = clár d'fhuinneoga riarthóra stoptha, ag atosú i gceann {seconds} s
+finding.starting = ag tosú
+finding.answers = ag freagairt
+finding.not_in_use = gan úsáid faoi láthair
+finding.driver_failed = níl tiománaí na scáileán fíorúil ag obair
+finding.driver_disabled = tiománaí na scáileán fíorúil múchta
+finding.reactivating = á chur ar siúl arís
+finding.reactivation_failed = níorbh fhéidir é a chur ar siúl arís
+# {found} screens out of {expected}
+finding.screens_starting = á gcruthú, {found} as {expected}
+finding.screens_missing = {found} as {expected} amháin
+finding.screens_good = {found} as {expected}, tiománaí ag obair mar is gnách
+finding.taskbars_match = mar atá ar {computer}
+finding.taskbars_size = níl sé ar an méid céanna agus atá ar {computer}
+finding.taskbars_edge = níl sé ar an taobh céanna den scáileán agus atá ar {computer}
+finding.taskbars_screens = níl sé le feiceáil ar na scáileáin chéanna agus atá ar {computer}
+finding.taskbars_compensated = {finding} (difríocht cúitithe)
+finding.versions_unknown = beidh a fhios tar éis ceangail
+finding.compatible = comhoiriúnach (prótacal {this_protocol})
+# {other_protocol} and {this_protocol}: protocol numbers
+finding.incompatible = neamh-chomhoiriúnach (prótacal {other_protocol} ar {computer}, {this_protocol} ar an ríomhaire seo)
+finding.no_computer = níl aon ríomhaire ceangailte
+finding.no_program = níl aon cheann ag rith
+finding.programs_running = {programs} ag rith
+finding.waiting_for_connection = ag fanacht le ceangal
+# {windows}: Windows 10 (19045)
+finding.windows_untested = {windows}, gan tástáil le {app}
+
+# What to do
+advice.restart_or_reinstall = Atosaigh Windows. Má leanann an fhadhb, athshuiteáil {app}.
+advice.restart = Atosaigh Windows.
+# "Resume": the text of button.resume. "Computers": the text of page.computers
+advice.resume = Cliceáil “Lean ar aghaidh” ar an leathanach Ríomhairí.
+advice.reinstall = Athshuiteáil {app}.
+advice.one_minute = Seiceáil arís i gceann nóiméid.
+advice.few_seconds = Seiceáil arís i gceann cúpla soicind.
+advice.pause_then_resume = Má leanann an fhadhb, cuir an chomhroinnt ar sos, ansin lean léi.
+advice.sign_in_again = Logáil amach as Windows, ansin logáil isteach arís.
+advice.restarting_one_minute = Atosaíonn sé as féin. Seiceáil arís i gceann nóiméid.
+advice.restarting_few_seconds = Atosaíonn sé as féin. Seiceáil arís i gceann cúpla soicind.
+advice.local_keyboard = Idir an dá linn, cuir isteach do UAP nó do phasfhocal Windows ar mhéarchlár an ríomhaire seo.
+advice.drag_frozen = Níl tarraingt agus scaoileadh ag obair a thuilleadh. Cuir an chomhroinnt ar sos, ansin lean léi.
+advice.drag_coming_back = Beidh tarraingt agus scaoileadh ar fáil arís i gceann cúpla soicind.
+# "Turn back on": the text of button.reactivate
+advice.reactivate = Cliceáil “Cuir ar siúl arís” chun scáileáin a chomhroinnt arís.
+advice.screens_coming_back = Tá siad á n-athchóiriú. Seiceáil arís i gceann cúpla soicind.
+advice.taskbars = Seans nach n-oirfidh fuinneoga uasmhéadaithe i gceart. In Windows, socraigh an tascbharra ar an mbealach céanna ar gach ríomhaire.
+# "Computers": the text of page.computers
+advice.choose = Roghnaigh ríomhaire ar an leathanach Ríomhairí.
+advice.check_network = Seiceáil an líonra, agus nach bhfuil {computer} ina chodladh.
+advice.check_computer = Seiceáil go bhfuil {computer} ar siúl, ar an líonra céanna, agus nach bhfuil an chomhroinnt ar sos air.
+advice.quit_programs = Coinbhleachtaí féideartha: dún {programs}.
+advice.windows_untested = D'fhéadfadh gnéithe áirithe a bheith in easnamh nó gan oibriú i gceart.
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Installer
+# ---------------------------------------------------------------------------------------------------------------------
+
+# {installed}: 0.12.0. {package}: 0.11.0
+setup.newer = Tá leagan {installed} de {app} suiteáilte cheana. Tá sé níos nuaí ná an ceann seo ({package}), mar sin níor athraíodh aon rud.
+# On Windows 10 only: a Yes / No question
+setup.windows_10 = Níor tástáladh {app} le Windows 10. D'fhéadfadh gnéithe áirithe a bheith in easnamh nó gan oibriú i gceart.\nSuiteáil mar sin féin?
+# {folder}: C:\Program Files\PartageFenetres…
+setup.incomplete = Níl an tsuiteáil críochnaithe. Atosaigh Windows, ansin triail arís.\nMá tharlaíonn sé arís, féach na sonraí in {folder}
+# Last page. The next text is its check box, which opens the Computers page
+setup.finished = Tá deilbhín {app} in aice leis an gclog. Suiteáil {app} ar do ríomhairí eile freisin.
+setup.open_computers = Roghnaigh ríomhaire le comhroinnt leis
+# Uninstalling: a Yes / No question
+setup.keep = An bhfuil fonn ort do shocruithe agus liosta na ríomhairí ceadaithe a choinneáil?\nÚsáidfear iad má athshuiteálann tú {app}.
+setup.leftovers = Níorbh fhéidir roinnt comhad a scriosadh. Atosaigh Windows, ansin scrios an fillteán {folder}
