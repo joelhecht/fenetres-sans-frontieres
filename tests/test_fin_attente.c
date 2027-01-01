@@ -51,6 +51,18 @@ int main(void)
     VERIFIER(!attente_finie(&s, &INSTALLEE, 401000));
     VERIFIER(!attente_finie(&s, NULL, 402000));
 
+    // Tableau de bord fermé au début de l'installation, pas pendant le téléchargement ni pour une réponse manquée
+    s = (SuiviAttente){ 0 };
+    VERIFIER(!installation_commencee(&s, &TELECHARGEMENT, 1000));
+    VERIFIER(!installation_commencee(&s, NULL, 1500));
+    VERIFIER(!installation_commencee(&s, &TELECHARGEMENT, 2000));
+    VERIFIER(!installation_commencee(&s, NULL, 2600));
+    VERIFIER(!installation_commencee(&s, NULL, 3500));
+    VERIFIER(installation_commencee(&s, NULL, 3600));
+    s = (SuiviAttente){ 0 };
+    VERIFIER(!installation_commencee(&s, &ACCEPTEE, 1000));
+    VERIFIER(installation_commencee(&s, &INSTALLEE, 1250));
+
     printf("%d vérifications, %d échecs\n", nb_verifications, nb_echecs);
     return nb_echecs != 0;
 }

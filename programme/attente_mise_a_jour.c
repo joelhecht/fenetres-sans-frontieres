@@ -2,6 +2,7 @@
 #include "attente_mise_a_jour.h"
 
 #include "liste_postes.h"
+#include "place_du_panneau.h"
 #include "textes.h"
 
 #include <stdlib.h>
@@ -103,9 +104,17 @@ static void dessiner_element(const DRAWITEMSTRUCT *element)
 static DWORD WINAPI suivre_le_partage(LPVOID fenetre)
 {
     SuiviAttente suivi = { 0 };
+    int panneau_ferme = 0;
     for (;;) {
         EtatLiaison etat;
         const int lu = lire_etat_liaison(&etat);
+        if (!panneau_ferme && installation_commencee(&suivi, lu ? &etat : NULL, GetTickCount64())) {
+            // Une seule fois : l'utilisateur peut le rouvrir
+            panneau_ferme = 1;
+            HWND panneau = FindWindowW(CLASSE_PANNEAU, NULL);
+            if (panneau)
+                PostMessageW(panneau, WM_CLOSE, 0, 0);
+        }
         if (attente_finie(&suivi, lu ? &etat : NULL, GetTickCount64())) {
             PostMessageW(fenetre, WM_CLOSE, 0, 0);
             return 0;

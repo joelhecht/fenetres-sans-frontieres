@@ -497,7 +497,8 @@ chaque session **au niveau ordinaire**, une instance par session. Il reste là q
   dossier étant réservé aux administrateurs.
 - **Questions à l'utilisateur** : code à comparer pour autoriser un ordinateur (`question_appairage.c`), mise à jour
   proposée (`question_mise_a_jour.c`). Une fois acceptée, une petite fenêtre (`attente_mise_a_jour.c`), dans son propre
-  programme, reste ouverte pendant que le partage et l'icône sont remplacés.
+  programme, reste ouverte pendant que le partage et l'icône sont remplacés. Le tableau de bord se ferme quand
+  l'installation commence.
 - **Textes** (`textes.c`) : dans la langue de Windows, ou celle choisie dans la page « Options ». Les traductions de
   l'utilisateur sont lues dans `Documents\Fenêtres sans frontières\i18n`.
 - **Logiciels semblables** (`logiciels_semblables.c`) : toutes les 5 s, l'icône cherche dans sa session Mouse Without

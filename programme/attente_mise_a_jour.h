@@ -16,11 +16,15 @@
 
 typedef struct {
     int coupee;                // le partage a cessé de répondre : l'installation a commencé
-    ULONGLONG debut, sans_suite_depuis;
+    ULONGLONG debut, sans_suite_depuis, muet_depuis;
 } SuiviAttente;
 
 // etat : NULL si le partage ne répond pas. Renvoie 1 quand il n'y a plus rien à attendre.
 int attente_finie(SuiviAttente *suivi, const EtatLiaison *etat, ULONGLONG maintenant);
+
+// Vrai une fois l'installation commencée : le tableau de bord n'a plus rien de juste à montrer.
+// Pas pendant un téléchargement : c'est lui qui propose de réessayer après une coupure.
+int installation_commencee(SuiviAttente *suivi, const EtatLiaison *etat, ULONGLONG maintenant);
 
 // --- La fenêtre
 
