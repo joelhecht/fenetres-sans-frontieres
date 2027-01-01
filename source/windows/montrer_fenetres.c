@@ -850,6 +850,24 @@ static void ramener_fenetre(HWND fenetre, Zone cadre)
     printf("L'autre poste ne peut rien afficher : fenêtre ramenée sur les écrans de ce poste : %s\n", nom);
 }
 
+static int64_t surface_dans(Zone cadre, const Zone *zones, int nombre)
+{
+    int64_t surface = 0;
+    for (int k = 0; k < nombre; k++) {
+        const Zone partie = intersection_zones(cadre, zones[k]);
+        if (!zone_vide(partie))
+            surface += (int64_t)(partie.droite - partie.gauche) * (partie.bas - partie.haut);
+    }
+    return surface;
+}
+
+// Comparée par surfaces : lâchée à cheval sur un bord extérieur, une fenêtre peut avoir son centre hors de tout écran
+static int surtout_chez_l_autre(Zone cadre, const Positions *pos)
+{
+    return surface_dans(cadre, pos->zones_virtuelles, pos->nb_virtuels) >
+           surface_dans(cadre, pos->zones_reelles, pos->nb_reels);
+}
+
 // Tant que l'autre ne peut rien afficher, les fenêtres qui arrivent sur ses écrans reviennent ici ; celles qui y
 // étaient quand il a cessé d'afficher restent, elles réapparaîtront chez lui
 static void ramener_les_arrivees(const EtatFenetres *etat)
@@ -878,11 +896,7 @@ static void ramener_les_arrivees(const EtatFenetres *etat)
         int deja = 0;
         for (uint32_t k = 0; k < nb_deja_la && !deja; k++)
             deja = deja_la[k] == f->identifiant;
-        Position centre = { (f->cadre.gauche + f->cadre.droite) / 2, (f->cadre.haut + f->cadre.bas) / 2 };
-        int chez_l_autre = 0;
-        for (int k = 0; k < pos->nb_virtuels && !chez_l_autre; k++)
-            chez_l_autre = zone_contient(pos->zones_virtuelles[k], centre);
-        if (deja || !chez_l_autre)
+        if (deja || !surtout_chez_l_autre(f->cadre, pos))
             continue;
         int libre = -1, recente = 0;
         for (int k = 0; k < MAX_FENETRES && !recente; k++) {
