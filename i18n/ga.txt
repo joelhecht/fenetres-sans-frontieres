@@ -138,6 +138,7 @@ notice.version_needed = Tá leagan {version} de dhíth chun ceangal le {computer
 # Follows the previous one
 notice.install = Cliceáil chun é a shuiteáil.
 notice.screens_failed = Ní féidir scáileáin a chomhroinnt a thuilleadh. Atosaigh Windows chun an fhadhb a réiteach.
+notice.unsafe_settings = Is féidir le cuntais eile na socruithe a athrú: ar mhaithe le slándáil, fanann an chomhroinnt stoptha. Díshuiteáil {app} gan na socruithe a choinneáil, ansin athshuiteáil é.
 notice.conflicts = Coinbhleachtaí féideartha le {programs}. Cliceáil chun a fháil amach cad ba cheart a dhéanamh.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Leagan {version} a shuiteáil?
 update.explanation = Is é {computer} a chuireann ar fáil é. Cuirfear isteach ar an gcomhroinnt ar feadh thart ar nóiméad. Coinneofar do shocruithe.
 update.explanation_website = Ón suíomh gréasáin oifigiúil a thagann sé. Cuirfear isteach ar an gcomhroinnt ar feadh thart ar nóiméad. Coinneofar do shocruithe.
 update.no_longer_available = Níl an leagan seo ar fáil a thuilleadh.
+update.installing = Leagan {version} á shuiteáil…
+update.installing_detail = Leanfaidh an chomhroinnt ar aghaidh uaithi féin, faoi cheann níos lú ná nóiméad de ghnáth. Is féidir leat an fhuinneog seo a dhúnadh: leanfaidh an nuashonrú.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

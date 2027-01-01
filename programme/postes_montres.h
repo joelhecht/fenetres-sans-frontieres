@@ -61,7 +61,7 @@ typedef struct {
     WCHAR titre[TAILLE_TEXTE_MONTRE], detail[TAILLE_TEXTE_MONTRE];
 } LiaisonMontree;
 
-// etat : NULL si le partage ne répond pas ; service : SERVICE_RUNNING… ou 0 s'il n'est pas installé
+// etat : NULL si le partage ne répond pas ; service : SERVICE_RUNNING…, SERVICE_DOSSIER_DOUTEUX, ou 0 s'il n'est pas installé
 void composer_liaison(const EtatLiaison *etat, DWORD service, LiaisonMontree *montree);
 
 typedef enum { SAISIE_BONNE, SAISIE_NOM_REFUSE, SAISIE_PORT_REFUSE } VerdictSaisie;

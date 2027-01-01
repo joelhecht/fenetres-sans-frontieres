@@ -138,6 +138,7 @@ notice.version_needed = Savienojumam ar datoru {computer} ir vajadzīga versija 
 # Follows the previous one
 notice.install = Noklikšķiniet, lai to instalētu.
 notice.screens_failed = Ekrānus vairs nevar koplietot. Lai novērstu problēmu, restartējiet Windows.
+notice.unsafe_settings = Citi konti var mainīt iestatījumus, tāpēc drošības dēļ koplietošana paliek apturēta. Atinstalējiet {app}, nesaglabājot iestatījumus, un instalējiet to vēlreiz.
 notice.conflicts = Iespējami konflikti: {programs}. Noklikšķiniet, lai uzzinātu, ko darīt.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Vai instalēt versiju {version}?
 update.explanation = To nodrošina dators {computer}. Koplietošana tiks pārtraukta apmēram uz minūti. Jūsu iestatījumi tiks saglabāti.
 update.explanation_website = Tā nāk no oficiālās vietnes. Koplietošana tiks pārtraukta apmēram uz minūti. Jūsu iestatījumi tiks saglabāti.
 update.no_longer_available = Šī versija vairs nav pieejama.
+update.installing = Notiek versijas {version} instalēšana…
+update.installing_detail = Koplietošana atsāksies pati, parasti ātrāk nekā minūtes laikā. Šo logu varat aizvērt: atjaunināšana turpināsies.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

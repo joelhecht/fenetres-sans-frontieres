@@ -263,6 +263,38 @@ static void tester_copies(void)
     rangement = machine;
 }
 
+// Ajoute un droit au dossier, comme l'Explorateur quand on clique sur « Continuer » pour l'ouvrir
+static int ajouter_un_droit(const WCHAR *compte, DWORD droits)
+{
+    PACL anciens = NULL, nouveaux = NULL;
+    PSECURITY_DESCRIPTOR descripteur = NULL;
+    EXPLICIT_ACCESSW ajout;
+    BuildExplicitAccessWithNameW(&ajout, (WCHAR *)compte, droits, GRANT_ACCESS, SUB_CONTAINERS_AND_OBJECTS_INHERIT);
+    int fait = GetNamedSecurityInfoW(rangement.dossier, SE_FILE_OBJECT, DACL_SECURITY_INFORMATION, NULL, NULL, &anciens, NULL,
+                                     &descripteur) == ERROR_SUCCESS &&
+               SetEntriesInAclW(1, &ajout, anciens, &nouveaux) == ERROR_SUCCESS &&
+               SetNamedSecurityInfoW(rangement.dossier, SE_FILE_OBJECT, DACL_SECURITY_INFORMATION, NULL, NULL, nouveaux,
+                                     NULL) == ERROR_SUCCESS;
+    LocalFree(nouveaux);
+    LocalFree(descripteur);
+    return fait;
+}
+
+// Une lecture en trop n'a rien pu changer au dossier : retirée. Une écriture : dossier refusé, et laissé tel quel.
+static void tester_droits_ajoutes(void)
+{
+    WCHAR compte[256];
+    DWORD taille = ARRAYSIZE(compte);
+    VERIFIER(GetUserNameW(compte, &taille));
+    VERIFIER(ajouter_un_droit(compte, FILE_GENERIC_READ | FILE_GENERIC_EXECUTE) && !fichier_reserve(L"reglages.txt"));
+    VERIFIER(!droit_de_lecture_retire());
+    VERIFIER(preparer_rangement(&rangement) == RANGEMENT_PRET && droit_de_lecture_retire());
+    VERIFIER(fichier_reserve(L"reglages.txt") && fichier_reserve(L"identite.cle"));
+    VERIFIER(ajouter_un_droit(compte, FILE_GENERIC_READ | FILE_ADD_FILE));
+    VERIFIER(preparer_rangement(&rangement) == RANGEMENT_DOUTEUX);
+    VERIFIER(preparer_rangement(&rangement) == RANGEMENT_DOUTEUX);
+}
+
 int main(void)
 {
     WCHAR temporaire[MAX_PATH];
@@ -294,6 +326,7 @@ int main(void)
         VERIFIER(fichier_reserve(L"identite.cle") && fichier_reserve(L"postes_appaires.txt") &&
                  fichier_reserve(L"reglages.txt"));
         tester_copies();
+        tester_droits_ajoutes();
         supprimer_dossier();
     } else {
         printf("Rangement de la machine non essayé : lancer le test en administrateur\n");

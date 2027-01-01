@@ -134,6 +134,7 @@ notice.version_needed = La version {version} est nécessaire pour se connecter �
 # À la suite du précédent
 notice.install = Cliquez pour l'installer.
 notice.screens_failed = Les écrans ne peuvent plus être partagés. Redémarrez Windows pour corriger le problème.
+notice.unsafe_settings = D'autres comptes peuvent modifier les réglages du partage : par sécurité, il reste arrêté. Désinstallez {app} sans garder les réglages, puis réinstallez-le.
 notice.conflicts = Conflits possibles avec {programs}. Cliquez pour savoir quoi faire.
 
 # Résultat d'une mise à jour
@@ -247,6 +248,8 @@ update.question = Installer la version {version} ?
 update.explanation = Elle est fournie par {computer}. Le partage sera interrompu environ une minute. Vos réglages seront conservés.
 update.explanation_website = Elle vient du site officiel. Le partage sera interrompu environ une minute. Vos réglages seront conservés.
 update.no_longer_available = Cette version n'est plus disponible.
+update.installing = Installation de la version {version}…
+update.installing_detail = Le partage reprendra tout seul à la fin de l'installation. Cela dure en général moins d'une minute. Vous pouvez fermer cette fenêtre : la mise à jour continuera.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # Fenêtre « Ajouter un ordinateur »

@@ -138,6 +138,7 @@ notice.version_needed = Version {version} krävs för att ansluta till {computer
 # Follows the previous one
 notice.install = Klicka för att installera den.
 notice.screens_failed = Skärmar kan inte längre delas. Starta om Windows för att lösa problemet.
+notice.unsafe_settings = Andra konton kan ändra inställningarna, så delningen förblir stoppad av säkerhetsskäl. Avinstallera {app} utan att behålla inställningarna och installera det igen.
 notice.conflicts = Möjliga konflikter med {programs}. Klicka för att se vad du kan göra.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Installera version {version}?
 update.explanation = Den kommer från {computer}. Delningen avbryts i ungefär en minut. Dina inställningar behålls.
 update.explanation_website = Den kommer från den officiella webbplatsen. Delningen avbryts i ungefär en minut. Dina inställningar behålls.
 update.no_longer_available = Den här versionen är inte längre tillgänglig.
+update.installing = Installerar version {version}…
+update.installing_detail = Delningen återupptas av sig själv, oftast inom en minut. Du kan stänga det här fönstret: uppdateringen fortsätter.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

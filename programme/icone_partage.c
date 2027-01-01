@@ -18,10 +18,12 @@
 //                                                        pendant 15 s ; codes : 0 cliquée, 1 pas cliquée, 2 manquée
 //               icone_partage --mettre-a-jour            pose la question de la mise à jour (question_mise_a_jour.h) ;
 //                                                        code de retour : IssueQuestion
+//               icone_partage --attente <version>        fenêtre montrée pendant cette mise à jour (attente_mise_a_jour.h)
 //               icone_partage --element-liste <fenêtre> <numéro> <rang>   élément choisi dans la liste du bouton d'un
 //                                                        miroir : le partage le fait ouvrir par l'autre poste ;
 //                                                        « essai » à la fin : au partage d'un essai en cours
 //               icone_partage --ouvrir-element …         ouvre un élément choisi par l'autre poste (ouverture_element.h)
+#include "attente_mise_a_jour.h"
 #include "avis_fichiers.h"
 #include "diagnostic_poste.h"
 #include "etat_liaison.h"
@@ -118,18 +120,24 @@ DWORD lire_etat_du_service(void)
     SC_HANDLE service = OpenServiceW(gestionnaire, NOM_SERVICE, SERVICE_QUERY_STATUS);
     SERVICE_STATUS lu;
     DWORD etat = service && QueryServiceStatus(service, &lu) ? lu.dwCurrentState : 0;
+    DWORD douteux = 0, taille = sizeof douteux;
+    if ((etat == SERVICE_RUNNING || etat == SERVICE_STOPPED) &&
+        RegGetValueW(HKEY_LOCAL_MACHINE, CLE_DU_SERVICE, VALEUR_DOSSIER_DOUTEUX, RRF_RT_REG_DWORD, NULL, &douteux,
+                     &taille) == ERROR_SUCCESS && douteux)
+        etat = SERVICE_DOSSIER_DOUTEUX;
     if (service)
         CloseServiceHandle(service);
     CloseServiceHandle(gestionnaire);
     return etat;
 }
 
-static EtatService lire_etat_service(void)
+static EtatService traduire_etat_service(DWORD service)
 {
-    switch (lire_etat_du_service()) {
+    switch (service) {
     case 0: return ETAT_ABSENT;
     case SERVICE_RUNNING: return ETAT_EN_MARCHE;
     case SERVICE_PAUSED: return ETAT_EN_PAUSE;
+    case SERVICE_DOSSIER_DOUTEUX:
     case SERVICE_STOPPED: return ETAT_ARRETE;
     default: return ETAT_CHANGEMENT;
     }
@@ -315,6 +323,7 @@ static void avertir_mise_a_jour(HWND fenetre, const EtatLiaison *lue)
         comparer_versions(&suivi->resultat.version, &version_montree) != 0)
         deja_montre = 0;
     if (suivi->a_montrer) {
+        fermer_attente();
         decrire_resultat(&suivi->resultat, texte, _countof(texte));
         const ReponseIcone montre = { .version = VERSION_ETAT_LIAISON, .sujet = SUJET_RESULTAT_MONTRE,
                                       .reponse = (uint32_t)suivi->resultat.issue,
@@ -364,6 +373,17 @@ static void avertir_panne_pilote(HWND fenetre, const EtatLiaison *lue)
         montree = 0;
     else if (!montree && icone_posee)
         montree = notifier(fenetre, lire_texte("notice.screens_failed"), L"", COMMANDE_PAGE + PAGE_DIAGNOSTIC,
+                           NOTIFICATION_URGENTE);
+}
+
+// Partage qui refuse de démarrer, et ne peut pas le dire lui-même : une notification jusqu'à ce qu'il redémarre
+static void avertir_dossier_douteux(HWND fenetre, DWORD service)
+{
+    static int montree;
+    if (service != SERVICE_DOSSIER_DOUTEUX)
+        montree = 0;
+    else if (!montree && icone_posee)
+        montree = notifier(fenetre, lire_texte("notice.unsafe_settings"), L"", COMMANDE_PAGE + PAGE_DIAGNOSTIC,
                            NOTIFICATION_URGENTE);
 }
 
@@ -474,7 +494,8 @@ static void composer_avertissement(EtatService etat, int pilote_en_panne, WCHAR 
 
 static void actualiser(HWND fenetre, int forcer)
 {
-    EtatService etat = lire_etat_service();
+    const DWORD service = lire_etat_du_service();
+    const EtatService etat = traduire_etat_service(service);
     WCHAR texte[TAILLE_TEXTE_AFFICHE], liaison[TAILLE_TEXTE_AFFICHE] = L"";
     EtatLiaison lue;
     int connecte = 0, liaison_lue = 0, pilote_normal = 1, pilote_en_panne = 0;
@@ -518,6 +539,7 @@ static void actualiser(HWND fenetre, int forcer)
             }
         }
     }
+    avertir_dossier_douteux(fenetre, service);
     avertir_fichiers(fenetre, liaison_lue ? &lue : NULL);
     surveiller_logiciels(fenetre, etat);
     wcsncpy_s(texte, _countof(texte), etat == ETAT_EN_MARCHE && liaison[0] ? liaison : lire_texte(TEXTES_ETATS[etat]),
@@ -879,6 +901,10 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE precedente, PWSTR ligne, int a
     if (argv && argc == 2 && wcscmp(argv[1], L"--mettre-a-jour") == 0) {
         SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
         return (int)demander_la_mise_a_jour(NULL, THEME_DE_WINDOWS);
+    }
+    if (argv && argc == 3 && wcscmp(argv[1], OPTION_ATTENTE) == 0) {
+        SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
+        return montrer_attente_mise_a_jour(argv[2], THEME_DE_WINDOWS);
     }
     if (argv && (argc == 5 || argc == 6) && wcscmp(argv[1], OPTION_ELEMENT_LISTE) == 0) {
         if (argc == 6 && wcscmp(argv[5], L"essai") == 0)

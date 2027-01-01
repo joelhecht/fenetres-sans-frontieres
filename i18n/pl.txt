@@ -138,6 +138,7 @@ notice.version_needed = Połączenie z komputerem {computer} wymaga wersji {vers
 # Follows the previous one
 notice.install = Kliknij, aby ją zainstalować.
 notice.screens_failed = Nie można już udostępniać ekranów. Uruchom ponownie system Windows, aby rozwiązać problem.
+notice.unsafe_settings = Inne konta mogą zmieniać ustawienia, dlatego ze względów bezpieczeństwa udostępnianie pozostaje zatrzymane. Odinstaluj {app} bez zachowywania ustawień i zainstaluj ponownie.
 notice.conflicts = Możliwe konflikty z: {programs}. Kliknij, aby dowiedzieć się, co zrobić.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Zainstalować wersję {version}?
 update.explanation = Dostarcza ją komputer {computer}. Udostępnianie zostanie przerwane na około minutę. Ustawienia zostaną zachowane.
 update.explanation_website = Pochodzi z oficjalnej strony internetowej. Udostępnianie zostanie przerwane na około minutę. Ustawienia zostaną zachowane.
 update.no_longer_available = Ta wersja nie jest już dostępna.
+update.installing = Instalowanie wersji {version}…
+update.installing_detail = Udostępnianie zostanie wznowione samo, zwykle w mniej niż minutę. Możesz zamknąć to okno: aktualizacja będzie kontynuowana.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

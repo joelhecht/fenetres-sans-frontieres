@@ -1,6 +1,6 @@
 # Limites connues, comportements de Windows et compatibilité
 
-État au 31/12/2026, version 0.12.0. L'architecture est décrite dans `architecture.md`.
+État au 01/01/2027, version 0.12.1. L'architecture est décrite dans `architecture.md`.
 
 Le logiciel a été essayé entre deux ordinateurs sous Windows 11 : une tablette dont l'écran est réglé à 200 %, et un
 ordinateur de bureau à trois écrans réglés à 100 %. L'installation a aussi été essayée sur un troisième, sous Windows 11

@@ -138,6 +138,7 @@ notice.version_needed = Hemm bżonn il-verżjoni {version} biex titqabbad ma' {c
 # Follows the previous one
 notice.install = Ikklikkja biex tinstallaha.
 notice.screens_failed = L-iskrins ma jistgħux jinqasmu aktar. Erġa' ibda l-Windows biex issolvi l-problema.
+notice.unsafe_settings = Kontijiet oħra jistgħu jibdlu s-settings: għas-sigurtà, il-qsim jibqa' mwaqqaf. Neħħi {app} mingħajr ma żżomm is-settings, imbagħad erġa' installah.
 notice.conflicts = Kunflitti possibbli ma' {programs}. Ikklikkja biex tkun taf x'għandek tagħmel.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Tinstalla l-verżjoni {version}?
 update.explanation = Tiġi minn {computer}. Il-qsim se jieqaf għal madwar minuta. Is-settings tiegħek jinżammu.
 update.explanation_website = Tiġi mis-sit web uffiċjali. Il-qsim se jieqaf għal madwar minuta. Is-settings tiegħek jinżammu.
 update.no_longer_available = Din il-verżjoni m'għadhiex disponibbli.
+update.installing = Qed tiġi installata l-verżjoni {version}…
+update.installing_detail = Il-qsim ikompli waħdu, normalment f'inqas minn minuta. Tista' tagħlaq din it-tieqa: l-aġġornament ikompli.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

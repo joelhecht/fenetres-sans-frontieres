@@ -30,6 +30,7 @@ static void juger_service(LigneDiagnostic *ligne, DWORD service)
     switch (service) {
     case SERVICE_RUNNING: juger(ligne, VERIFICATION_BONNE, NULL, "finding.running"); break;
     case SERVICE_PAUSED: juger(ligne, VERIFICATION_A_REGARDER, "advice.resume", "finding.paused"); break;
+    case SERVICE_DOSSIER_DOUTEUX: juger(ligne, VERIFICATION_EN_DEFAUT, "notice.unsafe_settings", "finding.stopped"); break;
     case SERVICE_STOPPED: juger(ligne, VERIFICATION_EN_DEFAUT, "advice.restart_or_reinstall", "finding.stopped"); break;
     case 0: juger(ligne, VERIFICATION_EN_DEFAUT, "advice.reinstall", "finding.not_installed"); break;
     default: juger(ligne, VERIFICATION_A_REGARDER, "advice.one_minute", "finding.starting_or_stopping"); break;

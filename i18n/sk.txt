@@ -138,6 +138,7 @@ notice.version_needed = Na pripojenie k počítaču {computer} je potrebná verz
 # Follows the previous one
 notice.install = Kliknutím ju nainštalujete.
 notice.screens_failed = Obrazovky sa už nedajú zdieľať. Problém odstránite reštartovaním systému Windows.
+notice.unsafe_settings = Nastavenia môžu meniť aj iné účty, preto zdieľanie zostáva z bezpečnostných dôvodov zastavené. Odinštalujte {app} bez zachovania nastavení a nainštalujte ju znova.
 notice.conflicts = Možné konflikty: {programs}. Kliknutím zistíte, čo robiť.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Nainštalovať verziu {version}?
 update.explanation = Poskytuje ju počítač {computer}. Zdieľanie sa asi na minútu preruší. Vaše nastavenia zostanú zachované.
 update.explanation_website = Pochádza z oficiálnej webovej lokality. Zdieľanie sa asi na minútu preruší. Vaše nastavenia zostanú zachované.
 update.no_longer_available = Táto verzia už nie je dostupná.
+update.installing = Inštaluje sa verzia {version}…
+update.installing_detail = Zdieľanie sa obnoví samo, zvyčajne za menej ako minútu. Toto okno môžete zavrieť: aktualizácia bude pokračovať.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

@@ -138,6 +138,7 @@ notice.version_needed = Per connettersi a {computer} serve la versione {version}
 # Follows the previous one
 notice.install = Fai clic per installarla.
 notice.screens_failed = Gli schermi non possono più essere condivisi. Riavvia Windows per risolvere il problema.
+notice.unsafe_settings = Altri account possono modificare le impostazioni: per sicurezza, la condivisione resta arrestata. Disinstalla {app} senza conservare le impostazioni, poi reinstallalo.
 notice.conflicts = Possibili conflitti con {programs}. Fai clic per sapere cosa fare.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Installare la versione {version}?
 update.explanation = È fornita da {computer}. La condivisione sarà interrotta per circa un minuto. Le tue impostazioni saranno conservate.
 update.explanation_website = Proviene dal sito ufficiale. La condivisione sarà interrotta per circa un minuto. Le tue impostazioni saranno conservate.
 update.no_longer_available = Questa versione non è più disponibile.
+update.installing = Installazione della versione {version}…
+update.installing_detail = La condivisione riprenderà da sola, di solito in meno di un minuto. Puoi chiudere questa finestra: l'aggiornamento continuerà.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

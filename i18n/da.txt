@@ -138,6 +138,7 @@ notice.version_needed = Version {version} kræves for at få forbindelse til {co
 # Follows the previous one
 notice.install = Klik for at installere den.
 notice.screens_failed = Skærme kan ikke længere deles. Genstart Windows for at løse problemet.
+notice.unsafe_settings = Andre konti kan ændre indstillingerne, så delingen forbliver stoppet af sikkerhedshensyn. Afinstaller {app} uden at beholde indstillingerne, og installer det igen.
 notice.conflicts = Mulige konflikter med {programs}. Klik for at se, hvad du kan gøre.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Vil du installere version {version}?
 update.explanation = Den leveres af {computer}. Delingen afbrydes i cirka et minut. Dine indstillinger bevares.
 update.explanation_website = Den kommer fra det officielle websted. Delingen afbrydes i cirka et minut. Dine indstillinger bevares.
 update.no_longer_available = Denne version er ikke længere tilgængelig.
+update.installing = Installerer version {version}…
+update.installing_detail = Delingen genoptages af sig selv, som regel på under et minut. Du kan lukke dette vindue: Opdateringen fortsætter.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

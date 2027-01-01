@@ -16,6 +16,9 @@
 #define Correctif
 #define Quatrieme
 #define VersionComplete GetVersionComponents(Programmes + "\partage.exe", Majeure, Mineure, Correctif, Quatrieme)
+; Paquet de mise à jour signé, que ce poste pourra fournir aux autres. Une compilation d'essai n'en a pas.
+#define PaquetSigne Programmes + "\windows-x64.paquet"
+#define AvecPaquet FileExists(PaquetSigne) && FileExists(PaquetSigne + ".descriptif")
 #define Version Str(Majeure) + "." + Str(Mineure) + "." + Str(Correctif)
 
 [Setup]
@@ -60,6 +63,10 @@ Source: "{#Programmes}\icone_partage.exe"; DestDir: "{app}"; Flags: ignoreversio
 Source: "{#Racine}\pilotes\sudovda\*"; DestDir: "{app}\pilote"; Excludes: "*.cdf"; Flags: ignoreversion
 Source: "{#Racine}\LICENSE"; DestDir: "{app}"
 Source: "{#Racine}\THIRD-PARTY-NOTICES.txt"; DestDir: "{app}"
+#if AvecPaquet
+Source: "{#PaquetSigne}"; Flags: dontcopy
+Source: "{#PaquetSigne}.descriptif"; Flags: dontcopy
+#endif
 
 [UninstallDelete]
 Type: files; Name: "{app}\pilote.log"
@@ -153,6 +160,30 @@ begin
   end;
 end;
 
+#if AvecPaquet
+{ Après l'installation du partage, qui crée son dossier avec des droits réservés : les fichiers en héritent }
+procedure DeposerPaquet;
+var
+  Dossier: String;
+  Noms: array[0..1] of String;
+  I: Integer;
+begin
+  Dossier := ExpandConstant('{commonappdata}\PartageFenetres\paquets');
+  Noms[0] := 'windows-x64.paquet';
+  Noms[1] := Noms[0] + '.descriptif';
+  if not ForceDirectories(Dossier) then
+    Log('Dossier des paquets impossible à créer');
+  for I := 0 to 1 do
+  begin
+    ExtractTemporaryFile(Noms[I]);
+    if CopyFile(ExpandConstant('{tmp}\') + Noms[I], Dossier + '\' + Noms[I], False) then
+      Log(Format('%s déposé', [Noms[I]]))
+    else
+      Log(Format('%s impossible à déposer : ce poste ne pourra pas mettre les autres à jour', [Noms[I]]));
+  end;
+end;
+#endif
+
 procedure CurStepChanged(Etape: TSetupStep);
 var
   Pilote, Partage: Integer;
@@ -165,6 +196,10 @@ begin
     if not PiloteEnService(Publie) then
       Pilote := LancerAvecJournal('pilote\installer.bat', '', 'pilote.log');
     Partage := LancerAvecJournal('partage.exe', '--installer', 'partage.log');
+#if AvecPaquet
+    if Partage = 0 then
+      DeposerPaquet;
+#endif
     if (Pilote <> 0) or (Partage <> 0) then
       SuppressibleMsgBox(FmtMessage(CustomMessage('incomplete'), [ExpandConstant('{app}')]), mbError, MB_OK, IDOK);
   end;

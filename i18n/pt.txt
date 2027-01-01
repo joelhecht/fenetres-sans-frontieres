@@ -138,6 +138,7 @@ notice.version_needed = É necessária a versão {version} para ligar a {compute
 # Follows the previous one
 notice.install = Clique para a instalar.
 notice.screens_failed = Já não é possível partilhar os ecrãs. Reinicie o Windows para corrigir o problema.
+notice.unsafe_settings = Outras contas podem alterar as definições: por segurança, a partilha continua parada. Desinstale {app} sem manter as definições e volte a instalá-lo.
 notice.conflicts = Possíveis conflitos com {programs}. Clique para saber o que fazer.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Instalar a versão {version}?
 update.explanation = É fornecida por {computer}. A partilha será interrompida durante cerca de um minuto. As suas definições serão mantidas.
 update.explanation_website = Vem do site oficial. A partilha será interrompida durante cerca de um minuto. As suas definições serão mantidas.
 update.no_longer_available = Esta versão já não está disponível.
+update.installing = A instalar a versão {version}…
+update.installing_detail = A partilha será retomada sozinha, normalmente em menos de um minuto. Pode fechar esta janela: a atualização continuará.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

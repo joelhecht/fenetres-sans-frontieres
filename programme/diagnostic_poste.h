@@ -20,6 +20,9 @@ typedef enum {
     LECTURE_ILLISIBLE,  // réponse d'une autre version
 } IssueLecture;
 
+// Valeur ajoutée à celles de Windows : d'autres comptes peuvent modifier le dossier du partage, qui refuse de démarrer
+#define SERVICE_DOSSIER_DOUTEUX 0x100
+
 typedef struct {
     DWORD service;  // SERVICE_RUNNING…, 0 si le service n'est pas installé
     IssueLecture lecture;

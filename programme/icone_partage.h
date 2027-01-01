@@ -7,6 +7,8 @@
 #define NOM_PROGRAMME_ICONE L"icone_partage.exe"
 // Fenêtre cachée de l'icône : son titre est le texte de l'état affiché, pour les essais
 #define CLASSE_ICONE NOM_PRODUIT L"Icone"
+// Fenêtre montrée pendant une mise à jour (attente_mise_a_jour.h)
+#define CLASSE_ATTENTE NOM_PRODUIT L"Attente"
 #define IDENTIFIANT_ICONE 1
 // Valeur de la clé Run de la machine qui lance l'icône à l'ouverture de chaque session
 #define VALEUR_DEMARRAGE_ICONE NOM_PRODUIT L"Icone"

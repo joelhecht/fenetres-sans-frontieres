@@ -62,6 +62,10 @@ IssueMiseAJour recevoir_du_site(const EchangeLocal *local, const uint8_t *signe,
                                 const DescriptifPaquet *descriptif, TelechargerVers telecharger, void *contexte,
                                 WCHAR paquet[MAX_PATH]);
 
+#define TAILLE_NOM_PAQUET 32
+// windows-x64.paquet : le même nom dans paquets\ et sur le site officiel. Renvoie 0 si le système ou le processeur est inconnu.
+int nommer_paquet(uint8_t systeme, uint8_t processeur, WCHAR nom[TAILLE_NOM_PAQUET]);
+
 // Ce poste a-t-il un paquet pour le système et le processeur de l'autre ?
 int paquet_disponible(const EchangeLocal *local, const FichePoste *autre);
 // Répond aux demandes de l'autre poste, jusqu'à ce qu'il ferme la liaison ou se taise

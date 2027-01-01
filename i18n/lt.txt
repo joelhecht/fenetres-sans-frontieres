@@ -138,6 +138,7 @@ notice.version_needed = Norint prisijungti prie kompiuterio {computer}, reikia {
 # Follows the previous one
 notice.install = Spustelėkite, kad ją įdiegtumėte.
 notice.screens_failed = Ekranų bendrinti nebegalima. Kad išspręstumėte problemą, paleiskite „Windows“ iš naujo.
+notice.unsafe_settings = Kitos paskyros gali keisti parametrus, todėl saugumo sumetimais bendrinimas lieka sustabdytas. Pašalinkite {app} neišsaugodami parametrų ir įdiekite iš naujo.
 notice.conflicts = Galimi konfliktai: {programs}. Spustelėkite, kad sužinotumėte, ką daryti.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Įdiegti {version} versiją?
 update.explanation = Ją teikia kompiuteris {computer}. Bendrinimas nutrūks maždaug minutei. Jūsų parametrai bus išsaugoti.
 update.explanation_website = Ji yra iš oficialios svetainės. Bendrinimas nutrūks maždaug minutei. Jūsų parametrai bus išsaugoti.
 update.no_longer_available = Ši versija nebepasiekiama.
+update.installing = Diegiama {version} versija…
+update.installing_detail = Bendrinimas atsinaujins savaime, paprastai greičiau nei per minutę. Šį langą galite uždaryti: naujinimas tęsis.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

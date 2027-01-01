@@ -138,6 +138,7 @@ notice.version_needed = Za povezavo z računalnikom {computer} je potrebna razli
 # Follows the previous one
 notice.install = Kliknite, če jo želite namestiti.
 notice.screens_failed = Zaslonov ni več mogoče deliti. Znova zaženite Windows, da odpravite težavo.
+notice.unsafe_settings = Nastavitve lahko spreminjajo tudi drugi računi, zato skupna raba iz varnostnih razlogov ostaja ustavljena. Odstranite {app}, ne da bi ohranili nastavitve, in ga znova namestite.
 notice.conflicts = Možni spori s programi: {programs}. Kliknite, če želite izvedeti, kaj storiti.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Želite namestiti različico {version}?
 update.explanation = Prihaja iz računalnika {computer}. Skupna raba bo prekinjena za približno minuto. Vaše nastavitve bodo ohranjene.
 update.explanation_website = Prihaja z uradnega spletnega mesta. Skupna raba bo prekinjena za približno minuto. Vaše nastavitve bodo ohranjene.
 update.no_longer_available = Ta različica ni več na voljo.
+update.installing = Nameščanje različice {version}…
+update.installing_detail = Skupna raba se bo nadaljevala sama, običajno v manj kot minuti. To okno lahko zaprete: posodobitev se bo nadaljevala.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

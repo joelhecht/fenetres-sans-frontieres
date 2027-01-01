@@ -693,6 +693,25 @@ static DWORD WINAPI recevoir_commande(DWORD commande, DWORD type, LPVOID donnees
     return NO_ERROR;
 }
 
+// Lu par l'icône : le partage arrêté ne peut rien lui dire
+static int dossier_douteux;
+
+static void ecrire_dossier_douteux(DWORD douteux)
+{
+    dossier_douteux = (int)douteux;
+    RegSetKeyValueW(HKEY_LOCAL_MACHINE, CLE_DU_SERVICE, VALEUR_DOSSIER_DOUTEUX, REG_DWORD, &douteux, sizeof douteux);
+}
+
+static void publier_dossier_douteux(int douteux)
+{
+    if (dossier_douteux == douteux)
+        return;
+    ecrire_dossier_douteux(douteux);
+    noter(douteux ? "Le dossier du partage est modifiable par d'autres comptes que SYSTEM et les administrateurs : le partage "
+                    "refuse de démarrer"
+                  : "Le dossier du partage est de nouveau réservé");
+}
+
 // Jeton de l'utilisateur connecté à la session, dans sa version élevée si l'UAC l'a filtré. Renvoie NULL si personne
 // n'est connecté (écran d'ouverture de session).
 static HANDLE jeton_utilisateur(DWORD session)
@@ -936,6 +955,8 @@ static void installer_mise_a_jour(void)
     enregistrer_resultat(rangement.dossier, &resultat);
 }
 
+#define DUREE_REFUS_MS 3000  // en vie depuis ce temps, le partage a accepté son dossier
+
 static void faire_vivre_le_partage(void)
 {
     HANDLE partage = NULL;
@@ -989,6 +1010,14 @@ static void faire_vivre_le_partage(void)
                 prochain_lancement = maintenant + attente_relance;
         }
         DWORD delai = partage ? suivre_rejoueur() : INFINITE;
+        if (partage && dossier_douteux) {
+            // Refusé, le partage se serait déjà arrêté
+            const ULONGLONG vie = maintenant - debut_partage;
+            if (vie >= DUREE_REFUS_MS)
+                publier_dossier_douteux(0);
+            else
+                delai = min(delai, (DWORD)(DUREE_REFUS_MS - vie));
+        }
         // Le rejoueur en dernier : il manque entre sa panne et sa relance
         HANDLE attentes[4] = {reveil, partage, rejoueur_fige, rejoueur};
         if (!partage && !en_pause)
@@ -1007,6 +1036,7 @@ static void faire_vivre_le_partage(void)
             noter("Le partage s'est arrêté (code %lu) après %llu s ; relance dans %lu s", code, duree / 1000,
                   attente_relance / 1000);
             attente_relance = min(attente_relance * 2, RELANCE_MAX_MS);
+            publier_dossier_douteux(code == CODE_DOSSIER_DOUTEUX);
         }
     }
 }
@@ -1048,6 +1078,7 @@ static void WINAPI demarrer_service(DWORD argc, LPWSTR *argv)
     annoncer(SERVICE_START_PENDING, 10000);
 
     EtatRangement etat = rangement_machine(&rangement) ? preparer_rangement(&rangement) : RANGEMENT_ECHEC;
+    ecrire_dossier_douteux(etat == RANGEMENT_DOUTEUX);
     if (etat != RANGEMENT_PRET) {
         WCHAR message[MAX_PATH + 256];
         swprintf(message, sizeof message / sizeof message[0],
@@ -1089,6 +1120,8 @@ static void WINAPI demarrer_service(DWORD argc, LPWSTR *argv)
     ResetEvent(essai_pret);
     ResetEvent(suspension);
     noter("Service démarré (processus %lu)", GetCurrentProcessId());
+    if (droit_de_lecture_retire())
+        noter("Un autre compte pouvait lire le dossier du partage : ce droit est retiré");
     tenir_a_jour_la_version_inscrite();
     annoncer(SERVICE_RUNNING, 0);
     faire_vivre_le_partage();

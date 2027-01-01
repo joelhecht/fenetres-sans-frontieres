@@ -138,6 +138,7 @@ notice.version_needed = Pentru conectarea la {computer} este necesară versiunea
 # Follows the previous one
 notice.install = Faceți clic pentru a o instala.
 notice.screens_failed = Ecranele nu mai pot fi partajate. Reporniți Windows pentru a remedia problema.
+notice.unsafe_settings = Alte conturi pot modifica setările: din motive de securitate, partajarea rămâne oprită. Dezinstalați {app} fără a păstra setările, apoi reinstalați-l.
 notice.conflicts = Conflicte posibile cu {programs}. Faceți clic pentru a afla ce aveți de făcut.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Instalați versiunea {version}?
 update.explanation = Este furnizată de {computer}. Partajarea va fi întreruptă aproximativ un minut. Setările dvs. vor fi păstrate.
 update.explanation_website = Provine de pe site-ul oficial. Partajarea va fi întreruptă aproximativ un minut. Setările dvs. vor fi păstrate.
 update.no_longer_available = Această versiune nu mai este disponibilă.
+update.installing = Se instalează versiunea {version}…
+update.installing_detail = Partajarea se va relua singură, de obicei în mai puțin de un minut. Puteți închide această fereastră: actualizarea va continua.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

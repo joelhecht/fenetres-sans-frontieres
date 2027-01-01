@@ -138,6 +138,7 @@ notice.version_needed = Za povezivanje s računalom {computer} potrebna je verzi
 # Follows the previous one
 notice.install = Kliknite za instalaciju.
 notice.screens_failed = Zasloni se više ne mogu dijeliti. Ponovno pokrenite Windows da biste riješili problem.
+notice.unsafe_settings = Drugi računi mogu mijenjati postavke pa dijeljenje iz sigurnosnih razloga ostaje zaustavljeno. Deinstalirajte {app} bez zadržavanja postavki i ponovno ga instalirajte.
 notice.conflicts = Mogući sukobi s programima: {programs}. Kliknite da biste saznali što učiniti.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Instalirati verziju {version}?
 update.explanation = Dolazi s računala {computer}. Dijeljenje će se prekinuti na otprilike jednu minutu. Vaše će postavke biti zadržane.
 update.explanation_website = Dolazi sa službenog web-mjesta. Dijeljenje će se prekinuti na otprilike jednu minutu. Vaše će postavke biti zadržane.
 update.no_longer_available = Ova verzija više nije dostupna.
+update.installing = Instalira se verzija {version}…
+update.installing_detail = Dijeljenje će se nastaviti samo, obično za manje od minute. Ovaj prozor možete zatvoriti: ažuriranje će se nastaviti.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

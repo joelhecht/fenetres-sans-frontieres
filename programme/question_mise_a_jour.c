@@ -1,6 +1,7 @@
 // Question de la mise à jour (question_mise_a_jour.h)
 #include "question_mise_a_jour.h"
 
+#include "attente_mise_a_jour.h"
 #include "liste_postes.h"
 #include "question_panneau.h"
 #include "texte_liaison.h"
@@ -34,6 +35,8 @@ static IssueQuestion transmettre(HWND parent, ThemePanneau theme, const EtatLiai
         dire_plus_disponible(parent, theme);
         return QUESTION_SANS_OBJET;
     }
+    if (acceptee)
+        lancer_attente(&reponse.programme);
     return acceptee ? QUESTION_ACCEPTEE : QUESTION_REFUSEE;
 }
 
@@ -105,5 +108,6 @@ IssueQuestion demander_la_version_du_site(HWND parent, ThemePanneau theme)
         dire_plus_disponible(parent, theme);
         return QUESTION_SANS_OBJET;
     }
+    lancer_attente(&etat.site.version);
     return QUESTION_ACCEPTEE;
 }

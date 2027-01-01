@@ -185,6 +185,8 @@ static void tester_liaison(void)
     VERIFIER(l.action == SERVICE_A_REPRENDRE && wcscmp(l.titre, L"Partage en pause") == 0);
     composer_liaison(NULL, 0, &l);
     VERIFIER(l.action == SERVICE_SANS_ACTION && l.verdict == VERIFICATION_EN_DEFAUT);
+    composer_liaison(NULL, SERVICE_DOSSIER_DOUTEUX, &l);
+    VERIFIER(l.verdict == VERIFICATION_EN_DEFAUT && wcsstr(l.detail, L"Diagnostic"));
     composer_liaison(NULL, SERVICE_RUNNING, &l);
     VERIFIER(l.titre[0] && l.verdict == VERIFICATION_A_REGARDER);
     etat = (EtatLiaison){ .etat = LIAISON_RECHERCHE };

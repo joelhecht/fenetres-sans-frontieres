@@ -138,6 +138,7 @@ notice.version_needed = Für die Verbindung mit {computer} wird Version {version
 # Follows the previous one
 notice.install = Klicken Sie, um sie zu installieren.
 notice.screens_failed = Bildschirme können nicht mehr geteilt werden. Starten Sie Windows neu, um das Problem zu beheben.
+notice.unsafe_settings = Andere Konten können die Einstellungen ändern: Das Teilen bleibt sicherheitshalber beendet. Deinstallieren Sie {app} ohne die Einstellungen zu behalten und installieren Sie es neu.
 notice.conflicts = Mögliche Konflikte mit {programs}. Klicken Sie, um zu erfahren, was zu tun ist.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Version {version} installieren?
 update.explanation = Sie wird von {computer} bereitgestellt. Das Teilen wird für etwa eine Minute unterbrochen. Ihre Einstellungen bleiben erhalten.
 update.explanation_website = Sie kommt von der offiziellen Website. Das Teilen wird für etwa eine Minute unterbrochen. Ihre Einstellungen bleiben erhalten.
 update.no_longer_available = Diese Version ist nicht mehr verfügbar.
+update.installing = Version {version} wird installiert…
+update.installing_detail = Das Teilen wird von selbst fortgesetzt, meist in weniger als einer Minute. Sie können dieses Fenster schließen: Das Update läuft weiter.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

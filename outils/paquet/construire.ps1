@@ -1,6 +1,7 @@
 # Construit le paquet d'installation dans construction\paquet, sans rien installer.
 # Utilisation : pwsh -File outils\paquet\construire.ps1 [-Programmes construction\Release] [-Nom installer_fenetres_sans_frontieres]
-#   -Programmes : dossier de partage.exe et icone_partage.exe, déjà compilés ; leur version devient celle du paquet
+#   -Programmes : dossier de partage.exe et icone_partage.exe, déjà compilés ; leur version devient celle du paquet.
+#                 Le paquet de mise à jour signé (windows-x64.paquet et son descriptif) est pris avec eux s'il est là
 #   -PremierWindows11 : pour les essais, un numéro très grand fait passer tout Windows pour un Windows 10
 param([string]$Programmes = (Join-Path $PSScriptRoot '..\..\construction\Release'), [string]$Nom = 'installer_fenetres_sans_frontieres',
       [int]$PremierWindows11 = 22000)

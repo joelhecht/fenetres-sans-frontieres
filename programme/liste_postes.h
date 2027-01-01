@@ -42,7 +42,7 @@ int commander_choix(const WCHAR *nom, HWND parent);
 
 // Fournie par icone_partage.c
 int lire_etat_liaison(EtatLiaison *etat);
-// SERVICE_RUNNING, SERVICE_PAUSED… ; 0 si le service n'est pas installé
+// SERVICE_RUNNING, SERVICE_PAUSED…, ou SERVICE_DOSSIER_DOUTEUX (diagnostic_poste.h) ; 0 si le service n'est pas installé
 DWORD lire_etat_du_service(void);
 // Envoie une réponse au partage de cette session (icone_partage.c). Renvoie 0 si elle n'est pas partie.
 int repondre_au_partage(const ReponseIcone *reponse);

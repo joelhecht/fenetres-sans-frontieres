@@ -29,6 +29,13 @@
 // virtuels sont retirés, alors que la pause du service les garde pour les essais. Même droit.
 #define COMMANDE_SUSPENDRE_PARTAGE 131
 
+// Code de retour du partage quand le dossier de la machine est modifiable par d'autres comptes (RANGEMENT_DOUTEUX).
+// Loin des petits nombres : 3 est aussi celui d'un programme que abort() interrompt.
+#define CODE_DOSSIER_DOUTEUX 40
+// Le service le dit alors à l'icône par cette valeur, à 1 : tout compte peut la lire, seul un administrateur peut l'écrire
+#define CLE_DU_SERVICE L"SYSTEM\\CurrentControlSet\\Services\\" NOM_SERVICE
+#define VALEUR_DOSSIER_DOUTEUX L"DossierDouteux"
+
 // Demande au service installé un Ctrl+Alt+Suppr (COMMANDE_CTRL_ALT_SUPPR), depuis le partage
 void demander_ctrl_alt_suppr(void);
 // Demande au service installé COMMANDE_METTRE_A_JOUR, depuis le partage qui vient de recevoir ce paquet.

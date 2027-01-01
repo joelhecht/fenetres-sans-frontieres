@@ -60,7 +60,7 @@ static void servir(SOCKET s)
             break;
     }
     lu[total] = 0;
-    if (strstr(lu, "GET /versions/latest/download/paquet_echange.exe.descriptif ")) {
+    if (strstr(lu, "GET /versions/latest/download/windows-x64.paquet.descriptif ")) {
         InterlockedIncrement(&nb_recherches);
         strcpy_s(demande_vue, sizeof demande_vue, lu);
         repondre(s, descriptif_absent ? "HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nConnection: close\r\n\r\n"
@@ -70,7 +70,7 @@ static void servir(SOCKET s)
         sprintf_s(entete, sizeof entete, "HTTP/1.1 200 OK\r\nContent-Length: %u\r\nConnection: close\r\n\r\n",
                   taille_signe);
         repondre(s, entete, signe, (int)taille_signe);
-    } else if (strstr(lu, "GET /versions/download/v99.0.0/paquet_echange.exe ")) {
+    } else if (strstr(lu, "GET /versions/download/v99.0.0/windows-x64.paquet ")) {
         repondre(s, "HTTP/1.1 302 Found\r\nLocation: /depot/paquet\r\nContent-Length: 0\r\nConnection: close\r\n\r\n",
                  NULL, 0);
     } else if (strstr(lu, "GET /depot/paquet ")) {

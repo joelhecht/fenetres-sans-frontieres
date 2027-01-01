@@ -166,37 +166,78 @@ static int compte_de_confiance(PSID sid)
     return IsWellKnownSid(sid, WinLocalSystemSid) || IsWellKnownSid(sid, WinBuiltinAdministratorsSid);
 }
 
+// Ouvert par l'Explorateur, le dossier reçoit un droit de lecture pour le compte de l'utilisateur
+#define DROITS_DE_LECTURE (FILE_GENERIC_READ | FILE_GENERIC_EXECUTE | GENERIC_READ | GENERIC_EXECUTE)
+
 // Propriétaire SYSTEM ou administrateurs, droits non hérités, et seuls ces deux-là autorisés : personne d'autre ne
-// peut y écrire ni changer ses droits
-static EtatRangement examiner_dossier_machine(const WCHAR *dossier)
+// peut y écrire ni changer ses droits.
+// lecture_en_trop : vrai si les autres comptes ne peuvent que lire
+static EtatRangement examiner_dossier_machine(const WCHAR *dossier, int *lecture_en_trop)
 {
     PSID proprietaire = NULL;
     PACL droits = NULL;
     PSECURITY_DESCRIPTOR descripteur = NULL;
+    *lecture_en_trop = 0;
     if (GetNamedSecurityInfoW(dossier, SE_FILE_OBJECT, OWNER_SECURITY_INFORMATION | DACL_SECURITY_INFORMATION,
                               &proprietaire, NULL, &droits, NULL, &descripteur) != ERROR_SUCCESS)
         return RANGEMENT_ECHEC;
     SECURITY_DESCRIPTOR_CONTROL controle = 0;
     DWORD revision;
+    int lecture = 0;
     int reserve = proprietaire && compte_de_confiance(proprietaire) && droits &&
                   GetSecurityDescriptorControl(descripteur, &controle, &revision) && (controle & SE_DACL_PROTECTED);
     for (DWORD k = 0; reserve && k < droits->AceCount; k++) {
         ACE_HEADER *entree;
-        if (!GetAce(droits, k, (void **)&entree))
+        if (!GetAce(droits, k, (void **)&entree)) {
             reserve = 0;
-        else if (entree->AceType != ACCESS_DENIED_ACE_TYPE)
-            reserve = entree->AceType == ACCESS_ALLOWED_ACE_TYPE &&
-                      compte_de_confiance((PSID)&((ACCESS_ALLOWED_ACE *)entree)->SidStart);
+        } else if (entree->AceType != ACCESS_DENIED_ACE_TYPE) {
+            const ACCESS_ALLOWED_ACE *accord = (const ACCESS_ALLOWED_ACE *)entree;
+            reserve = entree->AceType == ACCESS_ALLOWED_ACE_TYPE;
+            if (reserve && !compte_de_confiance((PSID)&accord->SidStart)) {
+                reserve = !(accord->Mask & ~(DWORD)DROITS_DE_LECTURE);
+                lecture |= reserve;
+            }
+        }
     }
     LocalFree(descripteur);
-    return reserve ? RANGEMENT_PRET : RANGEMENT_DOUTEUX;
+    *lecture_en_trop = reserve && lecture;
+    return reserve && !lecture ? RANGEMENT_PRET : RANGEMENT_DOUTEUX;
+}
+
+static int remettre_les_droits(const WCHAR *dossier)
+{
+    PSECURITY_DESCRIPTOR descripteur = NULL;
+    PACL droits = NULL;
+    BOOL presents = FALSE, par_defaut;
+    int remis = ConvertStringSecurityDescriptorToSecurityDescriptorW(DROITS_MACHINE, SDDL_REVISION_1, &descripteur, NULL) &&
+                GetSecurityDescriptorDacl(descripteur, &presents, &droits, &par_defaut) && presents &&
+                SetNamedSecurityInfoW((WCHAR *)dossier, SE_FILE_OBJECT,
+                                      DACL_SECURITY_INFORMATION | PROTECTED_DACL_SECURITY_INFORMATION, NULL, NULL, droits,
+                                      NULL) == ERROR_SUCCESS;
+    LocalFree(descripteur);
+    return remis;
+}
+
+static int lecture_retiree;
+
+int droit_de_lecture_retire(void)
+{
+    return lecture_retiree;
 }
 
 EtatRangement preparer_rangement(const Rangement *rangement)
 {
     if (!creer_dossier(rangement))
         return RANGEMENT_ECHEC;
-    return rangement->machine ? examiner_dossier_machine(rangement->dossier) : RANGEMENT_PRET;
+    if (!rangement->machine)
+        return RANGEMENT_PRET;
+    int lecture_en_trop;
+    EtatRangement etat = examiner_dossier_machine(rangement->dossier, &lecture_en_trop);
+    if (lecture_en_trop && remettre_les_droits(rangement->dossier)) {
+        etat = examiner_dossier_machine(rangement->dossier, &lecture_en_trop);
+        lecture_retiree = etat == RANGEMENT_PRET;
+    }
+    return etat;
 }
 
 static EtatIdentite creer_et_garder(const Rangement *rangement, const WCHAR *chemin, IdentitePoste *identite)

@@ -294,9 +294,16 @@ int wmain(int argc, WCHAR **argv)
     if (poste.rangement_machine) {
         Rangement rangement;
         EtatRangement etat = rangement_machine(&rangement) ? preparer_rangement(&rangement) : RANGEMENT_ECHEC;
-        // Un dossier douteux ne reçoit pas le journal : poste.c le signale dans la sortie d'origine
+        // Un dossier douteux ne reçoit pas le journal
         if (journal_fichier && etat == RANGEMENT_PRET && !ecrire_dans_journal(&rangement, L"partage"))
             return 1;
+        if (droit_de_lecture_retire())
+            printf("Un autre compte pouvait lire le dossier du partage : ce droit est retiré\n");
+        if (etat == RANGEMENT_DOUTEUX) {
+            printf("Le dossier %ls est modifiable par d'autres comptes que SYSTEM et les administrateurs : il a pu\n"
+                   "recevoir une fausse liste de postes appairés. Le supprimer, puis relancer.\n", rangement.dossier);
+            return CODE_DOSSIER_DOUTEUX;
+        }
         if (etat == RANGEMENT_PRET) {
             static WCHAR dossier[MAX_PATH];
             wcscpy_s(dossier, MAX_PATH, rangement.dossier);

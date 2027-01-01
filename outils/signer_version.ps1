@@ -18,6 +18,13 @@ Set-Location $racine
 $construction = Join-Path $racine 'construction'
 $signer = Join-Path $construction 'Release\signer_paquet.exe'
 $ESSAIS_MOT_DE_PASSE = 3
+# Le même nom sur le site officiel et dans le dossier paquets des postes
+$NOM_PAQUET = 'windows-x64.paquet'
+
+# Paquet signé de ce dossier, ou rien. Jusqu'à la 0.12.0, il s'appelait paquet_echange.exe.
+function Paquet-Signe([string]$dossier) {
+    "$dossier\$NOM_PAQUET", "$dossier\paquet_echange.exe" | Where-Object { Test-Path "$_.descriptif" } | Select-Object -First 1
+}
 
 function Compiler([string[]]$options) {
     $sortie = & cmake --build $construction --config Release --parallel @options 2>&1
@@ -64,7 +71,7 @@ $motif = [regex]'(?m)^(project\(\w+ VERSION )(\d+\.\d+\.\d+)'
 $actuelle = [version]$motif.Match($texteNumero).Groups[2].Value
 $protocole = [int](Select-String source\commun\protocole.h -Pattern '^#define VERSION_PROTOCOLE (\d+)').Matches[0].Groups[1].Value
 $signees = @(Get-ChildItem $construction -Directory -Filter 'version_*' |
-        Where-Object { $_.Name -match '^version_\d+\.\d+\.\d+$' -and (Test-Path "$($_.FullName)\paquet_echange.exe.descriptif") } |
+        Where-Object { $_.Name -match '^version_\d+\.\d+\.\d+$' -and (Paquet-Signe $_.FullName) } |
         ForEach-Object { [version]($_.Name -replace '^version_') } | Sort-Object)
 $derniere = $signees | Select-Object -Last 1
 if ($Version) {
@@ -74,7 +81,7 @@ if ($Version) {
     $nouvelle = $actuelle
 } else {
     Compiler @('--target', 'signer_paquet')
-    $ancien = "$(& $signer verifier "$construction\version_$derniere\paquet_echange.exe")" -match 'protocole (\d+)' ? [int]$Matches[1] : 0
+    $ancien = "$(& $signer verifier (Paquet-Signe "$construction\version_$derniere"))" -match 'protocole (\d+)' ? [int]$Matches[1] : 0
     $nouvelle = $ancien -eq $protocole ? [version]::new($derniere.Major, $derniere.Minor, $derniere.Build + 1)
                                        : [version]::new($derniere.Major, $derniere.Minor + 1, 0)
 }
@@ -105,11 +112,12 @@ try {
     }
 
     # Reste d'une signature abandonnée : sans descriptif, il n'a jamais pu être livré
-    if (Test-Path "$dossier\paquet_echange.exe.descriptif") { throw "$dossier est déjà signé" }
+    if (Paquet-Signe $dossier) { throw "$dossier est déjà signé" }
     $null = New-Item -ItemType Directory -Force $dossier
-    $livres = 'partage.exe', 'icone_partage.exe', 'paquet_echange.exe'
-    $livres | ForEach-Object { Copy-Item "$construction\Release\$_" $dossier -Force }
-    $paquet = "$dossier\paquet_echange.exe"
+    $livres = 'partage.exe', 'icone_partage.exe', $NOM_PAQUET
+    'partage.exe', 'icone_partage.exe' | ForEach-Object { Copy-Item "$construction\Release\$_" $dossier -Force }
+    $paquet = "$dossier\$NOM_PAQUET"
+    Copy-Item "$construction\Release\paquet_echange.exe" $paquet -Force
 
     ''
     for ($essai = 1; -not (Test-Path "$paquet.descriptif"); $essai++) {

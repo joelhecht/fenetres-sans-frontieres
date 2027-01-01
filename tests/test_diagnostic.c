@@ -158,6 +158,8 @@ static void tester_lignes(void)
     r.service = SERVICE_STOPPED;
     VERIFIER(juge(&r, DIAG_SERVICE, VERIFICATION_EN_DEFAUT, L"arrêté"));
     VERIFIER(juge(&r, DIAG_PARTAGE, VERIFICATION_SANS_OBJET, L"absent, comme le service"));
+    r.service = SERVICE_DOSSIER_DOUTEUX;
+    VERIFIER(juge(&r, DIAG_SERVICE, VERIFICATION_EN_DEFAUT, L"arrêté") && wcsstr(lignes[DIAG_SERVICE].conseil, L"comptes"));
 }
 
 #define FORMAT_ESSAI L"\\\\.\\pipe\\PartageFenetresTestDiagnostic-%lu"

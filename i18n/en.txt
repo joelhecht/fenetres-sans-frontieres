@@ -139,6 +139,7 @@ notice.version_needed = Version {version} is needed to connect to {computer}.
 # Follows the previous one
 notice.install = Click to install it.
 notice.screens_failed = Screens can no longer be shared. Restart Windows to fix the problem.
+notice.unsafe_settings = Other accounts can change the sharing settings, so sharing stays off for security. Uninstall {app} without keeping the settings, then reinstall it.
 notice.conflicts = Possible conflicts with {programs}. Click to find out what to do.
 
 # Result of an update
@@ -252,6 +253,8 @@ update.question = Install version {version}?
 update.explanation = It is provided by {computer}. Sharing will be interrupted for about a minute. Your settings will be kept.
 update.explanation_website = It comes from the official website. Sharing will be interrupted for about a minute. Your settings will be kept.
 update.no_longer_available = This version is no longer available.
+update.installing = Installing version {version}…
+update.installing_detail = Sharing will resume by itself, usually in less than a minute. You can close this window: the update will continue.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

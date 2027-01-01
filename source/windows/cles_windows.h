@@ -42,7 +42,10 @@ typedef enum {
 
 // Crée le dossier s'il manque ; pour la machine, avec ses droits réservés, puis les vérifie. À appeler avant de lire
 // quoi que ce soit dans le dossier.
+// Un simple droit de lecture ajouté, par l'Explorateur par exemple, est retiré : il n'a rien pu changer au dossier.
 EtatRangement preparer_rangement(const Rangement *rangement);
+// Vrai si ce programme vient de retirer un droit de lecture : à noter au journal, ouvert après
+int droit_de_lecture_retire(void);
 
 typedef enum {
     IDENTITE_CHARGEE,

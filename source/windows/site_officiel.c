@@ -65,10 +65,12 @@ static int envoyer_requete(const WCHAR *adresse, uint32_t depuis, Requete *r)
 
 EtapeSite interroger_le_site(const WCHAR *versions, const EchangeLocal *local, VersionDuSite *trouvee)
 {
-    WCHAR adresse[1024];
+    WCHAR adresse[1024], nom[TAILLE_NOM_PAQUET];
     Requete r;
+    const FichePoste ici = fiche_de_ce_programme();
     memset(trouvee, 0, sizeof *trouvee);
-    if (swprintf(adresse, _countof(adresse), L"%ls/latest/download/paquet_echange.exe.descriptif", versions) < 0 ||
+    if (!nommer_paquet(ici.systeme, ici.processeur, nom) ||
+        swprintf(adresse, _countof(adresse), L"%ls/latest/download/%ls.descriptif", versions, nom) < 0 ||
         !envoyer_requete(adresse, 0, &r))
         return SITE_INJOIGNABLE;
     // Un octet de plus que le maximum : un fichier trop grand se voit
@@ -87,7 +89,6 @@ EtapeSite interroger_le_site(const WCHAR *versions, const EchangeLocal *local, V
         printf("Site officiel : descriptif non reçu (réponse %lu)\n", code);
         return SITE_INJOIGNABLE;
     }
-    const FichePoste ici = fiche_de_ce_programme();
     const VersionSysteme systeme = systeme_de_ce_poste();
     VerdictPaquet verdict = total > TAILLE_MAX_DESCRIPTIF_SIGNE
                                 ? PAQUET_MAL_FORME
@@ -148,8 +149,10 @@ IssueMiseAJour telecharger_du_site(const WCHAR *versions, const EchangeLocal *lo
 {
     const FichePoste *v = &voulue->descriptif.fiche;
     Telechargement t = { .arret = local->arret, .pourcent = pourcent };
-    if (swprintf(t.adresse, _countof(t.adresse), L"%ls/download/v%u.%u.%u/paquet_echange.exe", versions, v->majeure,
-                 v->mineure, v->correctif) < 0)
+    WCHAR nom[TAILLE_NOM_PAQUET];
+    if (!nommer_paquet(v->systeme, v->processeur, nom) ||
+        swprintf(t.adresse, _countof(t.adresse), L"%ls/download/v%u.%u.%u/%ls", versions, v->majeure, v->mineure,
+                 v->correctif, nom) < 0)
         return MISE_A_JOUR_SANS_PROGRES;
     return recevoir_du_site(local, voulue->signe, voulue->taille_signe, &voulue->descriptif, telecharger_vers, &t, paquet);
 }

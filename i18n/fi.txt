@@ -138,6 +138,7 @@ notice.version_needed = Yhdistäminen tietokoneeseen {computer} vaatii version {
 # Follows the previous one
 notice.install = Asenna se napsauttamalla.
 notice.screens_failed = Näyttöjä ei voi enää jakaa. Korjaa ongelma käynnistämällä Windows uudelleen.
+notice.unsafe_settings = Muut tilit voivat muuttaa asetuksia, joten jakaminen pysyy turvallisuussyistä pysäytettynä. Poista {app} säilyttämättä asetuksia ja asenna se uudelleen.
 notice.conflicts = Mahdollisia ristiriitoja: {programs}. Napsauta, niin näet, mitä voit tehdä.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Asennetaanko versio {version}?
 update.explanation = Sen tarjoaa tietokone {computer}. Jakaminen keskeytyy noin minuutiksi. Asetuksesi säilyvät.
 update.explanation_website = Se tulee viralliselta verkkosivustolta. Jakaminen keskeytyy noin minuutiksi. Asetuksesi säilyvät.
 update.no_longer_available = Tämä versio ei ole enää saatavilla.
+update.installing = Asennetaan versiota {version}…
+update.installing_detail = Jakaminen jatkuu itsestään, yleensä alle minuutissa. Voit sulkea tämän ikkunan: päivitys jatkuu.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

@@ -264,7 +264,9 @@ virtuels reviennent sur l'écran principal, les miroirs et les écrans virtuels 
   d'un autre protocole. Reçue par la connexion chiffrée, elle est publiée avec l'état (`EtatLiaison.fiche_autre`) et
   montrée par l'icône et le tableau de bord.
 - **Paquet de mise à jour signé** (`paquet_signe.h`) : signature du descriptif, puis taille et empreinte du paquet.
-  L'outil `signer_paquet` écrit le descriptif, l'ordinateur qui reçoit le vérifie.
+  L'outil `signer_paquet` écrit le descriptif, l'ordinateur qui reçoit le vérifie. Les deux fichiers ont le même nom sur le
+  site officiel et dans le dossier `paquets` des ordinateurs : `windows-x64.paquet` et `windows-x64.paquet.descriptif`.
+  L'installateur les y dépose.
 - **Échange de mise à jour** (`echange_mise_a_jour.h`, `mise_a_jour.h`) : l'ordinateur dont la version est la plus ancienne
   demande le paquet morceau par morceau, si son utilisateur a accepté cette version. L'échange a lieu juste après les
   bonjours entre deux protocoles différents, pendant le partage sinon (`mise_a_jour_en_session.h`). Le service vérifie de
@@ -314,7 +316,8 @@ par-dessus une version en place, en gardant réglages et autorisations, mais ref
 
 1. Crée ou vérifie `%ProgramData%\PartageFenetres` avec des droits protégés `D:P(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)`, arrête
    le service s'il est déjà là, puis écrit `reglages.txt` (côté, port et adresse s'ils sont donnés). Ce qui n'est pas
-   donné garde sa valeur : une mise à jour se fait par `--installer` seul.
+   donné garde sa valeur : une mise à jour se fait par `--installer` seul. Un droit de lecture ajouté au dossier, comme le fait
+   l'Explorateur quand on l'ouvre, est retiré à chaque démarrage ; un droit d'écriture fait refuser le dossier.
 2. Copie `partage.exe` et `icone_partage.exe` dans `%ProgramFiles%\PartageFenetres`. Le service lance cette copie,
    modifiable par les seuls administrateurs : lancer en SYSTEM un programme modifiable par un compte ordinaire lui
    donnerait les droits SYSTEM.
@@ -405,7 +408,7 @@ sequenceDiagram
     Inst->>Inst: ProgramData (droits SYSTEM + admins),<br/>copie dans Program Files, pare-feu
     Inst->>SCM: CreateServiceW (LocalSystem), StartServiceW
     SCM->>Svc: partage.exe --service
-    Svc->>Svc: vérifie le dossier ProgramData<br/>(douteux : refus, journal des événements)
+    Svc->>Svc: vérifie le dossier ProgramData<br/>(douteux : refus, journal des événements,<br/>valeur DossierDouteux lue par l'icône)
     Svc->>Svc: crée Global\PartageFenetresArretService
     loop à chaque lancement
         Svc->>Svc: session = WTSGetActiveConsoleSessionId()
@@ -493,7 +496,8 @@ chaque session **au niveau ordinaire**, une instance par session. Il reste là q
   demande l'accord, ou le donne sans question selon son réglage. Le journal s'ouvre dans un bloc-notes élevé, le
   dossier étant réservé aux administrateurs.
 - **Questions à l'utilisateur** : code à comparer pour autoriser un ordinateur (`question_appairage.c`), mise à jour
-  proposée (`question_mise_a_jour.c`).
+  proposée (`question_mise_a_jour.c`). Une fois acceptée, une petite fenêtre (`attente_mise_a_jour.c`), dans son propre
+  programme, reste ouverte pendant que le partage et l'icône sont remplacés.
 - **Textes** (`textes.c`) : dans la langue de Windows, ou celle choisie dans la page « Options ». Les traductions de
   l'utilisateur sont lues dans `Documents\Fenêtres sans frontières\i18n`.
 - **Logiciels semblables** (`logiciels_semblables.c`) : toutes les 5 s, l'icône cherche dans sa session Mouse Without

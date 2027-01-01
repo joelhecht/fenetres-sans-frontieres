@@ -312,16 +312,23 @@ static void fermer_paquet(PaquetFourni *p)
     p->taille = 0;
 }
 
-// Où se trouve le paquet à fournir pour ce système et ce processeur. Renvoie 0 s'ils sont inconnus.
-static int chemins_fournis(const WCHAR *dossier, uint8_t systeme, uint8_t processeur, WCHAR paquet[MAX_PATH],
-                           WCHAR descriptif[MAX_PATH])
+int nommer_paquet(uint8_t systeme, uint8_t processeur, WCHAR nom[TAILLE_NOM_PAQUET])
 {
     const WCHAR *nom_systeme = systeme == SYSTEME_WINDOWS ? L"windows" : systeme == SYSTEME_LINUX ? L"linux" : NULL;
     const WCHAR *nom_processeur = processeur == PROCESSEUR_X64     ? L"x64"
                                   : processeur == PROCESSEUR_ARM64 ? L"arm64"
                                                                    : NULL;
     return nom_systeme && nom_processeur &&
-           swprintf(paquet, MAX_PATH, L"%ls\\paquets\\%ls-%ls.paquet", dossier, nom_systeme, nom_processeur) > 0 &&
+           swprintf(nom, TAILLE_NOM_PAQUET, L"%ls-%ls.paquet", nom_systeme, nom_processeur) > 0;
+}
+
+// Où se trouve le paquet à fournir pour ce système et ce processeur. Renvoie 0 s'ils sont inconnus.
+static int chemins_fournis(const WCHAR *dossier, uint8_t systeme, uint8_t processeur, WCHAR paquet[MAX_PATH],
+                           WCHAR descriptif[MAX_PATH])
+{
+    WCHAR nom[TAILLE_NOM_PAQUET];
+    return nommer_paquet(systeme, processeur, nom) &&
+           swprintf(paquet, MAX_PATH, L"%ls\\paquets\\%ls", dossier, nom) > 0 &&
            swprintf(descriptif, MAX_PATH, L"%ls.descriptif", paquet) > 0;
 }
 

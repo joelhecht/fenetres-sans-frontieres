@@ -138,6 +138,7 @@ notice.version_needed = Versie {version} is nodig om te verbinden met {computer}
 # Follows the previous one
 notice.install = Klik om die te installeren.
 notice.screens_failed = Schermen kunnen niet meer worden gedeeld. Start Windows opnieuw op om het probleem op te lossen.
+notice.unsafe_settings = Andere accounts kunnen de instellingen wijzigen: voor de veiligheid blijft het delen gestopt. Verwijder {app} zonder de instellingen te behouden en installeer het opnieuw.
 notice.conflicts = Mogelijke conflicten met {programs}. Klik om te zien wat je kunt doen.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Versie {version} installeren?
 update.explanation = Deze wordt geleverd door {computer}. Het delen wordt ongeveer een minuut onderbroken. Je instellingen blijven behouden.
 update.explanation_website = Deze komt van de officiële website. Het delen wordt ongeveer een minuut onderbroken. Je instellingen blijven behouden.
 update.no_longer_available = Deze versie is niet meer beschikbaar.
+update.installing = Versie {version} wordt geïnstalleerd…
+update.installing_detail = Het delen wordt vanzelf hervat, meestal binnen een minuut. Je kunt dit venster sluiten: de update gaat door.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

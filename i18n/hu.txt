@@ -138,6 +138,7 @@ notice.version_needed = A(z) {computer} számítógéphez való csatlakozáshoz 
 # Follows the previous one
 notice.install = Kattintson a telepítéséhez.
 notice.screens_failed = A képernyők már nem oszthatók meg. A hiba elhárításához indítsa újra a Windowst.
+notice.unsafe_settings = Más fiókok is módosíthatják a beállításokat, ezért a megosztás leállítva marad. Távolítsa el a(z) {app} programot a beállítások megtartása nélkül, majd telepítse újra.
 notice.conflicts = Lehetséges ütközések: {programs}. Kattintson, hogy megtudja, mit tehet.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Telepíti a(z) {version} verziót?
 update.explanation = A(z) {computer} számítógép biztosítja. A megosztás körülbelül egy percre megszakad. A beállításai megmaradnak.
 update.explanation_website = A hivatalos webhelyről származik. A megosztás körülbelül egy percre megszakad. A beállításai megmaradnak.
 update.no_longer_available = Ez a verzió már nem érhető el.
+update.installing = A(z) {version} verzió telepítése…
+update.installing_detail = A megosztás magától folytatódik, általában egy percen belül. Ezt az ablakot bezárhatja: a frissítés folytatódik.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

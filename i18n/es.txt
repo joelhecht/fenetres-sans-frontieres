@@ -138,6 +138,7 @@ notice.version_needed = Se necesita la versión {version} para conectar con {com
 # Follows the previous one
 notice.install = Haga clic para instalarla.
 notice.screens_failed = Ya no se pueden compartir las pantallas. Reinicie Windows para solucionar el problema.
+notice.unsafe_settings = Otras cuentas pueden modificar la configuración: por seguridad, el uso compartido sigue detenido. Desinstale {app} sin conservar la configuración y vuelva a instalarlo.
 notice.conflicts = Posibles conflictos con {programs}. Haga clic para saber qué hacer.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = ¿Instalar la versión {version}?
 update.explanation = La proporciona {computer}. El uso compartido se interrumpirá durante un minuto aproximadamente. Se conservará su configuración.
 update.explanation_website = Procede del sitio web oficial. El uso compartido se interrumpirá durante un minuto aproximadamente. Se conservará su configuración.
 update.no_longer_available = Esta versión ya no está disponible.
+update.installing = Instalando la versión {version}…
+update.installing_detail = El uso compartido se reanudará solo, normalmente en menos de un minuto. Puede cerrar esta ventana: la actualización continuará.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

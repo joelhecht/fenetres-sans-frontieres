@@ -138,6 +138,7 @@ notice.version_needed = Arvutiga {computer} ühendumiseks on vaja versiooni {ver
 # Follows the previous one
 notice.install = Klõpsake selle installimiseks.
 notice.screens_failed = Ekraane ei saa enam jagada. Probleemi lahendamiseks taaskäivitage Windows.
+notice.unsafe_settings = Teised kontod saavad sätteid muuta, seetõttu jääb jagamine turvalisuse huvides peatatuks. Desinstallige {app} sätteid alles jätmata ja installige see uuesti.
 notice.conflicts = Võimalikud konfliktid: {programs}. Klõpsake, et näha, mida teha.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Kas installida versioon {version}?
 update.explanation = Selle pakub arvuti {computer}. Jagamine katkeb umbes minutiks. Teie sätted jäävad alles.
 update.explanation_website = See pärineb ametlikult veebisaidilt. Jagamine katkeb umbes minutiks. Teie sätted jäävad alles.
 update.no_longer_available = See versioon pole enam saadaval.
+update.installing = Versiooni {version} installimine…
+update.installing_detail = Jagamine jätkub iseenesest, tavaliselt vähem kui minuti pärast. Võite selle akna sulgeda: uuendamine jätkub.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

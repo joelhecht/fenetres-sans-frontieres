@@ -138,6 +138,7 @@ notice.version_needed = Pro připojení k počítači {computer} je nutná verze
 # Follows the previous one
 notice.install = Kliknutím ji nainstalujete.
 notice.screens_failed = Obrazovky už nelze sdílet. Problém odstraníte restartováním Windows.
+notice.unsafe_settings = Nastavení mohou měnit i jiné účty, proto sdílení zůstává z bezpečnostních důvodů zastaveno. Odinstalujte {app} bez zachování nastavení a nainstalujte ji znovu.
 notice.conflicts = Možné konflikty: {programs}. Kliknutím zjistíte, co dělat.
 
 # Result of an update
@@ -251,6 +252,8 @@ update.question = Nainstalovat verzi {version}?
 update.explanation = Poskytuje ji počítač {computer}. Sdílení se asi na minutu přeruší. Vaše nastavení zůstanou zachována.
 update.explanation_website = Pochází z oficiálního webu. Sdílení se asi na minutu přeruší. Vaše nastavení zůstanou zachována.
 update.no_longer_available = Tato verze už není dostupná.
+update.installing = Instaluje se verze {version}…
+update.installing_detail = Sdílení se obnoví samo, obvykle za méně než minutu. Toto okno můžete zavřít: aktualizace bude pokračovat.
 
 # ---------------------------------------------------------------------------------------------------------------------
 # "Add a computer" window

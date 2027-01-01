@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 # Numéro de version du produit, montré partout d'après cette ligne (programme/version_produit.h.in)
-project(partage_fenetres VERSION 0.12.0 LANGUAGES C RC)
+project(partage_fenetres VERSION 0.12.1 LANGUAGES C RC)
 
 set(CMAKE_C_STANDARD 17)
 set(CMAKE_C_STANDARD_REQUIRED ON)
@@ -160,6 +160,7 @@ add_executable(icone_partage WIN32 programme/icone_partage.c programme/icone_des
                programme/releve_diagnostic.c programme/lecture_tube.c programme/panneau.c programme/dessin_panneau.c
                programme/saisie_poste.c programme/question_appairage.c programme/menu_dessine.c
                programme/fenetre_connexion.c programme/question_panneau.c
+               programme/attente_mise_a_jour.c programme/fin_attente.c
                programme/disposition_montree.c programme/logiciels_tiers.c programme/postes_montres.c
                programme/versions_montrees.c programme/controle_langue.c programme/essai_traduction.c
                source/windows/fichier_intact.c source/windows/pilote_ecran.c
@@ -402,6 +403,11 @@ add_executable(test_logiciels_tiers tests/test_logiciels_tiers.c programme/logic
 target_include_directories(test_logiciels_tiers PRIVATE programme externe/lz4)
 target_link_libraries(test_logiciels_tiers PRIVATE user32 shell32)
 add_test(NAME logiciels_tiers COMMAND test_logiciels_tiers WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})
+
+add_executable(test_fin_attente tests/test_fin_attente.c programme/fin_attente.c)
+target_include_directories(test_fin_attente PRIVATE programme)
+target_link_libraries(test_fin_attente PRIVATE plateforme_windows)
+add_test(NAME fin_attente COMMAND test_fin_attente)
 
 add_executable(test_diagnostic tests/test_diagnostic.c programme/diagnostic_poste.c programme/lecture_tube.c
                programme/texte_liaison.c programme/logiciels_semblables.c)

@@ -1,8 +1,8 @@
 // Nouvelle version cherchée sur le site officiel, puis téléchargée et remise au service (mise_a_jour.h).
 //
 // Deux fichiers par version publiée, sous une adresse qui ne doit plus changer une fois le logiciel distribué :
-//   <versions>/latest/download/paquet_echange.exe.descriptif : descriptif signé de la dernière version ;
-//   <versions>/download/vX.Y.Z/paquet_echange.exe            : paquet de cette version précise.
+//   <versions>/latest/download/windows-x64.paquet.descriptif : descriptif signé de la dernière version ;
+//   <versions>/download/vX.Y.Z/windows-x64.paquet            : paquet de cette version précise.
 // Le descriptif, minuscule, est seul lu par une recherche. Le paquet n'est téléchargé qu'à la demande de l'utilisateur.
 // Le site n'a pas à être cru : signature, version et empreinte sont vérifiées ici, puis de nouveau par le service.
 #ifndef SITE_OFFICIEL_H

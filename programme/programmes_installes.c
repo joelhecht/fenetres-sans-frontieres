@@ -88,6 +88,7 @@ int fermer_icone(void)
 {
     int fermee = fermer_fenetre_de_classe(CLASSE_ICONE);
     fermer_fenetre_de_classe(CLASSE_PANNEAU);
+    fermer_fenetre_de_classe(CLASSE_ATTENTE);
     // « Postes et réglages », fenêtre de versions déjà installées, qui tient aussi leur programme
     fermer_fenetre_de_classe(NOM_PRODUIT L"Postes");
     return fermee;
