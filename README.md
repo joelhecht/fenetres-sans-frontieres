@@ -4,6 +4,8 @@
 
 *Translated from French with AI assistance. The French version is the reference; corrections are welcome.*
 
+![Two computers, a single workspace: a window slides from one computer's screen to the other's](principe_en.gif)
+
 ## Background
 
 First of all, I would like to express my sincere thanks to Truong Do, who unknowingly started this project.  

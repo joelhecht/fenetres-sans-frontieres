@@ -2,6 +2,8 @@
 
 *Lire dans d'autres langues : [Anglais](README.md), [Français](README.fr.md).*
 
+![Deux ordinateurs, un seul espace de travail : une fenêtre glisse de l'écran de l'un à l'écran de l'autre](principe_fr.gif)
+
 ## Historique
 
 Tout d'abord, je tiens à présenter tous mes remerciements à Truong Do, qui involontairement est à l'origine de ce projet.  
